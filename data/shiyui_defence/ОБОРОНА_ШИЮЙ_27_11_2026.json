@@ -41,7 +41,7 @@
     },
     {
       "nick": "AM",
-      "points": "120740",
+      "points": "121436",
       "id": "384f85ed",
       "avatar": "avatars/Avatar_Velina_Airgid.webp"
     },
@@ -241,7 +241,7 @@
       "nick": "XE",
       "points": "101602",
       "id": "adfb4dbc",
-      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+      "avatar": "avatars/Avatar_Aria.webp"
     },
     {
       "nick": "CS",
@@ -466,6 +466,6 @@
       "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
     }
   ],
-  "savedAt": "2026-11-30T03:05:26.257Z",
+  "savedAt": "2026-11-30T06:32:25.652Z",
   "type": "defence"
 }
