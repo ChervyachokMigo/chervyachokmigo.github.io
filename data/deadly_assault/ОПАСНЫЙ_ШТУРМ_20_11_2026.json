@@ -25,6 +25,13 @@
       "avatar": "avatars/Avatar_Koleda_Belobog.webp"
     },
     {
+      "nick": "КА",
+      "test": "156978",
+      "stamina": "50398",
+      "id": "7305b0bf",
+      "avatar": "avatars/ridu_09_26.png"
+    },
+    {
       "nick": "ВА",
       "test": "150202",
       "stamina": "47019",
@@ -550,10 +557,10 @@
       "avatar": "avatars/Avatar_Ben_Bigger.webp"
     },
     {
-      "nick": "ПК",
+      "nick": "КА",
       "test": "72809",
       "stamina": "",
-      "id": "44fdcf92",
+      "id": "7229df67",
       "avatar": "avatars/Avatar_Default_Pig.webp"
     },
     {
@@ -592,6 +599,6 @@
       "avatar": "avatars/Avatar_Deadly_Assault_Line_Breaker.webp"
     }
   ],
-  "savedAt": "2026-11-30T13:18:18.424Z",
+  "savedAt": "2026-11-30T15:23:19.838Z",
   "type": "assault"
 }
