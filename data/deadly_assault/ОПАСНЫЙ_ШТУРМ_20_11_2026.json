@@ -263,6 +263,13 @@
       "avatar": "avatars/Avatar_Soldier_11.webp"
     },
     {
+      "nick": "ФА",
+      "test": "99192",
+      "stamina": "",
+      "id": "263a36fc",
+      "avatar": "avatars/Avatar_Banyue.webp"
+    },
+    {
       "nick": "HA",
       "test": "99056",
       "stamina": "",
@@ -319,13 +326,6 @@
       "avatar": "avatars/Avatar_Blessed_by_Glory_The_Crown.webp"
     },
     {
-      "nick": "ФА",
-      "test": "93111",
-      "stamina": "",
-      "id": "263a36fc",
-      "avatar": "avatars/Avatar_Banyue.webp"
-    },
-    {
       "nick": "AA",
       "test": "93052",
       "stamina": "",
@@ -359,6 +359,13 @@
       "stamina": "",
       "id": "0fe7c9ef",
       "avatar": "avatars/Avatar_Lucia_Elowen.webp"
+    },
+    {
+      "nick": "HO",
+      "test": "89264",
+      "stamina": "",
+      "id": "ae6c79d1",
+      "avatar": "avatars/Avatar_A_Flavorful_Journey_Home.webp"
     },
     {
       "nick": "ИН",
@@ -473,6 +480,13 @@
       "avatar": "avatars/Avatar_Caesar_King.webp"
     },
     {
+      "nick": "TE",
+      "test": "78505",
+      "stamina": "",
+      "id": "35c60b86",
+      "avatar": "avatars/Avatar_Default_Anonymous.webp"
+    },
+    {
       "nick": "BR",
       "test": "76611",
       "stamina": "",
@@ -564,6 +578,6 @@
       "avatar": "avatars/Avatar_Deadly_Assault_Line_Breaker.webp"
     }
   ],
-  "savedAt": "2026-11-29T05:28:49.781Z",
+  "savedAt": "2026-11-30T03:05:26.237Z",
   "type": "assault"
 }
