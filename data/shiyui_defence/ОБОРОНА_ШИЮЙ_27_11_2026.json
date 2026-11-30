@@ -22,6 +22,12 @@
       "avatar": "avatars/Avatar_Koleda_Belobog.webp"
     },
     {
+      "nick": "ВА",
+      "points": "135484",
+      "id": "98ed7026",
+      "avatar": "avatars/ridu_09_26.png"
+    },
+    {
       "nick": "SD",
       "points": "124340",
       "id": "5d8751bc",
@@ -34,16 +40,16 @@
       "avatar": "avatars/Avatar_Alice_Thymefield.webp"
     },
     {
+      "nick": "AM",
+      "points": "121672",
+      "id": "384f85ed",
+      "avatar": "avatars/Avatar_Velina_Airgid.webp"
+    },
+    {
       "nick": "WR",
       "points": "121512",
       "id": "494f55c7",
       "avatar": "avatars/Avatar_Tempered_Crown.webp"
-    },
-    {
-      "nick": "AM",
-      "points": "121436",
-      "id": "384f85ed",
-      "avatar": "avatars/Avatar_Velina_Airgid.webp"
     },
     {
       "nick": "BR",
@@ -466,6 +472,6 @@
       "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
     }
   ],
-  "savedAt": "2026-11-30T06:32:25.652Z",
+  "savedAt": "2026-11-30T13:18:18.444Z",
   "type": "defence"
 }

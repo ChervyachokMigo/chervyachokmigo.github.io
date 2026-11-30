@@ -25,6 +25,13 @@
       "avatar": "avatars/Avatar_Koleda_Belobog.webp"
     },
     {
+      "nick": "ВА",
+      "test": "150202",
+      "stamina": "47019",
+      "id": "98ed7026",
+      "avatar": "avatars/ridu_09_26.png"
+    },
+    {
       "nick": "YY",
       "test": "135732",
       "stamina": "34303",
@@ -247,6 +254,13 @@
       "stamina": "",
       "id": "e1ef8900",
       "avatar": "avatars/Avatar_Alice_Thymefield.webp"
+    },
+    {
+      "nick": "BN",
+      "test": "101115",
+      "stamina": "",
+      "id": "e456a704",
+      "avatar": "avatars/avatar_phoenix.png"
     },
     {
       "nick": "NE",
@@ -578,6 +592,6 @@
       "avatar": "avatars/Avatar_Deadly_Assault_Line_Breaker.webp"
     }
   ],
-  "savedAt": "2026-11-30T03:05:26.237Z",
+  "savedAt": "2026-11-30T13:18:18.424Z",
   "type": "assault"
 }
