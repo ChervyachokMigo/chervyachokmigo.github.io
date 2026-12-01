@@ -1,0 +1,10 @@
+echo [1/4] Copy from editor...
+node deploy\copy_data.js || (echo ERROR: copy_data.js failed & pause & exit /b 1)
+
+echo.
+echo [2/4] Anonymize data...
+node deploy\anonymize_data.js || (echo ERROR: anonymize_data.js failed & pause & exit /b 1)
+
+echo.
+echo [3/4] Generate manifest...
+node deploy\generate_manifest.js || (echo ERROR: generate_manifest.js failed & pause & exit /b 1)
