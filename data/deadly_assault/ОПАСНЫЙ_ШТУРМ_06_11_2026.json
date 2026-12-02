@@ -319,10 +319,10 @@
       "avatar": "avatars/Avatar_Seed.webp"
     },
     {
-      "nick": "MH",
+      "nick": "MA",
       "test": "99838",
       "stamina": "",
-      "id": "5bbf6901",
+      "id": "c7941b69",
       "avatar": "avatars/Avatar_Alexandrina_Sebastiane.webp"
     },
     {
@@ -526,7 +526,7 @@
       "test": "79706",
       "stamina": "",
       "id": "2297d4f1",
-      "avatar": "avatars/belle_wise_event.png"
+      "avatar": ""
     },
     {
       "nick": "LR",
@@ -634,6 +634,6 @@
       "avatar": "avatars/Avatar_Deadly_Assault_Line_Breaker.webp"
     }
   ],
-  "savedAt": "2026-11-28T01:23:01.377Z",
+  "savedAt": "2026-12-02T21:50:59.437Z",
   "type": "assault"
 }

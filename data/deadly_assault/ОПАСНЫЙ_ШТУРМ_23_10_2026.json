@@ -263,10 +263,10 @@
       "avatar": "avatars/Avatar_Zhu_Yuan.webp"
     },
     {
-      "nick": "MH",
+      "nick": "MA",
       "test": "102093",
       "stamina": "",
-      "id": "5bbf6901",
+      "id": "c7941b69",
       "avatar": "avatars/Avatar_Alexandrina_Sebastiane.webp"
     },
     {
@@ -589,7 +589,7 @@
       "test": "70795",
       "stamina": "",
       "id": "2297d4f1",
-      "avatar": "avatars/belle_wise_event.png"
+      "avatar": ""
     },
     {
       "nick": "АА",
@@ -683,6 +683,6 @@
       "avatar": "avatars/Avatar_Zhao.webp"
     }
   ],
-  "savedAt": "2026-11-28T01:23:01.383Z",
+  "savedAt": "2026-12-02T21:50:59.441Z",
   "type": "assault"
 }

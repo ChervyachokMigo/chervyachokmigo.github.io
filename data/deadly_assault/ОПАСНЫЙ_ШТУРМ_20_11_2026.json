@@ -133,6 +133,7 @@
       "nick": "ZE",
       "test": "121795",
       "stamina": "",
+      "uid": "1504001206",
       "id": "bc96fd7c",
       "avatar": "avatars/Avatar_Starlight_-_Billy_Kid.webp"
     },
@@ -225,11 +226,11 @@
       "avatar": "avatars/Avatar_Tempered_Crown.webp"
     },
     {
-      "nick": "MH",
+      "nick": "MA",
       "test": "114977",
       "stamina": "",
       "uid": "1501457453",
-      "id": "5bbf6901",
+      "id": "c7941b69",
       "avatar": "avatars/Avatar_Alexandrina_Sebastiane.webp"
     },
     {
@@ -733,6 +734,6 @@
       "avatar": "avatars/Avatar_Soldier_11.webp"
     }
   ],
-  "savedAt": "2026-12-01T20:56:40.103Z",
+  "savedAt": "2026-12-02T21:50:59.439Z",
   "type": "assault"
 }

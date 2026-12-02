@@ -130,9 +130,9 @@
       "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
     },
     {
-      "nick": "MH",
+      "nick": "MA",
       "points": "120285",
-      "id": "5bbf6901",
+      "id": "c7941b69",
       "avatar": "avatars/Avatar_Alexandrina_Sebastiane.webp"
     },
     {
@@ -631,7 +631,7 @@
       "nick": "WE",
       "points": "85881",
       "id": "2297d4f1",
-      "avatar": "avatars/belle_wise_event.png"
+      "avatar": ""
     },
     {
       "nick": "NN",
@@ -694,6 +694,6 @@
       "avatar": "avatars/Avatar_Ukinami_Yuzuha.webp"
     }
   ],
-  "savedAt": "2026-11-28T01:23:01.390Z",
+  "savedAt": "2026-12-02T21:50:59.446Z",
   "type": "defence"
 }

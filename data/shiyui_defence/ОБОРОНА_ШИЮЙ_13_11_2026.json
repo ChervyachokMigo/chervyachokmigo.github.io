@@ -64,9 +64,9 @@
       "avatar": "avatars/ridu_09_26.png"
     },
     {
-      "nick": "MH",
+      "nick": "MA",
       "points": "127385",
-      "id": "5bbf6901",
+      "id": "c7941b69",
       "avatar": "avatars/Avatar_Alexandrina_Sebastiane.webp"
     },
     {
@@ -595,7 +595,7 @@
       "nick": "WE",
       "points": "82304",
       "id": "2297d4f1",
-      "avatar": "avatars/belle_wise_event.png"
+      "avatar": ""
     },
     {
       "nick": "GG",
@@ -634,6 +634,6 @@
       "avatar": "avatars/Avatar_Burnice_White.webp"
     }
   ],
-  "savedAt": "2026-11-30T15:23:19.840Z",
+  "savedAt": "2026-12-02T21:50:59.444Z",
   "type": "defence"
 }
