@@ -84,6 +84,14 @@
       "avatar": "avatars/Avatar_Ju_Fufu.webp"
     },
     {
+      "nick": "KA",
+      "test": "103322",
+      "stamina": "",
+      "uid": "1500747018",
+      "id": "5d9b165e",
+      "avatar": "avatars/Avatar_Zhao.webp"
+    },
+    {
       "nick": "YY",
       "test": "101861",
       "stamina": "",
@@ -98,14 +106,6 @@
       "uid": "1500060412",
       "id": "2cbf4a94",
       "avatar": "avatars/Avatar_Ellen_Joe.webp"
-    },
-    {
-      "nick": "KA",
-      "test": "97952",
-      "stamina": "",
-      "uid": "1500747018",
-      "id": "5d9b165e",
-      "avatar": "avatars/Avatar_Zhao.webp"
     },
     {
       "nick": "КИ",
@@ -276,6 +276,6 @@
       "avatar": "avatars/Avatar_Soldier_11.webp"
     }
   ],
-  "savedAt": "2026-12-02T22:28:18.215Z",
+  "savedAt": "2026-12-02T22:49:43.727Z",
   "type": "assault"
 }
