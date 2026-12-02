@@ -31,7 +31,31 @@ async function copyFolder(folder) {
         console.log(`   copied: ${folder}/${f}`);
     }
 }
+async function copyAvatars() {
+    const src = path.join(SOURCE_DATA_DIR, '..', 'avatars');
+    const dst = path.join(ROOT, 'avatars');
+    await fs.mkdir(dst, { recursive: true });
 
+    let files;
+    try { files = await fs.readdir(src); }
+    catch { console.warn(`[!] Нет папки: ${src}`); return; }
+
+    const IMAGE_EXT = ['.png', '.jpg', '.jpeg', '.webp', '.gif'];
+    let copied = 0, skipped = 0;
+    for (const f of files) {
+        if (!IMAGE_EXT.includes(path.extname(f).toLowerCase())) continue;
+        const srcFile = path.join(src, f);
+        const dstFile = path.join(dst, f);
+        try {
+            const s1 = await fs.stat(srcFile);
+            const s2 = await fs.stat(dstFile);
+            if (s2.mtimeMs >= s1.mtimeMs) { skipped++; continue; }
+        } catch (_) {}
+        await fs.copyFile(srcFile, dstFile);
+        copied++;
+    }
+    console.log(`   avatars: ${copied} новых, ${skipped} актуальных`);
+}
 
 (async () => {
     console.log(`Источник: ${SOURCE_DATA_DIR}`);
@@ -40,5 +64,7 @@ async function copyFolder(folder) {
         console.log(`[${folder}]`);
         await copyFolder(folder);
     }
+    console.log('[avatars]');
+    await copyAvatars();
     console.log('\n✅ Копирование завершено');
 })().catch(e => { console.error(e); process.exit(1); });

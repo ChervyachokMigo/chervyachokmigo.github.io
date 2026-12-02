@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T23:27:10.232Z",
+  "generatedAt": "2026-12-02T23:30:11.557Z",
   "assault": {
     "folder": "data/deadly_assault",
     "files": [
@@ -122,7 +122,11 @@
     "Avatar_Default_Vampire": "avatars/Avatar_Default_Vampire.webp",
     "Avatar_Dialyn": "avatars/Avatar_Dialyn.webp",
     "Avatar_Discovering_Truths": "avatars/Avatar_Discovering_Truths.webp",
+    "Avatar_dracena": "avatars/Avatar_dracena.png",
+    "avatar_dracena_2": "avatars/avatar_dracena_2.png",
+    "avatar_dracena_3": "avatars/avatar_dracena_3.png",
     "Avatar_Efficient_Summer_Getaway_Plan": "avatars/Avatar_Efficient_Summer_Getaway_Plan.webp",
+    "avatar_eldreda_2": "avatars/avatar_eldreda_2.png",
     "Avatar_Ellen_Joe": "avatars/Avatar_Ellen_Joe.webp",
     "Avatar_Endless_Ascension_Smooth_Path": "avatars/Avatar_Endless_Ascension_Smooth_Path.webp",
     "Avatar_Endless_Last_Stand_-_Impasse": "avatars/Avatar_Endless_Last_Stand_-_Impasse.webp",
@@ -148,6 +152,7 @@
     "Avatar_Lotus_Lucid_Dream": "avatars/Avatar_Lotus_Lucid_Dream.webp",
     "Avatar_Luciana_de_Montefio": "avatars/Avatar_Luciana_de_Montefio.webp",
     "Avatar_Lucia_Elowen": "avatars/Avatar_Lucia_Elowen.webp",
+    "Avatar_lundverna": "avatars/Avatar_lundverna.png",
     "Avatar_M-Boo_En-Nah_En-Nah": "avatars/Avatar_M-Boo_En-Nah_En-Nah.webp",
     "Avatar_Maple_Rest": "avatars/Avatar_Maple_Rest.webp",
     "Avatar_Nangong_Yu": "avatars/Avatar_Nangong_Yu.webp",
@@ -166,6 +171,7 @@
     "Avatar_Qingyi": "avatars/Avatar_Qingyi.webp",
     "Avatar_Reflections_of_Fireworks": "avatars/Avatar_Reflections_of_Fireworks.webp",
     "Avatar_Remielle_Dan": "avatars/Avatar_Remielle_Dan.webp",
+    "Avatar_robin": "avatars/Avatar_robin.png",
     "Avatar_Roxy_Ifrita_Pryce": "avatars/Avatar_Roxy_Ifrita_Pryce.webp",
     "Avatar_S%3Fn-Z_The_Never-Ending_Show": "avatars/Avatar_S%253Fn-Z_The_Never-Ending_Show.webp",
     "Avatar_Seed": "avatars/Avatar_Seed.webp",
