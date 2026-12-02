@@ -4,6 +4,8 @@ cd /d "%~dp0"
 echo [1/4] Copy from editor...
 node deploy\copy_data.js || (echo ERROR: copy_data.js failed & pause & exit /b 1)
 
+if "%SOURCE_DATA_DIR%"=="" set SOURCE_DATA_DIR=C:\node_js\zzz_da_2ch\data
+
 echo.
 echo [2/4] Anonymize data...
 node deploy\anonymize_data.js || (echo ERROR: anonymize_data.js failed & pause & exit /b 1)

@@ -6,7 +6,7 @@ const SOURCE_DATA_DIR = 'C:\\node_js\\zzz_da_2ch\\data';
 
 const ROOT            = path.join(__dirname, '..');
 const TARGET_DATA_DIR = path.join(ROOT, 'data');
-const FOLDERS         = ['deadly_assault', 'shiyui_defence', 'nicks'];
+const FOLDERS         = ['deadly_assault', 'shiyui_defence'];
 
 function isBackup(name) {
     return /backup/i.test(name);
@@ -31,6 +31,7 @@ async function copyFolder(folder) {
         console.log(`   copied: ${folder}/${f}`);
     }
 }
+
 
 (async () => {
     console.log(`Источник: ${SOURCE_DATA_DIR}`);

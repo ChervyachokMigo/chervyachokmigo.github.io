@@ -4,7 +4,12 @@ const crypto = require('crypto');
 
 const ROOT        = path.join(__dirname, '..');
 const DATA_DIR    = path.join(ROOT, 'data');
-const NICKS_FILE  = path.join(DATA_DIR, 'nicks', 'nicks.json');
+// Связки ник→аватар берём ИЗ РЕДАКТОРА, а не из deploy-репо —
+// чтобы nicks.json / users.json никогда не попадали в git.
+const SOURCE_DATA_DIR = process.env.SOURCE_DATA_DIR
+    || DATA_DIR;
+const NICKS_FILE  = path.join(SOURCE_DATA_DIR, 'nicks', 'nicks.json');
+const USERS_FILE  = path.join(SOURCE_DATA_DIR, 'users.json');
 const AVATARS_DIR = path.join(ROOT, 'avatars');
 const FOLDERS     = ['deadly_assault', 'shiyui_defence'];
 const IMAGE_EXT   = ['.png', '.jpg', '.jpeg', '.webp', '.gif'];
@@ -34,8 +39,34 @@ async function loadAvatarsMap() {
     }
     return map;
 }
+// Объединённая карта nick → avatarName.
+// Приоритет: users.json (UID-связки, свежие) > nicks.json (legacy).
+// Ключи — в нижнем регистре: редактор пишет nicks.json как lower-case.
+async function loadNickAvatarMap() {
+    const map = {};
 
-async function processFile(filePath, nicks, avatars) {
+    // legacy
+    try {
+        const nicks = JSON.parse(await fs.readFile(NICKS_FILE, 'utf8'));
+        for (const [k, v] of Object.entries(nicks)) {
+            if (!k || !v) continue;
+            map[String(k).trim().toLowerCase()] = v;
+        }
+    } catch (e) { console.warn('[!] nicks.json:', e.message); }
+
+    // UID-база — перекрывает legacy
+    try {
+        const users = JSON.parse(await fs.readFile(USERS_FILE, 'utf8'));
+        for (const u of Object.values(users)) {
+            if (u && u.nick && u.avatarName) {
+                map[String(u.nick).trim().toLowerCase()] = u.avatarName;
+            }
+        }
+    } catch (e) { console.warn('[!] users.json:', e.message); }
+
+    return map;
+}
+async function processFile(filePath, nickAvatar, avatars) {
     const txt  = await fs.readFile(filePath, 'utf8');
     const data = JSON.parse(txt);
     if (!Array.isArray(data.rows)) return;
@@ -45,7 +76,12 @@ async function processFile(filePath, nicks, avatars) {
         if (row.id) continue;   // ← уже анонимизировано, не трогаем
         const full = row.nick;
         if (!full) continue;
-        const avatarName = nicks[full] || '';
+
+        const key = String(full).trim().toLowerCase();
+        const avatarName = nickAvatar[key] || '';
+        if (!avatarName) {
+            console.warn(`   [?] нет аватара для: ${full}`);
+        }
         row.id     = makeId(full);
         row.avatar = avatars[avatarName] || '';
         row.nick   = maskNick(full);
@@ -57,9 +93,10 @@ async function processFile(filePath, nicks, avatars) {
 }
 
 (async () => {
-    const nicks   = JSON.parse(await fs.readFile(NICKS_FILE, 'utf8'));
-    const avatars = await loadAvatarsMap();
+    const nickAvatar = await loadNickAvatarMap();
+    const avatars    = await loadAvatarsMap();
     console.log(`Загружено аватарок: ${Object.keys(avatars).length}`);
+    console.log(`Загружено связок ник→аватар: ${Object.keys(nickAvatar).length}`);
 
     for (const folder of FOLDERS) {
         const dir = path.join(DATA_DIR, folder);
@@ -71,7 +108,7 @@ async function processFile(filePath, nicks, avatars) {
         for (const f of files) {
             if (!f.toLowerCase().endsWith('.json')) continue;
             if (/backup/i.test(f)) continue;
-            await processFile(path.join(dir, f), nicks, avatars);
+            await processFile(path.join(dir, f), nickAvatar, avatars);
         }
     }
 
