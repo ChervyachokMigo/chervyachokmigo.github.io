@@ -95,18 +95,18 @@
       "avatar": "avatars/Avatar_Crowned_by_Waves_Apex.webp"
     },
     {
+      "nick": "CЫ",
+      "points": "117077",
+      "uid": "1506627108",
+      "id": "838cc2f0",
+      "avatar": "avatars/Avatar_Banyue.webp"
+    },
+    {
       "nick": "YY",
       "points": "116148",
       "uid": "1500693281",
       "id": "02f35ac4",
       "avatar": "avatars/Avatar_Tempered_Crown.webp"
-    },
-    {
-      "nick": "CЫ",
-      "points": "116042",
-      "uid": "1506627108",
-      "id": "838cc2f0",
-      "avatar": "avatars/Avatar_Banyue.webp"
     },
     {
       "nick": "КИ",
@@ -184,6 +184,13 @@
       "uid": "1500158745",
       "id": "c0efc449",
       "avatar": "avatars/Avatar_Remielle_Dan.webp"
+    },
+    {
+      "nick": "TЙ",
+      "points": "109322",
+      "uid": "1500805900",
+      "id": "38b2c900",
+      "avatar": "avatars/avatar_severian.png"
     },
     {
       "nick": "KA",
@@ -276,6 +283,13 @@
       "avatar": "avatars/Avatar_Orphie_Magnusson_%2526_Magus.webp"
     },
     {
+      "nick": "BY",
+      "points": "103903",
+      "uid": "1500134909",
+      "id": "9057f45a",
+      "avatar": "avatars/Avatar_Starlight_-_Billy_Kid.webp"
+    },
+    {
       "nick": "АТ",
       "points": "103848",
       "uid": "1500042543",
@@ -288,13 +302,6 @@
       "uid": "1500498725",
       "id": "cbbbd416",
       "avatar": "avatars/Avatar_Seed.webp"
-    },
-    {
-      "nick": "BY",
-      "points": "103131",
-      "uid": "1500134909",
-      "id": "9057f45a",
-      "avatar": "avatars/Avatar_Starlight_-_Billy_Kid.webp"
     },
     {
       "nick": "RF",
@@ -365,6 +372,13 @@
       "uid": "1505164562",
       "id": "e4f461c2",
       "avatar": "avatars/Avatar_%2522My_Love_For_You%2522.webp"
+    },
+    {
+      "nick": "D4",
+      "points": "100722",
+      "uid": "1504774039",
+      "id": "4b01b43a",
+      "avatar": "avatars/Avatar_Ju_Fufu.webp"
     },
     {
       "nick": "AN",
@@ -626,6 +640,6 @@
       "avatar": "avatars/avatar_phoenix.png"
     }
   ],
-  "savedAt": "2026-12-02T22:36:55.531Z",
+  "savedAt": "2026-12-03T19:40:22.672Z",
   "type": "defence"
 }
