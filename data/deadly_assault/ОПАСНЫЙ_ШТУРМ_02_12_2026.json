@@ -12,6 +12,14 @@
       "avatar": "avatars/Avatar_Sunna.webp"
     },
     {
+      "nick": "SC",
+      "test": "161285",
+      "stamina": "31395",
+      "uid": "1500136040",
+      "id": "0fc702d4",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
       "nick": "SD",
       "test": "156314",
       "stamina": "32050",
@@ -34,14 +42,6 @@
       "uid": "1500404468",
       "id": "4857bd72",
       "avatar": "avatars/Avatar_dracena.png"
-    },
-    {
-      "nick": "SC",
-      "test": "140911",
-      "stamina": "31395",
-      "uid": "1500136040",
-      "id": "0fc702d4",
-      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
     },
     {
       "nick": "ED",
@@ -84,12 +84,36 @@
       "avatar": "avatars/avatar_dracena_2.png"
     },
     {
+      "nick": "TЙ",
+      "test": "112034",
+      "stamina": "30660",
+      "uid": "1500805900",
+      "id": "38b2c900",
+      "avatar": "avatars/avatar_severian.png"
+    },
+    {
+      "nick": "TB",
+      "test": "109513",
+      "stamina": "",
+      "uid": "1500008679",
+      "id": "7ebf1e52",
+      "avatar": "avatars/Avatar_Ye_Shunguang.webp"
+    },
+    {
       "nick": "SD",
       "test": "108659",
       "stamina": "",
       "uid": "1503980667",
       "id": "5d8751bc",
       "avatar": "avatars/Avatar_Ju_Fufu.webp"
+    },
+    {
+      "nick": "RF",
+      "test": "105577",
+      "stamina": "",
+      "uid": "1500780774",
+      "id": "4b7676fd",
+      "avatar": "avatars/Avatar_A_Flavorful_Journey_Home.webp"
     },
     {
       "nick": "A0",
@@ -133,7 +157,7 @@
     },
     {
       "nick": "AM",
-      "test": "98437",
+      "test": "99032",
       "stamina": "",
       "uid": "1503415678",
       "id": "384f85ed",
@@ -162,14 +186,6 @@
       "uid": "1501213199",
       "id": "d668aa19",
       "avatar": "avatars/Avatar_Remielle_Dan.webp"
-    },
-    {
-      "nick": "RF",
-      "test": "94373",
-      "stamina": "",
-      "uid": "1500780774",
-      "id": "4b7676fd",
-      "avatar": "avatars/Avatar_A_Flavorful_Journey_Home.webp"
     },
     {
       "nick": "ЦУ",
@@ -229,11 +245,19 @@
     },
     {
       "nick": "АТ",
-      "test": "88103",
+      "test": "88644",
       "stamina": "",
       "uid": "1500042543",
       "id": "c0b6877f",
       "avatar": "avatars/Avatar_Cissia.webp"
+    },
+    {
+      "nick": "LA",
+      "test": "86978",
+      "stamina": "",
+      "uid": "1506676489",
+      "id": "5ed45566",
+      "avatar": "avatars/Avatar_Nicole_Demara.webp"
     },
     {
       "nick": "ЧЦ",
@@ -242,14 +266,6 @@
       "uid": "1507195484",
       "id": "32070fbb",
       "avatar": "avatars/Avatar_Pulchra_Fellini.webp"
-    },
-    {
-      "nick": "LA",
-      "test": "84689",
-      "stamina": "",
-      "uid": "1506676489",
-      "id": "5ed45566",
-      "avatar": "avatars/Avatar_Nicole_Demara.webp"
     },
     {
       "nick": "NS",
@@ -268,12 +284,36 @@
       "avatar": "avatars/Avatar_Aria.webp"
     },
     {
+      "nick": "LK",
+      "test": "82543",
+      "stamina": "",
+      "uid": "1502296101",
+      "id": "c9932d6c",
+      "avatar": "avatars/Avatar_Ellen_Joe.webp"
+    },
+    {
       "nick": "VP",
       "test": "81820",
       "stamina": "",
       "uid": "1500010774",
       "id": "17f7166a",
       "avatar": "avatars/Avatar_Fragrant_Infusion.webp"
+    },
+    {
+      "nick": "LY",
+      "test": "80009",
+      "stamina": "",
+      "uid": "1500694724",
+      "id": "6058d008",
+      "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
+    },
+    {
+      "nick": "NE",
+      "test": "78065",
+      "stamina": "",
+      "uid": "1500275373",
+      "id": "c252c99d",
+      "avatar": "avatars/Avatar_Camera_Sense.webp"
     },
     {
       "nick": "FL",
@@ -284,6 +324,14 @@
       "avatar": "avatars/Avatar_Remielle_Dan.webp"
     },
     {
+      "nick": "KA",
+      "test": "77402",
+      "stamina": "",
+      "uid": "1500175306",
+      "id": "f7dbdff4",
+      "avatar": "avatars/Avatar_Ukinami_Yuzuha.webp"
+    },
+    {
       "nick": "MA",
       "test": "77227",
       "stamina": "",
@@ -292,20 +340,20 @@
       "avatar": "avatars/avatar_eldreda_2.png"
     },
     {
-      "nick": "NE",
-      "test": "75152",
-      "stamina": "",
-      "uid": "1500275373",
-      "id": "c252c99d",
-      "avatar": "avatars/Avatar_Camera_Sense.webp"
-    },
-    {
       "nick": "DI",
       "test": "74229",
       "stamina": "",
       "uid": "1500498725",
       "id": "cbbbd416",
       "avatar": "avatars/Avatar_Seed.webp"
+    },
+    {
+      "nick": "CL",
+      "test": "72960",
+      "stamina": "",
+      "uid": "1500320338",
+      "id": "b3f465e9",
+      "avatar": "avatars/Avatar_lundverna.png"
     },
     {
       "nick": "ФА",
@@ -340,6 +388,6 @@
       "avatar": "avatars/Avatar_Soldier_11.webp"
     }
   ],
-  "savedAt": "2026-12-03T19:39:40.141Z",
+  "savedAt": "2026-12-04T21:00:20.873Z",
   "type": "assault"
 }
