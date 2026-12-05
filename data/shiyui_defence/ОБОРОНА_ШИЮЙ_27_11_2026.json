@@ -227,6 +227,13 @@
       "avatar": "avatars/Avatar_Zhu_Yuan.webp"
     },
     {
+      "nick": "NX",
+      "points": "107843",
+      "uid": "1500133411",
+      "id": "b076d064",
+      "avatar": "avatars/Avatar_Von_Lycaon.webp"
+    },
+    {
       "nick": "ME",
       "points": "107235",
       "uid": "1500970079",
@@ -423,13 +430,6 @@
       "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
     },
     {
-      "nick": "NX",
-      "points": "98467",
-      "uid": "1500133411",
-      "id": "b076d064",
-      "avatar": "avatars/Avatar_Von_Lycaon.webp"
-    },
-    {
       "nick": "DS",
       "points": "97482",
       "uid": "1502578143",
@@ -570,6 +570,13 @@
       "avatar": "avatars/Avatar_Nangong_Yu.webp"
     },
     {
+      "nick": "KE",
+      "points": "87778",
+      "uid": "1507829753",
+      "id": "6c62e131",
+      "avatar": "avatars/avatar_phoenix.png"
+    },
+    {
       "nick": "АА",
       "points": "87309",
       "uid": "1500172865",
@@ -589,13 +596,6 @@
       "uid": "1503040649",
       "id": "e16d863f",
       "avatar": "avatars/Avatar_Ju_Fufu.webp"
-    },
-    {
-      "nick": "KE",
-      "points": "86922",
-      "uid": "1507829753",
-      "id": "6c62e131",
-      "avatar": "avatars/avatar_phoenix.png"
     },
     {
       "nick": "FL",
@@ -647,6 +647,6 @@
       "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
     }
   ],
-  "savedAt": "2026-12-04T21:00:43.804Z",
+  "savedAt": "2026-12-05T14:02:03.625Z",
   "type": "defence"
 }
