@@ -20,16 +20,24 @@
       "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
     },
     {
+      "nick": "TX",
+      "test": "157654",
+      "stamina": "",
+      "uid": "1500876572",
+      "id": "1a426c64",
+      "avatar": "avatars/Avatar_Tempered_Crown.webp"
+    },
+    {
       "nick": "SD",
       "test": "156314",
-      "stamina": "32050",
+      "stamina": "33299",
       "uid": "1504108871",
       "id": "f300adf2",
       "avatar": "avatars/Avatar_robin.png"
     },
     {
       "nick": "MW",
-      "test": "153591",
+      "test": "154112",
       "stamina": "",
       "uid": "1500045352",
       "id": "404cdd7b",
@@ -348,6 +356,14 @@
       "avatar": "avatars/Avatar_Fragrant_Infusion.webp"
     },
     {
+      "nick": "FL",
+      "test": "81213",
+      "stamina": "",
+      "uid": "1504597779",
+      "id": "a3010121",
+      "avatar": "avatars/Avatar_Remielle_Dan.webp"
+    },
+    {
       "nick": "LY",
       "test": "80009",
       "stamina": "",
@@ -362,14 +378,6 @@
       "uid": "1500275373",
       "id": "c252c99d",
       "avatar": "avatars/Avatar_Camera_Sense.webp"
-    },
-    {
-      "nick": "FL",
-      "test": "77663",
-      "stamina": "",
-      "uid": "1504597779",
-      "id": "a3010121",
-      "avatar": "avatars/Avatar_Remielle_Dan.webp"
     },
     {
       "nick": "KA",
@@ -444,6 +452,14 @@
       "avatar": "avatars/Avatar_Default_Pig.webp"
     },
     {
+      "nick": "DR",
+      "test": "67203",
+      "stamina": "",
+      "uid": "1504484878",
+      "id": "04e9418e",
+      "avatar": "avatars/Avatar_Evelyn_Chevalier.webp"
+    },
+    {
       "nick": "YO",
       "test": "66900",
       "stamina": "",
@@ -468,6 +484,6 @@
       "avatar": "avatars/Avatar_Zhao.webp"
     }
   ],
-  "savedAt": "2026-12-06T01:16:20.108Z",
+  "savedAt": "2026-12-06T20:32:41.091Z",
   "type": "assault"
 }

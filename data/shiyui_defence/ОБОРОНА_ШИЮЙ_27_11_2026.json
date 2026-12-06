@@ -39,6 +39,13 @@
       "avatar": "avatars/ridu_09_26.png"
     },
     {
+      "nick": "WR",
+      "points": "130356",
+      "uid": "1500598012",
+      "id": "494f55c7",
+      "avatar": "avatars/Avatar_Tempered_Crown.webp"
+    },
+    {
       "nick": "ЖЯ",
       "points": "129161",
       "uid": "1500404468",
@@ -51,13 +58,6 @@
       "uid": "1500926034",
       "id": "3286b2f3",
       "avatar": "avatars/Avatar_Starlight_-_Billy_Kid.webp"
-    },
-    {
-      "nick": "WR",
-      "points": "126255",
-      "uid": "1500598012",
-      "id": "494f55c7",
-      "avatar": "avatars/Avatar_Tempered_Crown.webp"
     },
     {
       "nick": "SD",
@@ -253,6 +253,13 @@
       "uid": "1500493869",
       "id": "cceac96c",
       "avatar": "avatars/Avatar_Qingyi.webp"
+    },
+    {
+      "nick": "NA",
+      "points": "106769",
+      "uid": "1501165637",
+      "id": "fc255113",
+      "avatar": "avatars/Avatar_Tempered_Crown.webp"
     },
     {
       "nick": "NE",
@@ -577,6 +584,13 @@
       "avatar": "avatars/Avatar_Nangong_Yu.webp"
     },
     {
+      "nick": "FL",
+      "points": "87935",
+      "uid": "1504597779",
+      "id": "a3010121",
+      "avatar": "avatars/Avatar_Remielle_Dan.webp"
+    },
+    {
       "nick": "KE",
       "points": "87778",
       "uid": "1507829753",
@@ -603,13 +617,6 @@
       "uid": "1503040649",
       "id": "e16d863f",
       "avatar": "avatars/Avatar_Ju_Fufu.webp"
-    },
-    {
-      "nick": "FL",
-      "points": "86604",
-      "uid": "1504597779",
-      "id": "a3010121",
-      "avatar": "avatars/Avatar_Remielle_Dan.webp"
     },
     {
       "nick": "HN",
@@ -654,6 +661,6 @@
       "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
     }
   ],
-  "savedAt": "2026-12-06T01:16:39.200Z",
+  "savedAt": "2026-12-06T20:34:48.314Z",
   "type": "defence"
 }
