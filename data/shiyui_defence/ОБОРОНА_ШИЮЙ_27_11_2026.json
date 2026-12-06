@@ -22,7 +22,7 @@
       "points": "137069",
       "uid": "1504108871",
       "id": "f300adf2",
-      "avatar": "avatars/belle_wise_b_p_2.png"
+      "avatar": "avatars/Avatar_robin.png"
     },
     {
       "nick": "MW",
@@ -53,6 +53,13 @@
       "avatar": "avatars/Avatar_Starlight_-_Billy_Kid.webp"
     },
     {
+      "nick": "WR",
+      "points": "126255",
+      "uid": "1500598012",
+      "id": "494f55c7",
+      "avatar": "avatars/Avatar_Tempered_Crown.webp"
+    },
+    {
       "nick": "SD",
       "points": "124340",
       "uid": "1503980667",
@@ -81,13 +88,6 @@
       "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
     },
     {
-      "nick": "WR",
-      "points": "121512",
-      "uid": "1500598012",
-      "id": "494f55c7",
-      "avatar": "avatars/Avatar_Tempered_Crown.webp"
-    },
-    {
       "nick": "CЫ",
       "points": "118670",
       "uid": "1506627108",
@@ -100,6 +100,13 @@
       "uid": "1500026624",
       "id": "5d790795",
       "avatar": "avatars/Avatar_Crowned_by_Waves_Apex.webp"
+    },
+    {
+      "nick": "BN",
+      "points": "116151",
+      "uid": "1500403880",
+      "id": "e456a704",
+      "avatar": "avatars/avatar_phoenix.png"
     },
     {
       "nick": "YY",
@@ -647,6 +654,6 @@
       "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
     }
   ],
-  "savedAt": "2026-12-05T14:02:03.625Z",
+  "savedAt": "2026-12-06T01:16:39.200Z",
   "type": "defence"
 }
