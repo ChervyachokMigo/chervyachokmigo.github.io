@@ -89,7 +89,7 @@
     },
     {
       "nick": "CЫ",
-      "points": "118670",
+      "points": "119915",
       "uid": "1506627108",
       "id": "838cc2f0",
       "avatar": "avatars/Avatar_Banyue.webp"
@@ -100,6 +100,13 @@
       "uid": "1500026624",
       "id": "5d790795",
       "avatar": "avatars/Avatar_Crowned_by_Waves_Apex.webp"
+    },
+    {
+      "nick": "RN",
+      "points": "117792",
+      "uid": "1500158745",
+      "id": "c0efc449",
+      "avatar": "avatars/Avatar_Remielle_Dan.webp"
     },
     {
       "nick": "BN",
@@ -186,18 +193,18 @@
       "avatar": "avatars/Avatar_Norma_Hollowell.webp"
     },
     {
+      "nick": "NX",
+      "points": "109936",
+      "uid": "1500133411",
+      "id": "b076d064",
+      "avatar": "avatars/Avatar_Von_Lycaon.webp"
+    },
+    {
       "nick": "HA",
       "points": "109754",
       "uid": "1505681561",
       "id": "ef669066",
       "avatar": "avatars/Avatar_Zhu_Yuan.webp"
-    },
-    {
-      "nick": "RN",
-      "points": "109572",
-      "uid": "1500158745",
-      "id": "c0efc449",
-      "avatar": "avatars/Avatar_Remielle_Dan.webp"
     },
     {
       "nick": "TЙ",
@@ -232,13 +239,6 @@
       "points": "108035",
       "id": "2e6c7a60",
       "avatar": "avatars/Avatar_Zhu_Yuan.webp"
-    },
-    {
-      "nick": "NX",
-      "points": "107843",
-      "uid": "1500133411",
-      "id": "b076d064",
-      "avatar": "avatars/Avatar_Von_Lycaon.webp"
     },
     {
       "nick": "ME",
@@ -556,6 +556,13 @@
       "avatar": "avatars/Avatar_Claret_Flint.webp"
     },
     {
+      "nick": "KA",
+      "points": "90131",
+      "uid": "1501161441",
+      "id": "852700f8",
+      "avatar": "avatars/avatar_eldreda_2.png"
+    },
+    {
       "nick": "BN",
       "points": "88706",
       "uid": "1500011608",
@@ -661,6 +668,6 @@
       "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
     }
   ],
-  "savedAt": "2026-12-06T20:34:48.314Z",
+  "savedAt": "2026-12-09T00:33:23.264Z",
   "type": "defence"
 }
