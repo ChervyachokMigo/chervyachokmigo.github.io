@@ -88,6 +88,13 @@
       "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
     },
     {
+      "nick": "RN",
+      "points": "119931",
+      "uid": "1500158745",
+      "id": "c0efc449",
+      "avatar": "avatars/Avatar_Remielle_Dan.webp"
+    },
+    {
       "nick": "CЫ",
       "points": "119915",
       "uid": "1506627108",
@@ -102,11 +109,11 @@
       "avatar": "avatars/Avatar_Crowned_by_Waves_Apex.webp"
     },
     {
-      "nick": "RN",
-      "points": "117792",
-      "uid": "1500158745",
-      "id": "c0efc449",
-      "avatar": "avatars/Avatar_Remielle_Dan.webp"
+      "nick": "YU",
+      "points": "117164",
+      "uid": "1500384615",
+      "id": "d3a00e9f",
+      "avatar": "avatars/Avatar_Default_Anonymous.webp"
     },
     {
       "nick": "BN",
@@ -235,6 +242,13 @@
       "avatar": "avatars/Avatar_Tempered_Crown.webp"
     },
     {
+      "nick": "RF",
+      "points": "108464",
+      "uid": "1500780774",
+      "id": "4b7676fd",
+      "avatar": "avatars/Avatar_A_Flavorful_Journey_Home.webp"
+    },
+    {
       "nick": "DL",
       "points": "108035",
       "id": "2e6c7a60",
@@ -281,6 +295,13 @@
       "uid": "1507195484",
       "id": "32070fbb",
       "avatar": "avatars/Avatar_Pulchra_Fellini.webp"
+    },
+    {
+      "nick": "WE",
+      "points": "106018",
+      "uid": "1500091201",
+      "id": "cca1a928",
+      "avatar": "avatars/Avatar_Default_Anonymous.webp"
     },
     {
       "nick": "KI",
@@ -330,13 +351,6 @@
       "uid": "1500498725",
       "id": "cbbbd416",
       "avatar": "avatars/Avatar_Seed.webp"
-    },
-    {
-      "nick": "RF",
-      "points": "102820",
-      "uid": "1500780774",
-      "id": "4b7676fd",
-      "avatar": "avatars/Avatar_A_Flavorful_Journey_Home.webp"
     },
     {
       "nick": "HY",
@@ -640,6 +654,13 @@
       "avatar": "avatars/Avatar_Default_Anonymous.webp"
     },
     {
+      "nick": "БВ",
+      "points": "85186",
+      "uid": "1506557141",
+      "id": "41467095",
+      "avatar": "avatars/Avatar_The_Best_Gift.webp"
+    },
+    {
       "nick": "MA",
       "points": "85017",
       "uid": "1500075825",
@@ -668,6 +689,6 @@
       "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
     }
   ],
-  "savedAt": "2026-12-09T00:33:23.264Z",
+  "savedAt": "2026-12-09T23:23:37.513Z",
   "type": "defence"
 }
