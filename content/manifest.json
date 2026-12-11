@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-10T11:16:26.199Z",
+  "generatedAt": "2026-12-11T15:51:41.947Z",
   "assault": {
     "folder": "data/deadly_assault",
     "files": [
       {
         "file": "ОПАСНЫЙ_ШТУРМ_02_12_2026.json",
         "title": "ОПАСНЫЙ ШТУРМ 02 12 2026",
-        "savedAt": "2026-12-09T16:57:53.030Z",
-        "rows": 71
+        "savedAt": "2026-12-11T02:40:16.860Z",
+        "rows": 72
       },
       {
         "file": "ОПАСНЫЙ_ШТУРМ_23_10_2026.json",
@@ -47,8 +47,8 @@
       {
         "file": "ОБОРОНА_ШИЮЙ_27_11_2026.json",
         "title": "ОБОРОНА ШИЮЙ 27 11 2026",
-        "savedAt": "2026-12-09T23:23:37.513Z",
-        "rows": 98
+        "savedAt": "2026-12-11T02:58:56.630Z",
+        "rows": 107
       },
       {
         "file": "ОБОРОНА_ШИЮЙ_30_10_2026.json",
@@ -127,6 +127,7 @@
     "avatar_dracena_3": "avatars/avatar_dracena_3.png",
     "Avatar_Efficient_Summer_Getaway_Plan": "avatars/Avatar_Efficient_Summer_Getaway_Plan.webp",
     "avatar_eldreda_2": "avatars/avatar_eldreda_2.png",
+    "avatar_eldreda_4": "avatars/avatar_eldreda_4.png",
     "Avatar_Ellen_Joe": "avatars/Avatar_Ellen_Joe.webp",
     "Avatar_Endless_Ascension_Smooth_Path": "avatars/Avatar_Endless_Ascension_Smooth_Path.webp",
     "Avatar_Endless_Last_Stand_-_Impasse": "avatars/Avatar_Endless_Last_Stand_-_Impasse.webp",

@@ -43,14 +43,14 @@
       "points": "130356",
       "uid": "1500598012",
       "id": "494f55c7",
-      "avatar": "avatars/Avatar_Tempered_Crown.webp"
+      "avatar": "avatars/Avatar_Jane_Doe.webp"
     },
     {
       "nick": "ЖЯ",
       "points": "129161",
       "uid": "1500404468",
       "id": "4857bd72",
-      "avatar": "avatars/Avatar_dracena.png"
+      "avatar": "avatars/Avatar_Sunna.webp"
     },
     {
       "nick": "BO",
@@ -120,14 +120,27 @@
       "points": "116151",
       "uid": "1500403880",
       "id": "e456a704",
-      "avatar": "avatars/avatar_phoenix.png"
+      "avatar": "avatars/avatar_eldreda_4.png"
     },
     {
       "nick": "YY",
       "points": "116148",
       "uid": "1500693281",
       "id": "02f35ac4",
-      "avatar": "avatars/Avatar_Tempered_Crown.webp"
+      "avatar": "avatars/Avatar_Koleda_Belobog.webp"
+    },
+    {
+      "nick": "MA",
+      "points": "115539",
+      "id": "c7941b69",
+      "avatar": "avatars/Avatar_lundverna.png"
+    },
+    {
+      "nick": "TB",
+      "points": "115368",
+      "uid": "1500008679",
+      "id": "7ebf1e52",
+      "avatar": "avatars/Avatar_Ye_Shunguang.webp"
     },
     {
       "nick": "КИ",
@@ -135,6 +148,13 @@
       "uid": "1500001396",
       "id": "fde6f094",
       "avatar": "avatars/Avatar_Norma_Hollowell.webp"
+    },
+    {
+      "nick": "АТ",
+      "points": "114679",
+      "uid": "1500042543",
+      "id": "c0b6877f",
+      "avatar": "avatars/Avatar_Cissia.webp"
     },
     {
       "nick": "SC",
@@ -162,7 +182,7 @@
       "points": "111187",
       "uid": "1500222284",
       "id": "1b8aa508",
-      "avatar": "avatars/Avatar_Tempered_Crown.webp"
+      "avatar": "avatars/avatar_dracena_2.png"
     },
     {
       "nick": "ZE",
@@ -235,6 +255,13 @@
       "avatar": "avatars/Avatar_Banyue.webp"
     },
     {
+      "nick": "VD",
+      "points": "108787",
+      "uid": "1500162507",
+      "id": "445be54d",
+      "avatar": "avatars/avatar_dracena_3.png"
+    },
+    {
       "nick": "A0",
       "points": "108593",
       "uid": "1501619475",
@@ -262,6 +289,12 @@
       "avatar": "avatars/avatar_dracena_2.png"
     },
     {
+      "nick": "DR",
+      "points": "107213",
+      "id": "35cb9028",
+      "avatar": "avatars/Avatar_Default_Cat.webp"
+    },
+    {
       "nick": "ED",
       "points": "107077",
       "uid": "1500493869",
@@ -281,13 +314,6 @@
       "uid": "1501686261",
       "id": "4959b51f",
       "avatar": "avatars/Avatar_Default_Anonymous.webp"
-    },
-    {
-      "nick": "TB",
-      "points": "106454",
-      "uid": "1500008679",
-      "id": "7ebf1e52",
-      "avatar": "avatars/Avatar_Ye_Shunguang.webp"
     },
     {
       "nick": "ЧЦ",
@@ -339,13 +365,6 @@
       "avatar": "avatars/Avatar_Starlight_-_Billy_Kid.webp"
     },
     {
-      "nick": "АТ",
-      "points": "103848",
-      "uid": "1500042543",
-      "id": "c0b6877f",
-      "avatar": "avatars/Avatar_Cissia.webp"
-    },
-    {
       "nick": "DI",
       "points": "103666",
       "uid": "1500498725",
@@ -353,11 +372,18 @@
       "avatar": "avatars/Avatar_Seed.webp"
     },
     {
+      "nick": "HO",
+      "points": "102807",
+      "uid": "1500776148",
+      "id": "ae6c79d1",
+      "avatar": "avatars/Avatar_A_Flavorful_Journey_Home.webp"
+    },
+    {
       "nick": "HY",
       "points": "102723",
       "uid": "1503167752",
       "id": "b40f9b6b",
-      "avatar": "avatars/Avatar_Tempered_Crown.webp"
+      "avatar": "avatars/Avatar_Jane_Doe.webp"
     },
     {
       "nick": "PN",
@@ -407,6 +433,13 @@
       "uid": "1505164562",
       "id": "e4f461c2",
       "avatar": "avatars/Avatar_%2522My_Love_For_You%2522.webp"
+    },
+    {
+      "nick": "KA",
+      "points": "100742",
+      "uid": "1500175306",
+      "id": "f7dbdff4",
+      "avatar": "avatars/Avatar_Ukinami_Yuzuha.webp"
     },
     {
       "nick": "D4",
@@ -472,13 +505,6 @@
       "avatar": "avatars/Avatar_Evelyn_Chevalier.webp"
     },
     {
-      "nick": "KA",
-      "points": "97374",
-      "uid": "1500175306",
-      "id": "f7dbdff4",
-      "avatar": "avatars/Avatar_Ukinami_Yuzuha.webp"
-    },
-    {
       "nick": "NS",
       "points": "97082",
       "uid": "1500304364",
@@ -535,13 +561,6 @@
       "avatar": "avatars/Avatar_Ben_Bigger.webp"
     },
     {
-      "nick": "HO",
-      "points": "92823",
-      "uid": "1500776148",
-      "id": "ae6c79d1",
-      "avatar": "avatars/Avatar_A_Flavorful_Journey_Home.webp"
-    },
-    {
       "nick": "КА",
       "points": "92101",
       "uid": "1506703771",
@@ -563,6 +582,13 @@
       "avatar": "avatars/Avatar_Grace_Howard.webp"
     },
     {
+      "nick": "EH",
+      "points": "90428",
+      "uid": "1500468529",
+      "id": "85bb56b3",
+      "avatar": "avatars/Avatar_Ellen_Joe.webp"
+    },
+    {
       "nick": "ML",
       "points": "90217",
       "uid": "1500081865",
@@ -575,6 +601,13 @@
       "uid": "1501161441",
       "id": "852700f8",
       "avatar": "avatars/avatar_eldreda_2.png"
+    },
+    {
+      "nick": "ZA",
+      "points": "89300",
+      "uid": "1500367829",
+      "id": "5aca9ba3",
+      "avatar": "avatars/Avatar_Pulchra_Fellini.webp"
     },
     {
       "nick": "BN",
@@ -682,13 +715,41 @@
       "avatar": "avatars/Avatar_Default_Anonymous.webp"
     },
     {
+      "nick": "LT",
+      "points": "82521",
+      "uid": "1500519120",
+      "id": "f816cb47",
+      "avatar": "avatars/Avatar_Anby_Demara.webp"
+    },
+    {
+      "nick": "LR",
+      "points": "81841",
+      "uid": "1501541747",
+      "id": "dd392274",
+      "avatar": "avatars/Avatar_Caesar_King.webp"
+    },
+    {
       "nick": "KK",
       "points": "81788",
       "uid": "1500054473",
       "id": "e9374be8",
       "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
+    },
+    {
+      "nick": "AA",
+      "points": "81628",
+      "uid": "1500007164",
+      "id": "8d8f469e",
+      "avatar": "avatars/Avatar_Endless_Ascension_Smooth_Path.webp"
+    },
+    {
+      "nick": "KA",
+      "points": "81219",
+      "uid": "1500061295",
+      "id": "14a111dd",
+      "avatar": "avatars/Avatar_Deadly_Assault_Line_Breaker.webp"
     }
   ],
-  "savedAt": "2026-12-09T23:23:37.513Z",
+  "savedAt": "2026-12-11T02:58:56.630Z",
   "type": "defence"
 }
