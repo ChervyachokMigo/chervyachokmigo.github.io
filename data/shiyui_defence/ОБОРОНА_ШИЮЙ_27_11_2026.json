@@ -1,7 +1,7 @@
 {
   "version": 1,
   "title": "ОБОРОНА ШИЮЙ 27 11 2026",
-  "locked": false,
+  "locked": true,
   "rows": [
     {
       "nick": "MS",
@@ -132,6 +132,7 @@
     {
       "nick": "MA",
       "points": "115539",
+      "uid": "1501457453",
       "id": "c7941b69",
       "avatar": "avatars/Avatar_lundverna.png"
     },
@@ -291,6 +292,7 @@
     {
       "nick": "DR",
       "points": "107213",
+      "uid": "1500040066",
       "id": "35cb9028",
       "avatar": "avatars/Avatar_Default_Cat.webp"
     },
@@ -306,7 +308,7 @@
       "points": "106769",
       "uid": "1501165637",
       "id": "fc255113",
-      "avatar": "avatars/Avatar_Tempered_Crown.webp"
+      "avatar": "avatars/belle_wise_event.png"
     },
     {
       "nick": "NE",
@@ -750,6 +752,6 @@
       "avatar": "avatars/Avatar_Deadly_Assault_Line_Breaker.webp"
     }
   ],
-  "savedAt": "2026-12-11T02:58:56.630Z",
+  "savedAt": "2026-12-11T16:02:00.742Z",
   "type": "defence"
 }

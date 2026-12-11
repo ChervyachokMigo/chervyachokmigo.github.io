@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:51:41.947Z",
+  "generatedAt": "2026-12-11T16:05:31.014Z",
   "assault": {
     "folder": "data/deadly_assault",
     "files": [
@@ -45,9 +45,15 @@
     "folder": "data/shiyui_defence",
     "files": [
       {
+        "file": "ОБОРОНА_ШИЮЙ_11_12_2026.json",
+        "title": "ОБОРОНА ШИЮЙ 11 12 2026",
+        "savedAt": "2026-12-11T16:04:55.056Z",
+        "rows": 41
+      },
+      {
         "file": "ОБОРОНА_ШИЮЙ_27_11_2026.json",
         "title": "ОБОРОНА ШИЮЙ 27 11 2026",
-        "savedAt": "2026-12-11T02:58:56.630Z",
+        "savedAt": "2026-12-11T16:02:00.742Z",
         "rows": 107
       },
       {
