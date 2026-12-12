@@ -117,7 +117,7 @@
     },
     {
       "nick": "BO",
-      "test": "116259",
+      "test": "116658",
       "stamina": "",
       "uid": "1500926034",
       "id": "3286b2f3",
@@ -198,7 +198,7 @@
     {
       "nick": "YY",
       "test": "101861",
-      "stamina": "",
+      "stamina": "31555",
       "uid": "1500693281",
       "id": "02f35ac4",
       "avatar": "avatars/Avatar_Koleda_Belobog.webp"
@@ -436,6 +436,14 @@
       "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
     },
     {
+      "nick": "WE",
+      "test": "78955",
+      "stamina": "",
+      "uid": "1500091201",
+      "id": "cca1a928",
+      "avatar": "avatars/Avatar_Default_Anonymous.webp"
+    },
+    {
       "nick": "NE",
       "test": "78065",
       "stamina": "",
@@ -580,6 +588,6 @@
       "avatar": "avatars/Avatar_Zhao.webp"
     }
   ],
-  "savedAt": "2026-12-11T02:40:16.860Z",
+  "savedAt": "2026-12-12T14:03:23.956Z",
   "type": "assault"
 }
