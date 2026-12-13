@@ -60,6 +60,14 @@
       "avatar": "avatars/Avatar_Sunna.webp"
     },
     {
+      "nick": "ED",
+      "test": "136903",
+      "stamina": "",
+      "uid": "1500493869",
+      "id": "cceac96c",
+      "avatar": "avatars/Avatar_Qingyi.webp"
+    },
+    {
       "nick": "WR",
       "test": "135555",
       "stamina": "",
@@ -68,12 +76,12 @@
       "avatar": "avatars/Avatar_Jane_Doe.webp"
     },
     {
-      "nick": "ED",
-      "test": "127660",
-      "stamina": "",
-      "uid": "1500493869",
-      "id": "cceac96c",
-      "avatar": "avatars/Avatar_Qingyi.webp"
+      "nick": "YY",
+      "test": "135442",
+      "stamina": "31555",
+      "uid": "1500693281",
+      "id": "02f35ac4",
+      "avatar": "avatars/Avatar_Koleda_Belobog.webp"
     },
     {
       "nick": "PO",
@@ -114,6 +122,14 @@
       "uid": "1504923971",
       "id": "0a6c230f",
       "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
+      "nick": "HY",
+      "test": "116949",
+      "stamina": "",
+      "uid": "1503167752",
+      "id": "b40f9b6b",
+      "avatar": "avatars/Avatar_Jane_Doe.webp"
     },
     {
       "nick": "BO",
@@ -180,14 +196,6 @@
       "avatar": "avatars/Avatar_Tempered_Crown.webp"
     },
     {
-      "nick": "HY",
-      "test": "103659",
-      "stamina": "",
-      "uid": "1503167752",
-      "id": "b40f9b6b",
-      "avatar": "avatars/Avatar_Jane_Doe.webp"
-    },
-    {
       "nick": "KA",
       "test": "103322",
       "stamina": "",
@@ -196,12 +204,12 @@
       "avatar": "avatars/Avatar_Norma_Hollowell.webp"
     },
     {
-      "nick": "YY",
-      "test": "101861",
-      "stamina": "31555",
-      "uid": "1500693281",
-      "id": "02f35ac4",
-      "avatar": "avatars/Avatar_Koleda_Belobog.webp"
+      "nick": "AM",
+      "test": "102193",
+      "stamina": "",
+      "uid": "1503415678",
+      "id": "384f85ed",
+      "avatar": "avatars/Avatar_Velina_Airgid.webp"
     },
     {
       "nick": "BN",
@@ -228,12 +236,12 @@
       "avatar": "avatars/Avatar_Banyue.webp"
     },
     {
-      "nick": "AM",
-      "test": "99451",
+      "nick": "BR",
+      "test": "98472",
       "stamina": "",
-      "uid": "1503415678",
-      "id": "384f85ed",
-      "avatar": "avatars/Avatar_Velina_Airgid.webp"
+      "uid": "1500026624",
+      "id": "5d790795",
+      "avatar": "avatars/Avatar_Crowned_by_Waves_Apex.webp"
     },
     {
       "nick": "КИ",
@@ -250,14 +258,6 @@
       "uid": "1500014449",
       "id": "e1ef8900",
       "avatar": "avatars/Avatar_Alice_Thymefield.webp"
-    },
-    {
-      "nick": "BR",
-      "test": "97236",
-      "stamina": "",
-      "uid": "1500026624",
-      "id": "5d790795",
-      "avatar": "avatars/Avatar_Crowned_by_Waves_Apex.webp"
     },
     {
       "nick": "KR",
@@ -340,6 +340,14 @@
       "avatar": "avatars/Avatar_Nicole_Demara.webp"
     },
     {
+      "nick": "ИН",
+      "test": "89791",
+      "stamina": "",
+      "uid": "1500878182",
+      "id": "74f46a58",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
       "nick": "LE",
       "test": "89505",
       "stamina": "",
@@ -412,12 +420,28 @@
       "avatar": "avatars/Avatar_Ellen_Joe.webp"
     },
     {
+      "nick": "KP",
+      "test": "81954",
+      "stamina": "",
+      "uid": "1500281248",
+      "id": "fd20d6c3",
+      "avatar": "avatars/Avatar_Zhu_Yuan.webp"
+    },
+    {
       "nick": "BA",
       "test": "81707",
       "stamina": "",
       "uid": "1501224287",
       "id": "c7d53ee6",
       "avatar": "avatars/Avatar_Aria.webp"
+    },
+    {
+      "nick": "LN",
+      "test": "81258",
+      "stamina": "",
+      "uid": "1505978131",
+      "id": "0951caa8",
+      "avatar": "avatars/Avatar_Ukinami_Yuzuha.webp"
     },
     {
       "nick": "FL",
@@ -508,14 +532,6 @@
       "avatar": "avatars/Avatar_Von_Lycaon.webp"
     },
     {
-      "nick": "KP",
-      "test": "71972",
-      "stamina": "",
-      "uid": "1500281248",
-      "id": "fd20d6c3",
-      "avatar": "avatars/Avatar_Zhu_Yuan.webp"
-    },
-    {
       "nick": "SN",
       "test": "71390",
       "stamina": "",
@@ -588,6 +604,6 @@
       "avatar": "avatars/Avatar_Zhao.webp"
     }
   ],
-  "savedAt": "2026-12-12T14:03:23.956Z",
+  "savedAt": "2026-12-13T12:31:44.427Z",
   "type": "assault"
 }
