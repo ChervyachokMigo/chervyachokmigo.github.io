@@ -25,11 +25,18 @@
       "avatar": "avatars/Avatar_Tempered_Crown.webp"
     },
     {
+      "nick": "SD",
+      "points": "136909",
+      "uid": "1504108871",
+      "id": "f300adf2",
+      "avatar": "avatars/Avatar_Jane_Doe.webp"
+    },
+    {
       "nick": "YY",
       "points": "135041",
       "uid": "1500693281",
       "id": "02f35ac4",
-      "avatar": "avatars/Avatar_Koleda_Belobog.webp"
+      "avatar": "avatars/Avatar_Tempered_Crown.webp"
     },
     {
       "nick": "ЖЯ",
@@ -37,6 +44,13 @@
       "uid": "1500404468",
       "id": "4857bd72",
       "avatar": "avatars/Avatar_Sunna.webp"
+    },
+    {
+      "nick": "ВА",
+      "points": "130536",
+      "uid": "1500001476",
+      "id": "98ed7026",
+      "avatar": "avatars/avatar_dracena_3.png"
     },
     {
       "nick": "WR",
@@ -50,6 +64,13 @@
       "points": "128399",
       "uid": "1500222284",
       "id": "1b8aa508",
+      "avatar": "avatars/avatar_dracena_2.png"
+    },
+    {
+      "nick": "ED",
+      "points": "127048",
+      "uid": "1500493869",
+      "id": "cceac96c",
       "avatar": "avatars/avatar_dracena_2.png"
     },
     {
@@ -72,13 +93,6 @@
       "uid": "1500158745",
       "id": "c0efc449",
       "avatar": "avatars/Avatar_Remielle_Dan.webp"
-    },
-    {
-      "nick": "ED",
-      "points": "124171",
-      "uid": "1500493869",
-      "id": "cceac96c",
-      "avatar": "avatars/Avatar_Qingyi.webp"
     },
     {
       "nick": "BO",
@@ -165,6 +179,13 @@
       "avatar": "avatars/Avatar_Norma_Hollowell.webp"
     },
     {
+      "nick": "KE",
+      "points": "110073",
+      "uid": "1507829753",
+      "id": "6c62e131",
+      "avatar": "avatars/avatar_phoenix.png"
+    },
+    {
       "nick": "TB",
       "points": "109513",
       "uid": "1500008679",
@@ -177,13 +198,6 @@
       "uid": "1503415678",
       "id": "384f85ed",
       "avatar": "avatars/Avatar_Velina_Airgid.webp"
-    },
-    {
-      "nick": "KE",
-      "points": "108545",
-      "uid": "1507829753",
-      "id": "6c62e131",
-      "avatar": "avatars/avatar_phoenix.png"
     },
     {
       "nick": "MR",
@@ -204,7 +218,7 @@
       "points": "107616",
       "uid": "1500317125",
       "id": "77126928",
-      "avatar": ""
+      "avatar": "avatars/ridu_09_26.png"
     },
     {
       "nick": "AG",
@@ -298,6 +312,13 @@
       "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
     },
     {
+      "nick": "ИН",
+      "points": "101639",
+      "uid": "1500878182",
+      "id": "74f46a58",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
       "nick": "ФА",
       "points": "101401",
       "uid": "1503733643",
@@ -375,18 +396,18 @@
       "avatar": "avatars/Avatar_Aria.webp"
     },
     {
+      "nick": "BR",
+      "points": "99134",
+      "uid": "1500026624",
+      "id": "5d790795",
+      "avatar": "avatars/Avatar_Crowned_by_Waves_Apex.webp"
+    },
+    {
       "nick": "KA",
       "points": "99002",
       "uid": "1500175306",
       "id": "f7dbdff4",
       "avatar": "avatars/Avatar_Ukinami_Yuzuha.webp"
-    },
-    {
-      "nick": "BR",
-      "points": "98435",
-      "uid": "1500026624",
-      "id": "5d790795",
-      "avatar": "avatars/Avatar_Crowned_by_Waves_Apex.webp"
     },
     {
       "nick": "DS",
@@ -422,6 +443,13 @@
       "uid": "1500010774",
       "id": "17f7166a",
       "avatar": "avatars/Avatar_Fragrant_Infusion.webp"
+    },
+    {
+      "nick": "АТ",
+      "points": "92499",
+      "uid": "1500042543",
+      "id": "c0b6877f",
+      "avatar": "avatars/Avatar_Cissia.webp"
     },
     {
       "nick": "CL",
@@ -543,6 +571,6 @@
       "avatar": "avatars/Avatar_robin.png"
     }
   ],
-  "savedAt": "2026-12-13T12:31:50.898Z",
+  "savedAt": "2026-12-14T15:40:22.453Z",
   "type": "defence"
 }
