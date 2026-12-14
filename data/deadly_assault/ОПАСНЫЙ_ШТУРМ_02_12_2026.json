@@ -92,6 +92,14 @@
       "avatar": "avatars/Avatar_Alice_Thymefield.webp"
     },
     {
+      "nick": "MK",
+      "test": "125793",
+      "stamina": "",
+      "uid": "1504041820",
+      "id": "ff9e52d3",
+      "avatar": "avatars/Avatar_Burnice_White.webp"
+    },
+    {
       "nick": "ZE",
       "test": "123609",
       "stamina": "",
@@ -612,6 +620,6 @@
       "avatar": "avatars/Avatar_Zhao.webp"
     }
   ],
-  "savedAt": "2026-12-14T15:40:02.620Z",
+  "savedAt": "2026-12-14T16:56:18.904Z",
   "type": "assault"
 }

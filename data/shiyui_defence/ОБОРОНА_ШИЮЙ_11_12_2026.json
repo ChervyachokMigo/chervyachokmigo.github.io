@@ -46,6 +46,13 @@
       "avatar": "avatars/Avatar_Sunna.webp"
     },
     {
+      "nick": "MK",
+      "points": "132796",
+      "uid": "1504041820",
+      "id": "ff9e52d3",
+      "avatar": "avatars/Avatar_Burnice_White.webp"
+    },
+    {
       "nick": "ВА",
       "points": "130536",
       "uid": "1500001476",
@@ -571,6 +578,6 @@
       "avatar": "avatars/Avatar_robin.png"
     }
   ],
-  "savedAt": "2026-12-14T15:40:22.453Z",
+  "savedAt": "2026-12-14T16:56:18.839Z",
   "type": "defence"
 }
