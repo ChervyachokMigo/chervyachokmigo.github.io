@@ -1,7 +1,7 @@
 {
   "version": 1,
   "title": "ОПАСНЫЙ ШТУРМ 20 11 2026",
-  "locked": false,
+  "locked": true,
   "rows": [
     {
       "nick": "MS",
@@ -55,6 +55,7 @@
       "nick": "MK",
       "test": "134315",
       "stamina": "30335",
+      "uid": "1504041820",
       "id": "ff9e52d3",
       "avatar": "avatars/Avatar_Burnice_White.webp"
     },
@@ -110,6 +111,7 @@
       "nick": "TЙ",
       "test": "125780",
       "stamina": "30964",
+      "uid": "1500805900",
       "id": "38b2c900",
       "avatar": "avatars/avatar_severian.png"
     },
@@ -684,6 +686,7 @@
       "nick": "LT",
       "test": "68443",
       "stamina": "",
+      "uid": "1500519120",
       "id": "f816cb47",
       "avatar": "avatars/Avatar_Anby_Demara.webp"
     },
@@ -691,6 +694,7 @@
       "nick": "WE",
       "test": "68386",
       "stamina": "",
+      "uid": "1500091201",
       "id": "cca1a928",
       "avatar": "avatars/Avatar_Default_Anonymous.webp"
     },
@@ -722,6 +726,7 @@
       "nick": "KA",
       "test": "64019",
       "stamina": "",
+      "uid": "1500061295",
       "id": "14a111dd",
       "avatar": "avatars/Avatar_Deadly_Assault_Line_Breaker.webp"
     },
@@ -734,6 +739,6 @@
       "avatar": "avatars/Avatar_Soldier_11.webp"
     }
   ],
-  "savedAt": "2026-12-02T21:50:59.439Z",
+  "savedAt": "2026-12-14T17:22:40.389Z",
   "type": "assault"
 }

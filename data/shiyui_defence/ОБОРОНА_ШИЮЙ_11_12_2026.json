@@ -67,17 +67,17 @@
       "avatar": "avatars/Avatar_Jane_Doe.webp"
     },
     {
+      "nick": "ED",
+      "points": "129697",
+      "uid": "1500493869",
+      "id": "cceac96c",
+      "avatar": "avatars/avatar_dracena_2.png"
+    },
+    {
       "nick": "MH",
       "points": "128399",
       "uid": "1500222284",
       "id": "1b8aa508",
-      "avatar": "avatars/avatar_dracena_2.png"
-    },
-    {
-      "nick": "ED",
-      "points": "127048",
-      "uid": "1500493869",
-      "id": "cceac96c",
       "avatar": "avatars/avatar_dracena_2.png"
     },
     {
@@ -305,6 +305,13 @@
       "avatar": "avatars/Avatar_Luciana_de_Montefio.webp"
     },
     {
+      "nick": "LA",
+      "points": "102692",
+      "uid": "1506676489",
+      "id": "5ed45566",
+      "avatar": "avatars/Avatar_Nicole_Demara.webp"
+    },
+    {
       "nick": "LE",
       "points": "102183",
       "uid": "1500358124",
@@ -324,6 +331,13 @@
       "uid": "1500878182",
       "id": "74f46a58",
       "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
+      "nick": "KA",
+      "points": "101551",
+      "uid": "1500175306",
+      "id": "f7dbdff4",
+      "avatar": "avatars/Avatar_Ukinami_Yuzuha.webp"
     },
     {
       "nick": "ФА",
@@ -347,13 +361,6 @@
       "avatar": "avatars/Avatar_%2522My_Love_For_You%2522.webp"
     },
     {
-      "nick": "LA",
-      "points": "100893",
-      "uid": "1506676489",
-      "id": "5ed45566",
-      "avatar": "avatars/Avatar_Nicole_Demara.webp"
-    },
-    {
       "nick": "KP",
       "points": "100794",
       "uid": "1500281248",
@@ -366,6 +373,13 @@
       "uid": "1506852275",
       "id": "a5cc7f88",
       "avatar": "avatars/avatar_dracena_2.png"
+    },
+    {
+      "nick": "BR",
+      "points": "100398",
+      "uid": "1500026624",
+      "id": "5d790795",
+      "avatar": "avatars/Avatar_Crowned_by_Waves_Apex.webp"
     },
     {
       "nick": "AN",
@@ -403,25 +417,18 @@
       "avatar": "avatars/Avatar_Aria.webp"
     },
     {
-      "nick": "BR",
-      "points": "99134",
-      "uid": "1500026624",
-      "id": "5d790795",
-      "avatar": "avatars/Avatar_Crowned_by_Waves_Apex.webp"
-    },
-    {
-      "nick": "KA",
-      "points": "99002",
-      "uid": "1500175306",
-      "id": "f7dbdff4",
-      "avatar": "avatars/Avatar_Ukinami_Yuzuha.webp"
-    },
-    {
       "nick": "DS",
-      "points": "96964",
+      "points": "99556",
       "uid": "1502578143",
       "id": "bf7d2db9",
       "avatar": "avatars/Avatar_Qingyi.webp"
+    },
+    {
+      "nick": "VP",
+      "points": "97769",
+      "uid": "1500010774",
+      "id": "17f7166a",
+      "avatar": "avatars/Avatar_Fragrant_Infusion.webp"
     },
     {
       "nick": "HN",
@@ -443,13 +450,6 @@
       "uid": "1500275687",
       "id": "bf52bf2a",
       "avatar": "avatars/Avatar_Ju_Fufu.webp"
-    },
-    {
-      "nick": "VP",
-      "points": "93042",
-      "uid": "1500010774",
-      "id": "17f7166a",
-      "avatar": "avatars/Avatar_Fragrant_Infusion.webp"
     },
     {
       "nick": "АТ",
@@ -506,6 +506,13 @@
       "uid": "1503040649",
       "id": "e16d863f",
       "avatar": "avatars/Avatar_Ju_Fufu.webp"
+    },
+    {
+      "nick": "TE",
+      "points": "85878",
+      "uid": "1505434395",
+      "id": "35c60b86",
+      "avatar": "avatars/Avatar_Default_Anonymous.webp"
     },
     {
       "nick": "FK",
@@ -578,6 +585,6 @@
       "avatar": "avatars/Avatar_robin.png"
     }
   ],
-  "savedAt": "2026-12-14T16:56:18.839Z",
+  "savedAt": "2026-12-16T12:39:11.683Z",
   "type": "defence"
 }
