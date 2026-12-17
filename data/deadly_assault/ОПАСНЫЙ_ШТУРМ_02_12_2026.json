@@ -22,14 +22,14 @@
     {
       "nick": "MW",
       "test": "160635",
-      "stamina": "30149",
+      "stamina": "33100",
       "uid": "1500045352",
       "id": "404cdd7b",
       "avatar": "avatars/Avatar_lundverna.png"
     },
     {
       "nick": "TX",
-      "test": "158023",
+      "test": "159520",
       "stamina": "",
       "uid": "1500876572",
       "id": "1a426c64",
@@ -190,7 +190,7 @@
     {
       "nick": "MH",
       "test": "108960",
-      "stamina": "",
+      "stamina": "31001",
       "uid": "1500222284",
       "id": "1b8aa508",
       "avatar": "avatars/avatar_dracena_2.png"
@@ -332,6 +332,14 @@
       "avatar": "avatars/Avatar_Remielle_Dan.webp"
     },
     {
+      "nick": "LA",
+      "test": "91599",
+      "stamina": "",
+      "uid": "1506676489",
+      "id": "5ed45566",
+      "avatar": "avatars/Avatar_Nicole_Demara.webp"
+    },
+    {
       "nick": "АТ",
       "test": "91540",
       "stamina": "",
@@ -354,14 +362,6 @@
       "uid": "1503724835",
       "id": "9fd21aa6",
       "avatar": "avatars/Avatar_Grace_Howard.webp"
-    },
-    {
-      "nick": "LA",
-      "test": "90325",
-      "stamina": "",
-      "uid": "1506676489",
-      "id": "5ed45566",
-      "avatar": "avatars/Avatar_Nicole_Demara.webp"
     },
     {
       "nick": "ИН",
@@ -668,6 +668,6 @@
       "avatar": "avatars/Avatar_Zhao.webp"
     }
   ],
-  "savedAt": "2026-12-16T12:38:59.682Z",
+  "savedAt": "2026-12-17T02:59:59.610Z",
   "type": "assault"
 }

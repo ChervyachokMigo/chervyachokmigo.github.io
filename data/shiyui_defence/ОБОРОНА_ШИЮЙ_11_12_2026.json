@@ -298,18 +298,18 @@
       "avatar": "avatars/Avatar_Zhu_Yuan.webp"
     },
     {
+      "nick": "LA",
+      "points": "103242",
+      "uid": "1506676489",
+      "id": "5ed45566",
+      "avatar": "avatars/Avatar_Nicole_Demara.webp"
+    },
+    {
       "nick": "TN",
       "points": "103148",
       "uid": "1500022168",
       "id": "1fbb338b",
       "avatar": "avatars/Avatar_Luciana_de_Montefio.webp"
-    },
-    {
-      "nick": "LA",
-      "points": "102692",
-      "uid": "1506676489",
-      "id": "5ed45566",
-      "avatar": "avatars/Avatar_Nicole_Demara.webp"
     },
     {
       "nick": "LE",
@@ -585,6 +585,6 @@
       "avatar": "avatars/Avatar_robin.png"
     }
   ],
-  "savedAt": "2026-12-16T12:39:11.683Z",
+  "savedAt": "2026-12-17T03:00:26.268Z",
   "type": "defence"
 }
