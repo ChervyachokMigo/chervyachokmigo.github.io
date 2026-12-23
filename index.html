@@ -19,6 +19,7 @@
     <meta name="twitter:description" content="Таблички зюзиков — рейтинги, алтари, стикеры">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="viewer.css">
+    <link rel="stylesheet" href="newyear.css">
 </head>
 <body class="index-page bases">
 
@@ -204,7 +205,15 @@
     <a class="about-fab" href="about.html" title="О сайте">?</a>
     <button class="scroll-top" id="scrollTopBtn" title="Наверх">↑</button>
     <div class="toast" id="toast"></div>
+
+        <!-- ==================== Новогодний снег ==================== -->
+    <canvas id="snowCanvas" aria-hidden="true"></canvas>
+    <button class="snow-toggle" id="snowToggle" title="Выключить снег" aria-label="Переключить снег">❄️</button>
+
     <script src="script.js"></script>
+
+    <script src="newyear.js"></script>
+
     <script>
     if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

@@ -2007,6 +2007,10 @@ if (nickShareBtn) {
         }
     });
 }
+
+
+
+
 /* ============================================================
    Переключатель зеркала 2ch
    ============================================================ */
@@ -2035,6 +2039,119 @@ function bindDomainSwitch() {
     try { saved = localStorage.getItem(DOMAIN_KEY) || 'su'; } catch (e) {}
     applyDomain(saved);
 }
+
+
+/* ============================================================
+   Новогодний снег
+   ============================================================ */
+const SNOW_KEY = 'ny_snow_enabled';
+
+function initSnow() {
+    const canvas = document.getElementById('snowCanvas');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Состояние: по умолчанию включено (кроме reduced-motion)
+    let enabled = !reduced;
+    try {
+        const v = localStorage.getItem(SNOW_KEY);
+        if (v === '0') enabled = false;
+        else if (v === '1') enabled = true;
+    } catch (e) {}
+
+    let running = false;
+    let rafId = null;
+    let flakes = [];
+    let W = 0, H = 0;
+    const COUNT = 90;
+
+    function resize() {
+        W = canvas.width  = window.innerWidth;
+        H = canvas.height = window.innerHeight;
+    }
+
+    function makeFlake() {
+        return {
+            x: Math.random() * W,
+            y: Math.random() * H,
+            r: Math.random() * 2.2 + 0.8,
+            speed: Math.random() * 0.6 + 0.3,
+            drift: Math.random() * 0.5 - 0.25,
+            opacity: Math.random() * 0.45 + 0.25,
+            phase: Math.random() * Math.PI * 2,
+        };
+    }
+
+    function rebuild() {
+        resize();
+        flakes = Array.from({ length: COUNT }, makeFlake);
+    }
+
+    function tick() {
+        if (!running) return;
+        ctx.clearRect(0, 0, W, H);
+        for (const f of flakes) {
+            f.y += f.speed;
+            f.phase += 0.012;
+            f.x += Math.sin(f.phase) * 0.35 + f.drift;
+
+            if (f.y > H + 5) { f.y = -5; f.x = Math.random() * W; }
+            if (f.x < -5)  f.x = W + 5;
+            if (f.x > W + 5) f.x = -5;
+
+            ctx.beginPath();
+            ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(255, 255, 255, ' + f.opacity + ')';
+            ctx.fill();
+        }
+        rafId = requestAnimationFrame(tick);
+    }
+
+    function start() {
+        if (running) return;
+        running = true;
+        if (!flakes.length) rebuild();
+        tick();
+    }
+
+    function stop() {
+        running = false;
+        if (rafId) { cancelAnimationFrame(rafId); rafId = null; }
+        ctx.clearRect(0, 0, W, H);
+    }
+
+    rebuild();
+    if (enabled) start();
+
+    window.addEventListener('resize', () => {
+        if (running) rebuild();
+    });
+
+    const btn = document.getElementById('snowToggle');
+    if (btn) {
+        btn.classList.toggle('off', !enabled);
+        btn.title = enabled ? 'Выключить снег' : 'Включить снег';
+        btn.addEventListener('click', () => {
+            if (running) {
+                stop();
+                btn.classList.add('off');
+                btn.title = 'Включить снег';
+                try { localStorage.setItem(SNOW_KEY, '0'); } catch (e) {}
+            } else {
+                start();
+                btn.classList.remove('off');
+                btn.title = 'Выключить снег';
+                try { localStorage.setItem(SNOW_KEY, '1'); } catch (e) {}
+            }
+        });
+    }
+}
+
+
+
 /* ============================================================
    Старт
    ============================================================ */
@@ -2045,6 +2162,9 @@ function bindDomainSwitch() {
     bindScrollTop();
     bindRefresh();
     bindDomainSwitch();
+
+    initSnow();              
+
     checkMskReminder();
     setInterval(checkMskReminder, 60 * 1000);
 

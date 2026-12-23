@@ -1,0 +1,817 @@
+/* ============================================================
+   SEVERE WINTER THEME
+   Отключить — удалить подключение newyear.css и newyear.js
+   ============================================================ */
+
+html.new-year {
+    --ny-ice:    #7ec8e3;
+    --ny-frost:  #e8f4f8;
+    --ny-silver: #a8bcc8;
+    --ny-deep:   #0a1929;
+    --ny-mid:    #142d42;
+    --ny-glow:   rgba(126, 200, 227, 0.55);
+}
+
+/* ---------- Фон страницы ---------- */
+html.new-year body {
+    background:
+        radial-gradient(ellipse at top, #16354b 0%, transparent 55%),
+        linear-gradient(180deg, #0a1929 0%, #0d1f2d 100%);
+    background-attachment: fixed;
+    color: #cfe4f0;
+}
+
+/* ---------- Шапка (без коробки) ---------- */
+html.new-year .site-header {
+    position: relative;
+    padding: 28px 20px 16px;
+    background: none;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: 4px solid var(--ny-ice);
+    box-shadow: none;
+}
+
+html.new-year .page-title {
+    color: var(--ny-frost);
+    text-shadow:
+        0 0 18px rgba(126, 200, 227, 0.55),
+        0 0 40px rgba(126, 200, 227, 0.30),
+        0 1px 0 rgba(0, 0, 0, 0.35);
+}
+
+/* Ссылка в заголовке — читаемые состояния */
+html.new-year .page-title .title-link,
+html.new-year .page-title .title-link:link,
+html.new-year .page-title .title-link:visited {
+    color: var(--ny-ice);
+    -webkit-text-fill-color: var(--ny-ice);
+    text-decoration: none;
+    text-shadow: 0 0 16px rgba(126, 200, 227, 0.70);
+    transition: color 0.15s ease, text-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+html.new-year .page-title .title-link:hover,
+html.new-year .page-title .title-link:focus {
+    color: var(--ny-deep);
+    -webkit-text-fill-color: var(--ny-deep);
+    background: var(--ny-ice);
+    text-shadow: none;
+    box-shadow: 0 0 18px rgba(126, 200, 227, 0.70);
+    border-radius: 2px;
+}
+
+html.new-year .page-title .title-link:active {
+    color: var(--ny-deep);
+    -webkit-text-fill-color: var(--ny-deep);
+    background: var(--ny-frost);
+}
+
+html.new-year .page-subtitle {
+    color: var(--ny-silver);
+    opacity: 0.85;
+    letter-spacing: 6px;
+}
+
+/* Выделение текста */
+html.new-year ::selection {
+    background: var(--ny-ice);
+    color: var(--ny-deep);
+}
+html.new-year .page-title::selection,
+html.new-year .page-title *::selection {
+    background: var(--ny-ice);
+    color: var(--ny-deep);
+    -webkit-text-fill-color: var(--ny-deep);
+}
+
+/* Иконки-снежинки в углах шапки */
+html.new-year .site-header::before,
+html.new-year .site-header::after {
+    content: '❄';
+    position: absolute;
+    top: 6px;
+    color: var(--ny-ice);
+    font-size: 1.1rem;
+    line-height: 1;
+    opacity: 0.85;
+    text-shadow: 0 0 12px var(--ny-glow);
+    pointer-events: none;
+    animation: ny-frostFloat 6s ease-in-out infinite;
+}
+html.new-year .site-header::before { left: 8px; animation-delay: 0s; }
+html.new-year .site-header::after  { right: 8px; animation-delay: 3s; font-size: 0.95rem; }
+
+@keyframes ny-frostFloat {
+    0%, 100% { transform: translateY(0) rotate(0deg);    opacity: 0.75; }
+    50%      { transform: translateY(-3px) rotate(15deg); opacity: 1; }
+}
+
+/* ---------- Переключатель зеркал 2ch.su / 2ch.org ---------- */
+html.new-year .title-domain-switch {
+    background: transparent;
+    border-color: rgba(126, 200, 227, 0.20);
+    color: var(--ny-silver);
+    box-shadow: none;
+}
+
+html.new-year .domain-btn,
+html.new-year .domain-btn:link,
+html.new-year .domain-btn:visited {
+    background: linear-gradient(180deg,
+        rgba(126, 200, 227, 0.10) 0%,
+        rgba(10, 25, 41, 0.75) 100%);
+    color: var(--ny-silver);
+    border: 1px solid rgba(126, 200, 227, 0.30);
+    text-shadow: none;
+    box-shadow: none;
+    transition: background-color 0.15s ease, border-color 0.15s ease,
+                color 0.15s ease, box-shadow 0.15s ease;
+}
+
+html.new-year .domain-btn:hover,
+html.new-year .domain-btn:focus {
+    background: linear-gradient(180deg,
+        rgba(126, 200, 227, 0.22) 0%,
+        rgba(10, 25, 41, 0.85) 100%);
+    color: var(--ny-frost);
+    border-color: var(--ny-ice);
+    box-shadow: 0 0 14px rgba(126, 200, 227, 0.40);
+}
+
+html.new-year .domain-btn.active {
+    background: var(--ny-ice);
+    color: var(--ny-deep);
+    border-color: var(--ny-ice);
+    box-shadow: 0 0 18px rgba(126, 200, 227, 0.55);
+    text-shadow: none;
+}
+
+/* ---------- Навигация ---------- */
+html.new-year .nav-btn {
+    background: linear-gradient(180deg,
+        rgba(126, 200, 227, 0.10),
+        rgba(10, 25, 41, 0.55));
+    color: var(--ny-frost);
+    border: 1px solid rgba(126, 200, 227, 0.35);
+    text-shadow: 0 0 8px rgba(126, 200, 227, 0.35);
+}
+html.new-year .nav-btn:hover {
+    background: linear-gradient(180deg,
+        rgba(126, 200, 227, 0.25),
+        rgba(10, 25, 41, 0.75));
+    border-color: var(--ny-ice);
+    box-shadow: 0 0 18px rgba(126, 200, 227, 0.40);
+}
+html.new-year .nav-btn.active {
+    background: var(--ny-ice);
+    color: var(--ny-deep);
+    border-color: var(--ny-ice);
+    text-shadow: none;
+    box-shadow: 0 0 22px rgba(126, 200, 227, 0.55);
+}
+
+/* ---------- Панель управления таблицами / фильтры / сводка ---------- */
+html.new-year .tables-control {
+    background: linear-gradient(180deg, rgba(13, 34, 51, 0.92), rgba(10, 25, 41, 0.96));
+    border: 1px solid rgba(126, 200, 227, 0.28);
+    box-shadow: 0 0 22px rgba(126, 200, 227, 0.10);
+}
+html.new-year .sub-selector,
+html.new-year .nick-filter-wrap,
+html.new-year .delta-filters {
+    border-top-color: rgba(126, 200, 227, 0.22);
+}
+
+/* Кнопки выбора даты и подтипа */
+html.new-year .table-btn {
+    background: linear-gradient(180deg,
+        rgba(20, 45, 66, 0.75),
+        rgba(10, 25, 41, 0.80));
+    color: var(--ny-silver);
+    border-color: rgba(126, 200, 227, 0.28);
+    border-left-color: rgba(126, 200, 227, 0.45);
+}
+html.new-year .table-btn:not(.active):hover {
+    background: linear-gradient(180deg,
+        rgba(126, 200, 227, 0.16),
+        rgba(10, 25, 41, 0.85));
+    color: var(--ny-frost);
+    border-color: rgba(126, 200, 227, 0.55);
+    border-left-color: var(--ny-ice);
+    opacity: 1;
+}
+html.new-year .table-btn.active {
+    background: var(--ny-ice);
+    color: var(--ny-deep);
+    border-color: var(--ny-ice);
+    border-left-color: var(--ny-deep);
+    font-weight: 800;
+    opacity: 1;
+    text-shadow: none;
+    box-shadow:
+        0 0 18px rgba(126, 200, 227, 0.55),
+        inset 0 -2px 0 rgba(10, 25, 41, 0.35);
+}
+
+/* Поиск по нику */
+html.new-year .nick-filter {
+    background: rgba(10, 25, 41, 0.85);
+    color: var(--ny-frost);
+    border: 1px solid rgba(126, 200, 227, 0.30);
+}
+html.new-year .nick-filter::placeholder {
+    color: rgba(168, 188, 200, 0.65);
+}
+html.new-year .nick-filter:focus {
+    outline: none;
+    border-color: var(--ny-ice);
+    box-shadow: 0 0 12px rgba(126, 200, 227, 0.35);
+}
+html.new-year .nick-filter-status { color: var(--ny-ice); }
+html.new-year .nick-filter-clear {
+    color: var(--ny-ice);
+    border-color: rgba(126, 200, 227, 0.35);
+    background: rgba(10, 25, 41, 0.85);
+}
+html.new-year .nick-filter-clear:hover {
+    background: var(--ny-ice);
+    color: var(--ny-deep);
+}
+
+/* Кнопки дельты */
+html.new-year .delta-btn {
+    background: linear-gradient(180deg,
+        rgba(126, 200, 227, 0.08),
+        rgba(10, 25, 41, 0.85));
+    color: var(--ny-silver);
+    border: 1px solid rgba(126, 200, 227, 0.28);
+}
+html.new-year .delta-btn:hover {
+    color: var(--ny-frost);
+    border-color: var(--ny-ice);
+    background: linear-gradient(180deg,
+        rgba(126, 200, 227, 0.18),
+        rgba(10, 25, 41, 0.90));
+}
+html.new-year .delta-btn.active {
+    background: var(--ny-ice);
+    color: var(--ny-deep);
+    border-color: var(--ny-ice);
+    font-weight: 800;
+    box-shadow: 0 0 14px rgba(126, 200, 227, 0.50);
+}
+html.new-year .delta-status { color: var(--ny-silver); }
+
+/* Сводка */
+html.new-year .table-summary {
+    background: linear-gradient(180deg,
+        rgba(13, 34, 51, 0.85),
+        rgba(10, 25, 41, 0.92));
+    border: 1px solid rgba(126, 200, 227, 0.25);
+    border-left: 3px solid var(--ny-ice);
+    color: var(--ny-frost);
+    box-shadow: 0 0 18px rgba(126, 200, 227, 0.08);
+}
+html.new-year .sum-item { color: var(--ny-frost); }
+html.new-year .sum-prev-date { color: var(--ny-ice); font-weight: 700; }
+html.new-year .sum-up { color: #6ee7a5; }
+html.new-year .sum-down { color: #ff6b5c; }
+html.new-year .sum-same { color: var(--ny-silver); }
+html.new-year .sum-new { color: var(--ny-ice); }
+html.new-year .sum-back { color: #b8d9e8; }
+html.new-year .sum-left { color: var(--ny-silver); }
+html.new-year .sum-avg.positive { color: #6ee7a5; }
+html.new-year .sum-avg.negative { color: #ff6b5c; }
+
+/* ---------- Таблицы ---------- */
+html.new-year .edit-table th,
+html.new-year .bases-table thead th {
+    background: linear-gradient(180deg, #0d2233, #0a1929);
+    color: var(--ny-ice);
+    box-shadow: inset 0 -1px 0 rgba(126, 200, 227, 0.30);
+}
+html.new-year .edit-table th:hover {
+    background: linear-gradient(180deg, #16354b, #0d2233);
+}
+
+html.new-year .edit-table td {
+    color: var(--ny-frost);
+    border-bottom-color: rgba(126, 200, 227, 0.08);
+    background-color: #0b1f2f;
+}
+
+html.new-year .edit-table tbody tr:nth-child(odd) td {
+    background-color: #0b1f2f;
+}
+html.new-year .edit-table tbody tr:nth-child(even) td {
+    background-color: #173449;
+}
+
+/* Лидеры (avg > 100) — вуаль поверх чередования */
+html.new-year .edit-table tbody tr.top-row td {
+    background-image: linear-gradient(
+        rgba(126, 200, 227, 0.08),
+        rgba(126, 200, 227, 0.08)
+    );
+}
+
+
+/* Hover по строке — единый для всех ячеек, включая первую */
+html.new-year .edit-table tbody tr:hover td {
+    background-color: #1f425b;
+}
+html.new-year .edit-table tbody tr.top-row:hover td {
+    background-image: linear-gradient(
+        rgba(126, 200, 227, 0.14),
+        rgba(126, 200, 227, 0.14)
+    );
+}
+html.new-year .edit-table td.rating-cell,
+html.new-year .edit-table td.avg-cell,
+html.new-year .edit-table td.value-cell {
+    color: var(--ny-ice);
+}
+html.new-year .edit-table td.value-cell.high-score {
+    color: #e6f2f8;
+    text-shadow:
+        0 0 10px rgba(126, 200, 227, 0.85),
+        0 0 3px rgba(255, 255, 255, 0.60);
+}
+
+html.new-year .participants-line {
+    border-top-color: var(--ny-ice);
+    color: var(--ny-ice);
+    text-shadow: 0 0 12px rgba(126, 200, 227, 0.45);
+}
+
+/* ---------- Базы Зюзиков ---------- */
+html.new-year .bases-table {
+    background: #0a1929;
+    border-color: rgba(126, 200, 227, 0.25);
+}
+html.new-year .bases-table thead th {
+    background: linear-gradient(180deg, #0d2233, #0a1929);
+    color: var(--ny-ice);
+    border-bottom-color: rgba(126, 200, 227, 0.20);
+    box-shadow: inset 0 -1px 0 rgba(126, 200, 227, 0.25);
+}
+html.new-year .bases-table tbody tr:nth-child(odd) td {
+    background: #0d2233;
+}
+html.new-year .bases-table tbody tr:nth-child(even) td {
+    background: #112a3d;
+}
+html.new-year .bases-table tbody td {
+    color: var(--ny-frost);
+}
+html.new-year .bases-table td.bases-name-cell {
+    color: var(--ny-ice);
+    text-shadow: 0 0 8px rgba(126, 200, 227, 0.35);
+}
+html.new-year .bases-table td.bases-code-cell {
+    color: var(--ny-frost);
+    text-shadow: 0 0 10px rgba(126, 200, 227, 0.55);
+}
+html.new-year .bases-table .empty-cell {
+    color: var(--ny-silver);
+}
+
+html.new-year .bases-help {
+    background: rgba(13, 34, 51, 0.70);
+    border-color: rgba(126, 200, 227, 0.25);
+    border-left-color: var(--ny-ice);
+}
+html.new-year .bases-help-title { color: var(--ny-ice); }
+html.new-year .bases-help-steps li { color: #b8ccd8; }
+html.new-year .bases-help-steps li strong { color: var(--ny-frost); }
+
+/* ---------- Стикеры: активные — тема, удалённые — серые ---------- */
+html.new-year .sticker-card {
+    background: linear-gradient(180deg,
+        rgba(20, 45, 66, 0.75),
+        rgba(10, 25, 41, 0.80));
+    border-color: rgba(126, 200, 227, 0.28);
+    border-left-color: var(--ny-ice);
+}
+html.new-year .sticker-card .sticker-name { color: var(--ny-ice); }
+html.new-year .sticker-card .sticker-url  { color: var(--ny-silver); }
+html.new-year .sticker-card:hover {
+    border-color: var(--ny-ice);
+    border-left-color: var(--ny-ice);
+    background: linear-gradient(180deg,
+        rgba(126, 200, 227, 0.18),
+        rgba(10, 25, 41, 0.85));
+    box-shadow: 0 0 18px rgba(126, 200, 227, 0.35);
+}
+html.new-year .sticker-card:hover .sticker-name { color: var(--ny-frost); }
+
+html.new-year .sticker-card.deleted {
+    border-left-color: #566e7d;
+    background: rgba(10, 25, 41, 0.60);
+}
+html.new-year .sticker-card.deleted .sticker-name { color: #7a8f9c; }
+html.new-year .sticker-card.deleted .sticker-url  { color: #566e7d; }
+html.new-year .sticker-card.deleted:hover {
+    border-color: #7a8f9c;
+    border-left-color: #7a8f9c;
+    background: rgba(86, 110, 125, 0.15);
+}
+html.new-year .sticker-card.deleted:hover .sticker-name { color: #a8bcc8; }
+
+/* ---------- Алтари: финальные — тема, pending — другой оттенок, missing — серые ---------- */
+html.new-year .altar-card {
+    background: linear-gradient(180deg,
+        rgba(20, 45, 66, 0.75),
+        rgba(10, 25, 41, 0.80));
+    border-color: rgba(126, 200, 227, 0.28);
+    border-left-color: var(--ny-ice);
+    color: var(--ny-ice);
+}
+html.new-year .altar-card .altar-name    { color: var(--ny-ice); }
+html.new-year .altar-card .altar-version {
+    color: var(--ny-silver);
+    border-color: rgba(126, 200, 227, 0.20);
+}
+html.new-year .altar-card .altar-tag {
+    color: var(--ny-silver);
+    border-color: rgba(126, 200, 227, 0.20);
+}
+html.new-year .altar-card:hover {
+    border-color: var(--ny-ice);
+    border-left-color: var(--ny-ice);
+    background: linear-gradient(180deg,
+        rgba(126, 200, 227, 0.18),
+        rgba(10, 25, 41, 0.85));
+    box-shadow: 0 0 18px rgba(126, 200, 227, 0.35);
+}
+html.new-year .altar-card.active {
+    background: linear-gradient(180deg,
+        rgba(126, 200, 227, 0.25),
+        rgba(10, 25, 41, 0.90));
+    border-color: var(--ny-ice);
+    border-left-color: var(--ny-ice);
+    box-shadow: 0 0 0 1px rgba(126, 200, 227, 0.40), 0 0 22px rgba(126, 200, 227, 0.35);
+}
+
+/* Pending (незавершённые) — приглушённый серебристо-голубой */
+html.new-year .altar-card.pending {
+    --accent: var(--ny-silver);
+    border-left-color: var(--ny-silver);
+    border-color: rgba(168, 188, 200, 0.28);
+    background: linear-gradient(180deg,
+        rgba(40, 58, 74, 0.75),
+        rgba(10, 25, 41, 0.80));
+}
+html.new-year .altar-card.pending .altar-name { color: var(--ny-silver); }
+html.new-year .altar-card.pending .altar-version,
+html.new-year .altar-card.pending .altar-tag {
+    color: #8fa5b3;
+    border-color: rgba(168, 188, 200, 0.20);
+}
+html.new-year .altar-card.pending:hover {
+    border-color: var(--ny-frost);
+    border-left-color: var(--ny-frost);
+    background: linear-gradient(180deg,
+        rgba(168, 188, 200, 0.20),
+        rgba(10, 25, 41, 0.85));
+    box-shadow: 0 0 18px rgba(168, 188, 200, 0.40);
+}
+html.new-year .altar-card.pending.active {
+    background: linear-gradient(180deg,
+        rgba(168, 188, 200, 0.28),
+        rgba(10, 25, 41, 0.90));
+    border-color: var(--ny-frost);
+    border-left-color: var(--ny-frost);
+    box-shadow: 0 0 0 1px rgba(168, 188, 200, 0.45), 0 0 22px rgba(168, 188, 200, 0.40);
+}
+
+/* Missing (отсутствующие) — серые, скрыты по умолчанию */
+html.new-year .altar-card.missing {
+    border-left-color: #4a5a66;
+    background: rgba(10, 25, 41, 0.40);
+    opacity: 0.55;
+}
+html.new-year .altar-card.missing .altar-name { color: #7a8f9c; }
+html.new-year .altar-card.missing .altar-version,
+html.new-year .altar-card.missing .altar-tag {
+    color: #566e7d;
+    border-color: #2a3f4f;
+}
+
+/* ---------- Полезные ссылки ---------- */
+html.new-year .link-btn {
+    background: linear-gradient(180deg,
+        rgba(20, 45, 66, 0.75),
+        rgba(10, 25, 41, 0.80));
+    border-color: rgba(126, 200, 227, 0.28);
+    border-left-color: var(--ny-ice);
+    color: var(--ny-ice);
+}
+html.new-year .link-btn .link-btn-cat  { color: var(--ny-ice); }
+html.new-year .link-btn .link-btn-name { color: var(--ny-silver); }
+html.new-year .link-btn:hover {
+    border-color: var(--ny-ice);
+    border-left-color: var(--ny-ice);
+    background: linear-gradient(180deg,
+        rgba(126, 200, 227, 0.18),
+        rgba(10, 25, 41, 0.85));
+    box-shadow: 0 0 18px rgba(126, 200, 227, 0.35);
+}
+html.new-year .link-btn:hover .link-btn-cat { color: var(--ny-frost); }
+
+/* ---------- Заметки / футер ---------- */
+html.new-year .altar-note { color: var(--ny-silver); }
+html.new-year .altar-note a {
+    color: var(--ny-ice);
+    border-bottom-color: var(--ny-ice);
+}
+html.new-year .last-update {
+    background: rgba(10, 25, 41, 0.85);
+    border-color: rgba(126, 200, 227, 0.30);
+    color: var(--ny-silver);
+}
+
+/* ============================================================
+   Модалка профиля игрока — зимняя тема
+   ============================================================ */
+html.new-year .nick-modal-inner {
+    background: linear-gradient(180deg, #0d2233 0%, #0a1929 100%);
+    border: 1px solid rgba(126, 200, 227, 0.35);
+    box-shadow:
+        0 12px 48px rgba(0, 0, 0, 0.85),
+        0 0 32px rgba(126, 200, 227, 0.25);
+    color: var(--ny-frost);
+}
+
+html.new-year .nick-modal-name {
+    color: var(--ny-frost);
+    text-shadow: 0 0 14px rgba(126, 200, 227, 0.55);
+}
+
+html.new-year .nick-modal-meta {
+    color: var(--ny-silver);
+    opacity: 0.85;
+}
+
+html.new-year .nick-modal-avatar {
+    border: 1px solid rgba(126, 200, 227, 0.35);
+    background: rgba(10, 25, 41, 0.6);
+}
+
+html.new-year .nick-modal-close,
+html.new-year .nick-modal-share {
+    color: var(--ny-ice);
+    border-color: var(--ny-ice);
+    background: rgba(10, 25, 41, 0.85);
+    transition: background-color 0.15s, color 0.15s, box-shadow 0.15s;
+}
+html.new-year .nick-modal-close:hover,
+html.new-year .nick-modal-share:hover,
+html.new-year .nick-modal-share.copied {
+    background: var(--ny-ice);
+    color: var(--ny-deep);
+    box-shadow: 0 0 14px rgba(126, 200, 227, 0.55);
+}
+
+html.new-year .nick-summary-block {
+    background: rgba(126, 200, 227, 0.06);
+    border: 1px solid rgba(126, 200, 227, 0.22);
+    border-radius: 3px;
+}
+html.new-year .nick-summary-title { color: var(--ny-ice); }
+html.new-year .nick-summary-stats b { color: var(--ny-frost); }
+html.new-year .nick-summary-stats span { color: var(--ny-silver); }
+html.new-year .nick-summary-empty,
+html.new-year .nick-stat-wide { color: var(--ny-silver); }
+
+html.new-year .nick-modal-body {
+    padding: 6px 16px 16px;
+    scrollbar-gutter: stable;
+}
+
+html.new-year .nick-timeline-row {
+    padding: 10px 12px;
+    margin-bottom: 2px;
+    border-radius: 2px;
+    box-sizing: border-box;
+    background-color: #0b1f2f;
+    border-color: rgba(126, 200, 227, 0.12);
+}
+html.new-year .nick-timeline-row:nth-child(even) {
+    background-color: #173449;
+}
+html.new-year .nick-timeline-date,
+html.new-year .nick-timeline-rank { color: var(--ny-silver); }
+html.new-year .nick-timeline-value {
+    color: var(--ny-frost);
+    font-weight: 800;
+}
+html.new-year .nick-timeline-type {
+    color: var(--ny-ice);
+    border-color: rgba(126, 200, 227, 0.30);
+}
+html.new-year .nick-type-test,
+html.new-year .nick-type-stamina,
+html.new-year .nick-type-points {
+    color: var(--ny-ice);
+    text-shadow: 0 0 8px rgba(126, 200, 227, 0.45);
+}
+html.new-year .nick-timeline-diff.positive { color: #6ee7a5; }
+html.new-year .nick-timeline-diff.negative { color: #ff6b5c; }
+html.new-year .nick-timeline-diff.muted    { color: #566e7d; }
+
+/* ============================================================
+   Кнопки управления: снег + тема
+   Квадратные, 40×40 — в один размер с правыми FAB-кнопками
+   ============================================================ */
+.snow-toggle,
+.ny-toggle {
+    position: fixed;
+    left: 12px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    background: rgba(10, 25, 41, 0.90);
+    border: 1px solid rgba(126, 200, 227, 0.50);
+    color: var(--ny-ice, #7ec8e3);
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 1.05em;
+    line-height: 1;
+    font-family: 'Segoe UI', sans-serif;
+    z-index: 95;
+    box-shadow: 0 0 15px rgba(126, 200, 227, 0.35);
+    transition: background-color 0.2s, transform 0.2s,
+                box-shadow 0.2s, opacity 0.2s, color 0.2s;
+}
+
+.snow-toggle { bottom: 40px; }
+.ny-toggle   { bottom: 90px; }
+
+.snow-toggle:hover,
+.ny-toggle:hover {
+    background: rgba(126, 200, 227, 0.25);
+    transform: scale(1.05);
+    box-shadow: 0 0 22px rgba(126, 200, 227, 0.55);
+}
+
+.snow-toggle.off,
+.ny-toggle.off {
+    opacity: 0.5;
+    color: #a8bcc8;
+    border-color: rgba(168, 188, 200, 0.40);
+}
+
+/* ---------- Доступность / мобилки ---------- */
+@media (prefers-reduced-motion: reduce) {
+    html.new-year .site-header::before,
+    html.new-year .site-header::after { animation: none; }
+}
+
+@media (max-width: 700px) {
+    html.new-year .site-header { padding: 24px 12px 14px; }
+    html.new-year .site-header::before { left: 4px; font-size: 0.9rem; }
+    html.new-year .site-header::after  { right: 4px; font-size: 0.8rem; }
+    html.new-year .nick-modal-body { padding: 6px 10px 12px; }
+    html.new-year .nick-timeline-row { padding: 8px 8px; }
+
+    .snow-toggle,
+    .ny-toggle {
+        width: 36px;
+        height: 36px;
+        left: 8px;
+        font-size: 1rem;
+    }
+    .snow-toggle { bottom: 36px; }
+    .ny-toggle   { bottom: 78px; }
+}
+/* ---------- Легенды стикеров / алтарей ---------- */
+html.new-year .legend-active,
+html.new-year .legend-finalized {
+    border-color: var(--ny-ice);
+    background: rgba(126, 200, 227, 0.25);
+}
+html.new-year .legend-deleted {
+    border-color: #566e7d;
+    background: rgba(86, 110, 125, 0.25);
+}
+html.new-year .legend-pending {
+    border-color: var(--ny-silver);
+    background: rgba(168, 188, 200, 0.25);
+}
+html.new-year .legend-toggle input[type="checkbox"] {
+    accent-color: var(--ny-ice);
+}
+/* ---------- Правые нижние FAB-кнопки ---------- */
+html.new-year .scroll-top,
+html.new-year .refresh-fab,
+html.new-year .share-fab,
+html.new-year .about-fab {
+    background: rgba(10, 25, 41, 0.90);
+    color: var(--ny-ice);
+    border: 1px solid rgba(126, 200, 227, 0.50);
+    box-shadow: 0 0 15px rgba(126, 200, 227, 0.35);
+    transition: background-color 0.15s, color 0.15s,
+                box-shadow 0.15s, transform 0.15s;
+}
+
+html.new-year .scroll-top:hover,
+html.new-year .refresh-fab:hover,
+html.new-year .share-fab:hover,
+html.new-year .about-fab:hover {
+    background: var(--ny-ice);
+    color: var(--ny-deep);
+    border-color: var(--ny-ice);
+    box-shadow: 0 0 22px rgba(126, 200, 227, 0.55);
+}
+
+html.new-year .site-footer-link {
+    background: rgba(10, 25, 41, 0.85);
+    color: var(--ny-silver);
+    border: 1px solid rgba(126, 200, 227, 0.30);
+}
+html.new-year .site-footer-link:hover {
+    color: var(--ny-frost);
+    border-color: var(--ny-ice);
+    box-shadow: 0 0 14px rgba(126, 200, 227, 0.40);
+}
+
+
+/* ============================================================
+   Статические страницы (rights.html, about.html)
+   Нужны: <body class="ny-page">, link newyear.css, script newyear.js
+   ============================================================ */
+html.new-year body.ny-page {
+    --accent: var(--ny-ice);
+    --accent-dark: #3a9ec0;
+    --bg-alt: rgba(13, 34, 51, 0.75);
+    --border: rgba(126, 200, 227, 0.25);
+    --text: var(--ny-frost);
+    --text-dim: var(--ny-silver);
+}
+
+html.new-year body.ny-page .back {
+    color: var(--ny-ice);
+    border-color: var(--ny-ice);
+    background: rgba(10, 25, 41, 0.60);
+}
+html.new-year body.ny-page .back:hover {
+    background: var(--ny-ice);
+    color: var(--ny-deep);
+    box-shadow: 0 0 18px rgba(126, 200, 227, 0.55);
+}
+
+html.new-year body.ny-page h1 {
+    color: var(--ny-frost);
+    border-bottom-color: var(--ny-ice);
+    text-shadow:
+        0 0 18px rgba(126, 200, 227, 0.55),
+        0 0 40px rgba(126, 200, 227, 0.30);
+}
+html.new-year body.ny-page h2 {
+    color: var(--ny-ice);
+    border-bottom-color: rgba(126, 200, 227, 0.25);
+}
+html.new-year body.ny-page strong { color: var(--ny-ice); }
+
+html.new-year body.ny-page .note {
+    background: rgba(13, 34, 51, 0.70);
+    border-left-color: var(--ny-ice);
+    color: var(--ny-silver);
+}
+html.new-year body.ny-page .note strong { color: var(--ny-ice); }
+
+html.new-year body.ny-page a:not(.back):not(.about-back-fab) {
+    color: var(--ny-ice);
+    border-bottom-color: var(--ny-ice);
+}
+html.new-year body.ny-page a:not(.back):not(.about-back-fab):hover {
+    background: var(--ny-ice);
+    color: var(--ny-deep);
+    border-bottom-color: transparent;
+}
+
+html.new-year body.ny-page ul li::before { color: var(--ny-ice); }
+
+html.new-year body.ny-page ::selection {
+    background: var(--ny-ice);
+    color: var(--ny-deep);
+}
+
+html.new-year body.ny-page .about-back-fab {
+    background: rgba(10, 25, 41, 0.90);
+    color: var(--ny-ice);
+    border-color: var(--ny-ice);
+    border-radius: 3px;
+    box-shadow: 0 0 15px rgba(126, 200, 227, 0.35);
+}
+html.new-year body.ny-page .about-back-fab:hover {
+    background: var(--ny-ice);
+    color: var(--ny-deep);
+    box-shadow: 0 0 22px rgba(126, 200, 227, 0.55);
+}
