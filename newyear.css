@@ -815,3 +815,226 @@ html.new-year body.ny-page .about-back-fab:hover {
     color: var(--ny-deep);
     box-shadow: 0 0 22px rgba(126, 200, 227, 0.55);
 }
+
+
+
+/* Вариант 3 — снег на заголовках и орнаменты */
+html.new-year .edit-table th,
+html.new-year .bases-table thead th {
+    box-shadow:
+        inset 0 -1px 0 rgba(126, 200, 227, 0.30),
+        inset 0 3px 0 rgba(232, 244, 248, 0.32),
+        inset 0 6px 14px rgba(232, 244, 248, 0.06);
+}
+
+html.new-year .altar-note::before {
+    content: '❄';
+    display: block;
+    margin-bottom: 6px;
+    color: var(--ny-ice);
+    opacity: 0.6;
+    font-size: 0.9rem;
+}
+html.new-year .participants-line::before {
+    content: '❄ ';
+    opacity: 0.8;
+}
+html.new-year .bases-help-title::before,
+html.new-year .nick-summary-title::before {
+    content: '❄ ';
+    opacity: 0.7;
+}
+
+/* Вариант 4 — полярное сияние */
+html.new-year body::after {
+    content: '';
+    position: fixed;
+    inset: -20%;
+    pointer-events: none;
+    z-index: -1;
+    background:
+        radial-gradient(40% 30% at 20% 20%,
+            rgba(126, 200, 227, 0.18), transparent 70%),
+        radial-gradient(35% 25% at 75% 10%,
+            rgba(150, 170, 255, 0.12), transparent 70%),
+        radial-gradient(30% 25% at 50% 70%,
+            rgba(120, 220, 200, 0.08), transparent 70%);
+    filter: blur(30px);
+    animation: ny-aurora 26s ease-in-out infinite alternate;
+}
+@keyframes ny-aurora {
+    0%   { transform: translate3d(-2%, 0, 0) scale(1); }
+    100% { transform: translate3d(2%, -3%, 0) scale(1.08); }
+}
+
+
+
+/* I — шапка/ёлка на аватарке профиля */
+html.new-year .nick-modal-avatar {
+    position: relative;
+}
+html.new-year .nick-modal-avatar::after {
+    content: '🎅';
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    font-size: 1.5rem;
+    line-height: 1;
+    filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.55));
+    pointer-events: none;
+    transform: rotate(15deg);
+}
+
+
+
+/* G — орнаменты у подписей */
+html.new-year .participants-line {
+    position: relative;
+}
+html.new-year .participants-line::before {
+    content: '❄ ❅ ❄';
+    position: absolute;
+    left: 0;
+    top: -12px;
+    color: var(--ny-ice);
+    opacity: 0.55;
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+}
+html.new-year .participants-line::after {
+    content: '❄ ❅ ❄';
+    position: absolute;
+    right: 0;
+    top: -12px;
+    color: var(--ny-ice);
+    opacity: 0.55;
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+}
+
+
+
+.ny-burst {
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+}
+.ny-burst span {
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #7ec8e3;
+    opacity: 0;
+    text-shadow: 0 0 10px rgba(126, 200, 227, 0.75);
+    animation: ny-burstFly 0.85s ease-out forwards;
+}
+@keyframes ny-burstFly {
+    0%   { opacity: 1; transform: translate(0, 0) rotate(0deg) scale(1); }
+    100% { opacity: 0; transform: translate(var(--tx), var(--ty)) rotate(180deg) scale(0.4); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .ny-burst { display: none; }
+}
+
+/* ============================================================
+   Шлейф-снежинки за курсором
+   ============================================================ */
+.ny-trail {
+    position: fixed;
+    pointer-events: none;
+    z-index: 9998;
+    color: #7ec8e3;
+    text-shadow: 0 0 8px rgba(126, 200, 227, 0.75);
+    animation: ny-trailFall 0.7s ease-out forwards;
+    will-change: transform, opacity;
+}
+@keyframes ny-trailFall {
+    0%   { opacity: 0.9; transform: translate(-50%, -50%) scale(1) rotate(0deg); }
+    100% { opacity: 0;   transform: translate(calc(-50% + var(--tx, 0px)),
+                                              calc(-50% + var(--ty, 20px)))
+                                          scale(0.5) rotate(180deg); }
+}
+
+
+/* ============================================================
+   Снеговик, гуляющий по низу страницы
+   ============================================================ */
+.ny-snowman {
+    position: fixed;
+    bottom: 4px;
+    left: 0;
+    font-size: 2.4rem;
+    line-height: 1;
+    pointer-events: auto;          /* ← был none */
+    cursor: pointer;
+    z-index: 5;
+    --flip: 1;
+    transform: scaleX(var(--flip));
+    transform-origin: 50% 100%;
+    text-shadow: 0 0 10px rgba(126, 200, 227, 0.55);
+    will-change: left, transform;
+    user-select: none;
+    font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
+    transition: filter 0.15s;
+}
+.ny-snowman:hover {
+    filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.75));
+}
+
+.ny-snowman.flip {
+    --flip: -1;
+}
+
+.ny-snowman.walking {
+    animation: ny-snowmanWalk 0.55s ease-in-out infinite;
+}
+
+@keyframes ny-snowmanWalk {
+    0%, 100% { transform: scaleX(var(--flip)) translateY(0) rotate(-2deg); }
+    50%      { transform: scaleX(var(--flip)) translateY(-3px) rotate(2deg); }
+}
+
+/* Тень-«пол» под снеговиком */
+.ny-snowman::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -2px;
+    transform: translateX(-50%);
+    width: 70%;
+    height: 3px;
+    border-radius: 50%;
+    background: rgba(126, 200, 227, 0.35);
+    filter: blur(2px);
+}
+
+@media (max-width: 700px) {
+    .ny-snowman { font-size: 1.9rem; bottom: 2px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ny-snowman { display: none; }
+}
+
+/* Взрыв снеговика */
+.ny-snowman.exploding {
+    animation: ny-snowmanExplode 0.45s ease-out forwards;
+    pointer-events: none;
+}
+@keyframes ny-snowmanExplode {
+    0%   { transform: scaleX(var(--flip)) scale(1) rotate(0deg);   opacity: 1; }
+    40%  { transform: scaleX(var(--flip)) scale(1.5) rotate(-15deg); opacity: 1; filter: brightness(2); }
+    100% { transform: scaleX(var(--flip)) scale(0.1) rotate(45deg); opacity: 0; }
+}
+
+/* Снеговик «отсутствует» (после взрыва, до возврата) */
+.ny-snowman.hidden {
+    display: none;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+    .ny-snowman { display: none; }
+    .ny-snowman.exploding { animation: none; }
+}
