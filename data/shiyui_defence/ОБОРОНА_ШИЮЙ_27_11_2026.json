@@ -1,0 +1,651 @@
+{
+  "version": 1,
+  "title": "ОБОРОНА ШИЮЙ 27 11 2026",
+  "locked": true,
+  "rows": [
+    {
+      "nick": "MS",
+      "points": "150000",
+      "id": "e035cf51",
+      "avatar": "avatars/Avatar_Sunna.webp"
+    },
+    {
+      "nick": "КА",
+      "points": "139465",
+      "id": "7305b0bf",
+      "avatar": "avatars/Avatar_%2522My_Love_For_You%2522.webp"
+    },
+    {
+      "nick": "SD",
+      "points": "137069",
+      "id": "f300adf2",
+      "avatar": "avatars/Avatar_Jane_Doe.webp"
+    },
+    {
+      "nick": "MW",
+      "points": "135522",
+      "id": "404cdd7b",
+      "avatar": "avatars/Avatar_lundverna.png"
+    },
+    {
+      "nick": "ВА",
+      "points": "135484",
+      "id": "98ed7026",
+      "avatar": "avatars/avatar_dracena_3.png"
+    },
+    {
+      "nick": "WR",
+      "points": "130356",
+      "id": "494f55c7",
+      "avatar": "avatars/Avatar_Tempered_Crown.webp"
+    },
+    {
+      "nick": "ЖЯ",
+      "points": "129161",
+      "id": "4857bd72",
+      "avatar": "avatars/Avatar_Sunna.webp"
+    },
+    {
+      "nick": "BO",
+      "points": "127240",
+      "id": "3286b2f3",
+      "avatar": "avatars/Avatar_Starlight_-_Billy_Kid.webp"
+    },
+    {
+      "nick": "SD",
+      "points": "124340",
+      "id": "5d8751bc",
+      "avatar": "avatars/Avatar_Ju_Fufu.webp"
+    },
+    {
+      "nick": "PO",
+      "points": "122285",
+      "id": "29902bb0",
+      "avatar": "avatars/Avatar_Alice_Thymefield.webp"
+    },
+    {
+      "nick": "AM",
+      "points": "121854",
+      "id": "384f85ed",
+      "avatar": "avatars/Avatar_Velina_Airgid.webp"
+    },
+    {
+      "nick": "CR",
+      "points": "121698",
+      "id": "e3c72a1f",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
+      "nick": "RN",
+      "points": "119931",
+      "id": "c0efc449",
+      "avatar": "avatars/Avatar_Remielle_Dan.webp"
+    },
+    {
+      "nick": "CЫ",
+      "points": "119915",
+      "id": "838cc2f0",
+      "avatar": "avatars/Avatar_Banyue.webp"
+    },
+    {
+      "nick": "BR",
+      "points": "118642",
+      "id": "5d790795",
+      "avatar": "avatars/Avatar_Crowned_by_Waves_Apex.webp"
+    },
+    {
+      "nick": "YU",
+      "points": "117164",
+      "id": "d3a00e9f",
+      "avatar": "avatars/Avatar_Default_Anonymous.webp"
+    },
+    {
+      "nick": "BN",
+      "points": "116151",
+      "id": "e456a704",
+      "avatar": "avatars/avatar_eldreda_4.png"
+    },
+    {
+      "nick": "YY",
+      "points": "116148",
+      "id": "02f35ac4",
+      "avatar": "avatars/Avatar_Tempered_Crown.webp"
+    },
+    {
+      "nick": "MA",
+      "points": "115539",
+      "id": "c7941b69",
+      "avatar": "avatars/Avatar_lundverna.png"
+    },
+    {
+      "nick": "TB",
+      "points": "115368",
+      "id": "7ebf1e52",
+      "avatar": "avatars/Avatar_Ye_Shunguang.webp"
+    },
+    {
+      "nick": "КИ",
+      "points": "115100",
+      "id": "fde6f094",
+      "avatar": "avatars/Avatar_Norma_Hollowell.webp"
+    },
+    {
+      "nick": "АТ",
+      "points": "114679",
+      "id": "c0b6877f",
+      "avatar": "avatars/Avatar_Cissia.webp"
+    },
+    {
+      "nick": "SC",
+      "points": "114538",
+      "id": "0fc702d4",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
+      "nick": "AG",
+      "points": "113451",
+      "id": "0d0180eb",
+      "avatar": "avatars/Avatar_Remielle_Dan.webp"
+    },
+    {
+      "nick": "KU",
+      "points": "111694",
+      "id": "0a6c230f",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
+      "nick": "MH",
+      "points": "111187",
+      "id": "1b8aa508",
+      "avatar": "avatars/avatar_dracena_2.png"
+    },
+    {
+      "nick": "ZE",
+      "points": "111174",
+      "id": "bc96fd7c",
+      "avatar": "avatars/Avatar_Starlight_-_Billy_Kid.webp"
+    },
+    {
+      "nick": "KR",
+      "points": "110721",
+      "id": "d668aa19",
+      "avatar": "avatars/belle_wise_bp_3.png"
+    },
+    {
+      "nick": "LA",
+      "points": "110293",
+      "id": "5ed45566",
+      "avatar": "avatars/Avatar_Nicole_Demara.webp"
+    },
+    {
+      "nick": "MR",
+      "points": "110001",
+      "id": "6ff7eebc",
+      "avatar": "avatars/Avatar_Blessed_by_Glory_The_Crown.webp"
+    },
+    {
+      "nick": "ЦУ",
+      "points": "109939",
+      "id": "4043ac45",
+      "avatar": "avatars/Avatar_Norma_Hollowell.webp"
+    },
+    {
+      "nick": "NX",
+      "points": "109936",
+      "id": "b076d064",
+      "avatar": "avatars/Avatar_Von_Lycaon.webp"
+    },
+    {
+      "nick": "HA",
+      "points": "109754",
+      "id": "ef669066",
+      "avatar": "avatars/Avatar_Zhu_Yuan.webp"
+    },
+    {
+      "nick": "TЙ",
+      "points": "109322",
+      "id": "38b2c900",
+      "avatar": "avatars/avatar_dracena_2.png"
+    },
+    {
+      "nick": "KA",
+      "points": "109005",
+      "id": "5d9b165e",
+      "avatar": "avatars/Avatar_Norma_Hollowell.webp"
+    },
+    {
+      "nick": "ФА",
+      "points": "108963",
+      "id": "263a36fc",
+      "avatar": "avatars/Avatar_Banyue.webp"
+    },
+    {
+      "nick": "VD",
+      "points": "108787",
+      "id": "445be54d",
+      "avatar": "avatars/avatar_dracena_3.png"
+    },
+    {
+      "nick": "A0",
+      "points": "108593",
+      "id": "abbd1b6e",
+      "avatar": "avatars/avatar_eldreda_2.png"
+    },
+    {
+      "nick": "RF",
+      "points": "108464",
+      "id": "4b7676fd",
+      "avatar": "avatars/Avatar_A_Flavorful_Journey_Home.webp"
+    },
+    {
+      "nick": "DL",
+      "points": "108035",
+      "id": "2e6c7a60",
+      "avatar": "avatars/Avatar_Zhu_Yuan.webp"
+    },
+    {
+      "nick": "ME",
+      "points": "107235",
+      "id": "9fc1987b",
+      "avatar": "avatars/avatar_dracena_2.png"
+    },
+    {
+      "nick": "DR",
+      "points": "107213",
+      "id": "35cb9028",
+      "avatar": "avatars/Avatar_Default_Cat.webp"
+    },
+    {
+      "nick": "ED",
+      "points": "107077",
+      "id": "cceac96c",
+      "avatar": "avatars/Avatar_Qingyi.webp"
+    },
+    {
+      "nick": "NA",
+      "points": "106769",
+      "id": "fc255113",
+      "avatar": "avatars/belle_wise_event.png"
+    },
+    {
+      "nick": "NE",
+      "points": "106493",
+      "id": "4959b51f",
+      "avatar": "avatars/Avatar_Default_Anonymous.webp"
+    },
+    {
+      "nick": "ЧЦ",
+      "points": "106144",
+      "id": "32070fbb",
+      "avatar": "avatars/Avatar_Pulchra_Fellini.webp"
+    },
+    {
+      "nick": "WE",
+      "points": "106018",
+      "id": "cca1a928",
+      "avatar": "avatars/Avatar_Default_Anonymous.webp"
+    },
+    {
+      "nick": "KI",
+      "points": "105528",
+      "id": "8fc7c800",
+      "avatar": "avatars/avatar_severian.png"
+    },
+    {
+      "nick": "BA",
+      "points": "105287",
+      "id": "c7d53ee6",
+      "avatar": "avatars/Avatar_Aria.webp"
+    },
+    {
+      "nick": "WM",
+      "points": "104974",
+      "id": "dcf480a3",
+      "avatar": "avatars/Avatar_Evelyn_Chevalier.webp"
+    },
+    {
+      "nick": "AS",
+      "points": "104238",
+      "id": "62ae6f90",
+      "avatar": "avatars/Avatar_Orphie_Magnusson_%2526_Magus.webp"
+    },
+    {
+      "nick": "BY",
+      "points": "103903",
+      "id": "9057f45a",
+      "avatar": "avatars/Avatar_Starlight_-_Billy_Kid.webp"
+    },
+    {
+      "nick": "DI",
+      "points": "103666",
+      "id": "cbbbd416",
+      "avatar": "avatars/Avatar_Seed.webp"
+    },
+    {
+      "nick": "HO",
+      "points": "102807",
+      "id": "ae6c79d1",
+      "avatar": "avatars/Avatar_A_Flavorful_Journey_Home.webp"
+    },
+    {
+      "nick": "HY",
+      "points": "102723",
+      "id": "b40f9b6b",
+      "avatar": "avatars/Avatar_Jane_Doe.webp"
+    },
+    {
+      "nick": "PN",
+      "points": "102265",
+      "id": "ac0d41bb",
+      "avatar": "avatars/Avatar_Soldier_11.webp"
+    },
+    {
+      "nick": "MM",
+      "points": "101971",
+      "id": "e1ef8900",
+      "avatar": "avatars/Avatar_Alice_Thymefield.webp"
+    },
+    {
+      "nick": "XE",
+      "points": "101602",
+      "id": "adfb4dbc",
+      "avatar": "avatars/Avatar_Aria.webp"
+    },
+    {
+      "nick": "CS",
+      "points": "101245",
+      "id": "a5cc7f88",
+      "avatar": "avatars/avatar_dracena_2.png"
+    },
+    {
+      "nick": "МЬ",
+      "points": "100954",
+      "id": "10c7cb83",
+      "avatar": "avatars/Avatar_Jane_Doe.webp"
+    },
+    {
+      "nick": "BR",
+      "points": "100916",
+      "id": "ba938d27",
+      "avatar": "avatars/Avatar_Trigger.webp"
+    },
+    {
+      "nick": "DO",
+      "points": "100827",
+      "id": "e4f461c2",
+      "avatar": "avatars/Avatar_%2522My_Love_For_You%2522.webp"
+    },
+    {
+      "nick": "KA",
+      "points": "100742",
+      "id": "f7dbdff4",
+      "avatar": "avatars/Avatar_Ukinami_Yuzuha.webp"
+    },
+    {
+      "nick": "D4",
+      "points": "100722",
+      "id": "4b01b43a",
+      "avatar": "avatars/avatar_dracena_3.png"
+    },
+    {
+      "nick": "AN",
+      "points": "100558",
+      "id": "2cbf4a94",
+      "avatar": "avatars/Avatar_Ellen_Joe.webp"
+    },
+    {
+      "nick": "NE",
+      "points": "100528",
+      "id": "c252c99d",
+      "avatar": "avatars/Avatar_Camera_Sense.webp"
+    },
+    {
+      "nick": "K7",
+      "points": "100252",
+      "id": "3e1323d0",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
+      "nick": "KP",
+      "points": "100171",
+      "id": "fd20d6c3",
+      "avatar": "avatars/Avatar_Zhu_Yuan.webp"
+    },
+    {
+      "nick": "ИН",
+      "points": "100062",
+      "id": "74f46a58",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
+      "nick": "LD",
+      "points": "98752",
+      "id": "7d641735",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
+      "nick": "DS",
+      "points": "97482",
+      "id": "bf7d2db9",
+      "avatar": "avatars/Avatar_Qingyi.webp"
+    },
+    {
+      "nick": "DR",
+      "points": "97475",
+      "id": "04e9418e",
+      "avatar": "avatars/Avatar_Evelyn_Chevalier.webp"
+    },
+    {
+      "nick": "NS",
+      "points": "97082",
+      "id": "569bf0af",
+      "avatar": "avatars/avatar_eldreda_4.png"
+    },
+    {
+      "nick": "LN",
+      "points": "96936",
+      "id": "0951caa8",
+      "avatar": "avatars/Avatar_Ukinami_Yuzuha.webp"
+    },
+    {
+      "nick": "TN",
+      "points": "96456",
+      "id": "1fbb338b",
+      "avatar": "avatars/Avatar_Luciana_de_Montefio.webp"
+    },
+    {
+      "nick": "VP",
+      "points": "95557",
+      "id": "17f7166a",
+      "avatar": "avatars/Avatar_Fragrant_Infusion.webp"
+    },
+    {
+      "nick": "TS",
+      "points": "94540",
+      "id": "b745bc18",
+      "avatar": "avatars/Avatar_Zhao.webp"
+    },
+    {
+      "nick": "BE",
+      "points": "93579",
+      "id": "0fe7c9ef",
+      "avatar": "avatars/Avatar_Promeia.webp"
+    },
+    {
+      "nick": "AЙ",
+      "points": "93433",
+      "id": "c8eeea94",
+      "avatar": "avatars/Avatar_Sunna.webp"
+    },
+    {
+      "nick": "LE",
+      "points": "92860",
+      "id": "1c9f02e1",
+      "avatar": "avatars/Avatar_Ben_Bigger.webp"
+    },
+    {
+      "nick": "КА",
+      "points": "92101",
+      "id": "7229df67",
+      "avatar": "avatars/Avatar_Default_Pig.webp"
+    },
+    {
+      "nick": "TO",
+      "points": "91649",
+      "id": "f6284211",
+      "avatar": "avatars/avatar_phoenix.png"
+    },
+    {
+      "nick": "JN",
+      "points": "90595",
+      "id": "9fd21aa6",
+      "avatar": "avatars/Avatar_Grace_Howard.webp"
+    },
+    {
+      "nick": "EH",
+      "points": "90428",
+      "id": "85bb56b3",
+      "avatar": "avatars/Avatar_Ellen_Joe.webp"
+    },
+    {
+      "nick": "ML",
+      "points": "90217",
+      "id": "c939e0b0",
+      "avatar": "avatars/Avatar_Claret_Flint.webp"
+    },
+    {
+      "nick": "KA",
+      "points": "90131",
+      "id": "852700f8",
+      "avatar": "avatars/avatar_eldreda_2.png"
+    },
+    {
+      "nick": "ZA",
+      "points": "89300",
+      "id": "5aca9ba3",
+      "avatar": "avatars/Avatar_Fragrant_Infusion.webp"
+    },
+    {
+      "nick": "BN",
+      "points": "88706",
+      "id": "b82b04d8",
+      "avatar": "avatars/Avatar_Soldier_11.webp"
+    },
+    {
+      "nick": "CL",
+      "points": "88496",
+      "id": "b3f465e9",
+      "avatar": "avatars/Avatar_lundverna.png"
+    },
+    {
+      "nick": "WE",
+      "points": "88493",
+      "id": "2297d4f1",
+      "avatar": "avatars/Avatar_robin.png"
+    },
+    {
+      "nick": "SN",
+      "points": "87971",
+      "id": "242870a1",
+      "avatar": "avatars/Avatar_Nangong_Yu.webp"
+    },
+    {
+      "nick": "FL",
+      "points": "87935",
+      "id": "a3010121",
+      "avatar": "avatars/Avatar_Remielle_Dan.webp"
+    },
+    {
+      "nick": "KE",
+      "points": "87778",
+      "id": "6c62e131",
+      "avatar": "avatars/avatar_phoenix.png"
+    },
+    {
+      "nick": "АА",
+      "points": "87309",
+      "id": "896c39cc",
+      "avatar": "avatars/Avatar_Jane_Doe.webp"
+    },
+    {
+      "nick": "FK",
+      "points": "87110",
+      "id": "b3cd578d",
+      "avatar": "avatars/Avatar_Jane_Doe.webp"
+    },
+    {
+      "nick": "NI",
+      "points": "86973",
+      "id": "e16d863f",
+      "avatar": "avatars/Avatar_Ju_Fufu.webp"
+    },
+    {
+      "nick": "HN",
+      "points": "85786",
+      "id": "69b962c3",
+      "avatar": "avatars/Avatar_Subtle_Wink.webp"
+    },
+    {
+      "nick": "TE",
+      "points": "85533",
+      "id": "35c60b86",
+      "avatar": "avatars/Avatar_Default_Anonymous.webp"
+    },
+    {
+      "nick": "БВ",
+      "points": "85186",
+      "id": "41467095",
+      "avatar": "avatars/Avatar_The_Best_Gift.webp"
+    },
+    {
+      "nick": "MA",
+      "points": "85017",
+      "id": "7b85f25b",
+      "avatar": "avatars/avatar_eldreda_2.png"
+    },
+    {
+      "nick": "YO",
+      "points": "84164",
+      "id": "347b5412",
+      "avatar": "avatars/Avatar_Burnice_White.webp"
+    },
+    {
+      "nick": "LE",
+      "points": "84035",
+      "id": "1a32ad65",
+      "avatar": "avatars/Avatar_Default_Anonymous.webp"
+    },
+    {
+      "nick": "LT",
+      "points": "82521",
+      "id": "f816cb47",
+      "avatar": "avatars/Avatar_Anby_Demara.webp"
+    },
+    {
+      "nick": "LR",
+      "points": "81841",
+      "id": "dd392274",
+      "avatar": "avatars/Avatar_Caesar_King.webp"
+    },
+    {
+      "nick": "KK",
+      "points": "81788",
+      "id": "e9374be8",
+      "avatar": "avatars/avatar_eldreda_2.png"
+    },
+    {
+      "nick": "AA",
+      "points": "81628",
+      "id": "8d8f469e",
+      "avatar": "avatars/Avatar_Endless_Ascension_Smooth_Path.webp"
+    },
+    {
+      "nick": "KA",
+      "points": "81219",
+      "id": "14a111dd",
+      "avatar": "avatars/Avatar_Deadly_Assault_Line_Breaker.webp"
+    }
+  ],
+  "savedAt": "2026-12-11T16:02:00.742Z",
+  "type": "defence"
+}

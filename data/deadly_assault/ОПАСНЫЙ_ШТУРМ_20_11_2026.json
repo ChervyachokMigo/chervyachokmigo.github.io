@@ -1,0 +1,653 @@
+{
+  "version": 1,
+  "title": "ОПАСНЫЙ ШТУРМ 20 11 2026",
+  "locked": true,
+  "rows": [
+    {
+      "nick": "MS",
+      "test": "195000",
+      "stamina": "54744",
+      "id": "e035cf51",
+      "avatar": "avatars/Avatar_Sunna.webp"
+    },
+    {
+      "nick": "SD",
+      "test": "167962",
+      "stamina": "46541",
+      "id": "f300adf2",
+      "avatar": "avatars/Avatar_Jane_Doe.webp"
+    },
+    {
+      "nick": "MW",
+      "test": "162493",
+      "stamina": "30900",
+      "id": "404cdd7b",
+      "avatar": "avatars/Avatar_lundverna.png"
+    },
+    {
+      "nick": "КА",
+      "test": "156978",
+      "stamina": "50398",
+      "id": "7305b0bf",
+      "avatar": "avatars/Avatar_%2522My_Love_For_You%2522.webp"
+    },
+    {
+      "nick": "ВА",
+      "test": "150202",
+      "stamina": "47019",
+      "id": "98ed7026",
+      "avatar": "avatars/avatar_dracena_3.png"
+    },
+    {
+      "nick": "YY",
+      "test": "135732",
+      "stamina": "34303",
+      "id": "02f35ac4",
+      "avatar": "avatars/Avatar_Tempered_Crown.webp"
+    },
+    {
+      "nick": "MK",
+      "test": "134315",
+      "stamina": "30335",
+      "id": "ff9e52d3",
+      "avatar": "avatars/Avatar_Burnice_White.webp"
+    },
+    {
+      "nick": "SC",
+      "test": "132767",
+      "stamina": "37801",
+      "id": "0fc702d4",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
+      "nick": "ЁЁ",
+      "test": "132696",
+      "stamina": "",
+      "id": "c907b1f3",
+      "avatar": "avatars/Avatar_Nangong_Yu.webp"
+    },
+    {
+      "nick": "WR",
+      "test": "129845",
+      "stamina": "30862",
+      "id": "494f55c7",
+      "avatar": "avatars/Avatar_Tempered_Crown.webp"
+    },
+    {
+      "nick": "SD",
+      "test": "129254",
+      "stamina": "31737",
+      "id": "5d8751bc",
+      "avatar": "avatars/Avatar_Ju_Fufu.webp"
+    },
+    {
+      "nick": "CЫ",
+      "test": "128559",
+      "stamina": "",
+      "id": "838cc2f0",
+      "avatar": "avatars/Avatar_Banyue.webp"
+    },
+    {
+      "nick": "PO",
+      "test": "126855",
+      "stamina": "35001",
+      "id": "29902bb0",
+      "avatar": "avatars/Avatar_Alice_Thymefield.webp"
+    },
+    {
+      "nick": "TЙ",
+      "test": "125780",
+      "stamina": "30964",
+      "id": "38b2c900",
+      "avatar": "avatars/avatar_dracena_2.png"
+    },
+    {
+      "nick": "XE",
+      "test": "123455",
+      "stamina": "",
+      "id": "adfb4dbc",
+      "avatar": "avatars/Avatar_Aria.webp"
+    },
+    {
+      "nick": "ЖЯ",
+      "test": "122227",
+      "stamina": "31023",
+      "id": "4857bd72",
+      "avatar": "avatars/Avatar_Sunna.webp"
+    },
+    {
+      "nick": "ZE",
+      "test": "121795",
+      "stamina": "",
+      "id": "bc96fd7c",
+      "avatar": "avatars/Avatar_Starlight_-_Billy_Kid.webp"
+    },
+    {
+      "nick": "NA",
+      "test": "121506",
+      "stamina": "",
+      "id": "fc255113",
+      "avatar": "avatars/belle_wise_event.png"
+    },
+    {
+      "nick": "RN",
+      "test": "121096",
+      "stamina": "33497",
+      "id": "c0efc449",
+      "avatar": "avatars/Avatar_Remielle_Dan.webp"
+    },
+    {
+      "nick": "RF",
+      "test": "120579",
+      "stamina": "",
+      "id": "4b7676fd",
+      "avatar": "avatars/Avatar_A_Flavorful_Journey_Home.webp"
+    },
+    {
+      "nick": "ED",
+      "test": "120360",
+      "stamina": "30976",
+      "id": "cceac96c",
+      "avatar": "avatars/Avatar_Qingyi.webp"
+    },
+    {
+      "nick": "CR",
+      "test": "120181",
+      "stamina": "",
+      "id": "e3c72a1f",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
+      "nick": "AM",
+      "test": "118354",
+      "stamina": "",
+      "id": "384f85ed",
+      "avatar": "avatars/Avatar_Velina_Airgid.webp"
+    },
+    {
+      "nick": "WM",
+      "test": "118054",
+      "stamina": "",
+      "id": "dcf480a3",
+      "avatar": "avatars/Avatar_Evelyn_Chevalier.webp"
+    },
+    {
+      "nick": "BO",
+      "test": "117923",
+      "stamina": "",
+      "id": "3286b2f3",
+      "avatar": "avatars/Avatar_Starlight_-_Billy_Kid.webp"
+    },
+    {
+      "nick": "AS",
+      "test": "117037",
+      "stamina": "",
+      "id": "62ae6f90",
+      "avatar": "avatars/Avatar_Orphie_Magnusson_%2526_Magus.webp"
+    },
+    {
+      "nick": "HY",
+      "test": "116143",
+      "stamina": "33890",
+      "id": "b40f9b6b",
+      "avatar": "avatars/Avatar_Jane_Doe.webp"
+    },
+    {
+      "nick": "MH",
+      "test": "115308",
+      "stamina": "30289",
+      "id": "1b8aa508",
+      "avatar": "avatars/avatar_dracena_2.png"
+    },
+    {
+      "nick": "MA",
+      "test": "114977",
+      "stamina": "",
+      "id": "c7941b69",
+      "avatar": "avatars/Avatar_lundverna.png"
+    },
+    {
+      "nick": "ЦУ",
+      "test": "113384",
+      "stamina": "",
+      "id": "4043ac45",
+      "avatar": "avatars/Avatar_Norma_Hollowell.webp"
+    },
+    {
+      "nick": "NE",
+      "test": "113091",
+      "stamina": "",
+      "id": "4959b51f",
+      "avatar": "avatars/Avatar_Default_Anonymous.webp"
+    },
+    {
+      "nick": "ME",
+      "test": "112716",
+      "stamina": "",
+      "id": "9fc1987b",
+      "avatar": "avatars/avatar_dracena_2.png"
+    },
+    {
+      "nick": "VD",
+      "test": "112301",
+      "stamina": "",
+      "id": "445be54d",
+      "avatar": "avatars/avatar_dracena_3.png"
+    },
+    {
+      "nick": "КИ",
+      "test": "110377",
+      "stamina": "",
+      "id": "fde6f094",
+      "avatar": "avatars/Avatar_Norma_Hollowell.webp"
+    },
+    {
+      "nick": "A0",
+      "test": "109725",
+      "stamina": "32202",
+      "id": "abbd1b6e",
+      "avatar": "avatars/avatar_eldreda_2.png"
+    },
+    {
+      "nick": "BR",
+      "test": "109196",
+      "stamina": "",
+      "id": "5d790795",
+      "avatar": "avatars/Avatar_Crowned_by_Waves_Apex.webp"
+    },
+    {
+      "nick": "АТ",
+      "test": "107239",
+      "stamina": "",
+      "id": "c0b6877f",
+      "avatar": "avatars/Avatar_Cissia.webp"
+    },
+    {
+      "nick": "МЬ",
+      "test": "106501",
+      "stamina": "30318",
+      "id": "10c7cb83",
+      "avatar": "avatars/Avatar_Jane_Doe.webp"
+    },
+    {
+      "nick": "AG",
+      "test": "105348",
+      "stamina": "",
+      "id": "0d0180eb",
+      "avatar": "avatars/Avatar_Remielle_Dan.webp"
+    },
+    {
+      "nick": "KA",
+      "test": "102736",
+      "stamina": "",
+      "id": "5d9b165e",
+      "avatar": "avatars/Avatar_Norma_Hollowell.webp"
+    },
+    {
+      "nick": "MM",
+      "test": "102351",
+      "stamina": "",
+      "id": "e1ef8900",
+      "avatar": "avatars/Avatar_Alice_Thymefield.webp"
+    },
+    {
+      "nick": "BN",
+      "test": "101115",
+      "stamina": "",
+      "id": "e456a704",
+      "avatar": "avatars/avatar_eldreda_4.png"
+    },
+    {
+      "nick": "NE",
+      "test": "100412",
+      "stamina": "",
+      "id": "c252c99d",
+      "avatar": "avatars/Avatar_Camera_Sense.webp"
+    },
+    {
+      "nick": "PN",
+      "test": "99847",
+      "stamina": "",
+      "id": "ac0d41bb",
+      "avatar": "avatars/Avatar_Soldier_11.webp"
+    },
+    {
+      "nick": "ФА",
+      "test": "99192",
+      "stamina": "",
+      "id": "263a36fc",
+      "avatar": "avatars/Avatar_Banyue.webp"
+    },
+    {
+      "nick": "HA",
+      "test": "99056",
+      "stamina": "",
+      "id": "ef669066",
+      "avatar": "avatars/Avatar_Zhu_Yuan.webp"
+    },
+    {
+      "nick": "DO",
+      "test": "97216",
+      "stamina": "",
+      "id": "e4f461c2",
+      "avatar": "avatars/Avatar_%2522My_Love_For_You%2522.webp"
+    },
+    {
+      "nick": "LA",
+      "test": "96476",
+      "stamina": "",
+      "id": "5ed45566",
+      "avatar": "avatars/Avatar_Nicole_Demara.webp"
+    },
+    {
+      "nick": "VP",
+      "test": "96032",
+      "stamina": "",
+      "id": "17f7166a",
+      "avatar": "avatars/Avatar_Fragrant_Infusion.webp"
+    },
+    {
+      "nick": "KU",
+      "test": "95943",
+      "stamina": "",
+      "id": "0a6c230f",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
+      "nick": "NX",
+      "test": "95571",
+      "stamina": "",
+      "id": "b076d064",
+      "avatar": "avatars/Avatar_Von_Lycaon.webp"
+    },
+    {
+      "nick": "ЧЦ",
+      "test": "95134",
+      "stamina": "",
+      "id": "32070fbb",
+      "avatar": "avatars/Avatar_Pulchra_Fellini.webp"
+    },
+    {
+      "nick": "MR",
+      "test": "94889",
+      "stamina": "",
+      "id": "6ff7eebc",
+      "avatar": "avatars/Avatar_Blessed_by_Glory_The_Crown.webp"
+    },
+    {
+      "nick": "AA",
+      "test": "93052",
+      "stamina": "",
+      "id": "8d8f469e",
+      "avatar": "avatars/Avatar_Endless_Ascension_Smooth_Path.webp"
+    },
+    {
+      "nick": "BA",
+      "test": "92632",
+      "stamina": "",
+      "id": "c7d53ee6",
+      "avatar": "avatars/Avatar_Aria.webp"
+    },
+    {
+      "nick": "TN",
+      "test": "92548",
+      "stamina": "",
+      "id": "1fbb338b",
+      "avatar": "avatars/Avatar_Luciana_de_Montefio.webp"
+    },
+    {
+      "nick": "BE",
+      "test": "90546",
+      "stamina": "",
+      "id": "0fe7c9ef",
+      "avatar": "avatars/Avatar_Promeia.webp"
+    },
+    {
+      "nick": "DL",
+      "test": "90112",
+      "stamina": "",
+      "id": "2e6c7a60",
+      "avatar": "avatars/Avatar_Zhu_Yuan.webp"
+    },
+    {
+      "nick": "HO",
+      "test": "89264",
+      "stamina": "",
+      "id": "ae6c79d1",
+      "avatar": "avatars/Avatar_A_Flavorful_Journey_Home.webp"
+    },
+    {
+      "nick": "ИН",
+      "test": "87988",
+      "stamina": "",
+      "id": "74f46a58",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
+      "nick": "JN",
+      "test": "87518",
+      "stamina": "",
+      "id": "9fd21aa6",
+      "avatar": "avatars/Avatar_Grace_Howard.webp"
+    },
+    {
+      "nick": "LD",
+      "test": "86660",
+      "stamina": "",
+      "id": "7d641735",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
+      "nick": "BY",
+      "test": "84320",
+      "stamina": "",
+      "id": "9057f45a",
+      "avatar": "avatars/Avatar_Starlight_-_Billy_Kid.webp"
+    },
+    {
+      "nick": "SN",
+      "test": "84122",
+      "stamina": "",
+      "id": "242870a1",
+      "avatar": "avatars/Avatar_Nangong_Yu.webp"
+    },
+    {
+      "nick": "TB",
+      "test": "83462",
+      "stamina": "",
+      "id": "7ebf1e52",
+      "avatar": "avatars/Avatar_Ye_Shunguang.webp"
+    },
+    {
+      "nick": "DR",
+      "test": "82602",
+      "stamina": "",
+      "id": "04e9418e",
+      "avatar": "avatars/Avatar_Evelyn_Chevalier.webp"
+    },
+    {
+      "nick": "D4",
+      "test": "81915",
+      "stamina": "",
+      "id": "4b01b43a",
+      "avatar": "avatars/avatar_dracena_3.png"
+    },
+    {
+      "nick": "АА",
+      "test": "81586",
+      "stamina": "",
+      "id": "896c39cc",
+      "avatar": "avatars/Avatar_Jane_Doe.webp"
+    },
+    {
+      "nick": "CL",
+      "test": "81350",
+      "stamina": "",
+      "id": "b3f465e9",
+      "avatar": "avatars/Avatar_lundverna.png"
+    },
+    {
+      "nick": "KA",
+      "test": "81318",
+      "stamina": "",
+      "id": "852700f8",
+      "avatar": "avatars/avatar_eldreda_2.png"
+    },
+    {
+      "nick": "AЙ",
+      "test": "81263",
+      "stamina": "",
+      "id": "c8eeea94",
+      "avatar": "avatars/Avatar_Sunna.webp"
+    },
+    {
+      "nick": "DI",
+      "test": "80472",
+      "stamina": "",
+      "id": "cbbbd416",
+      "avatar": "avatars/Avatar_Seed.webp"
+    },
+    {
+      "nick": "FL",
+      "test": "79744",
+      "stamina": "",
+      "id": "a3010121",
+      "avatar": "avatars/Avatar_Remielle_Dan.webp"
+    },
+    {
+      "nick": "KA",
+      "test": "79506",
+      "stamina": "",
+      "id": "f7dbdff4",
+      "avatar": "avatars/Avatar_Ukinami_Yuzuha.webp"
+    },
+    {
+      "nick": "LR",
+      "test": "78532",
+      "stamina": "",
+      "id": "dd392274",
+      "avatar": "avatars/Avatar_Caesar_King.webp"
+    },
+    {
+      "nick": "TE",
+      "test": "78505",
+      "stamina": "",
+      "id": "35c60b86",
+      "avatar": "avatars/Avatar_Default_Anonymous.webp"
+    },
+    {
+      "nick": "GG",
+      "test": "77972",
+      "stamina": "",
+      "id": "09395b14",
+      "avatar": "avatars/Avatar_Deadly_Assault_Line_Breaker.webp"
+    },
+    {
+      "nick": "BR",
+      "test": "76611",
+      "stamina": "",
+      "id": "ba938d27",
+      "avatar": "avatars/Avatar_Trigger.webp"
+    },
+    {
+      "nick": "FK",
+      "test": "75628",
+      "stamina": "",
+      "id": "b3cd578d",
+      "avatar": "avatars/Avatar_Jane_Doe.webp"
+    },
+    {
+      "nick": "CS",
+      "test": "74865",
+      "stamina": "",
+      "id": "a5cc7f88",
+      "avatar": "avatars/avatar_dracena_2.png"
+    },
+    {
+      "nick": "MA",
+      "test": "74735",
+      "stamina": "",
+      "id": "7b85f25b",
+      "avatar": "avatars/avatar_eldreda_2.png"
+    },
+    {
+      "nick": "KP",
+      "test": "74211",
+      "stamina": "",
+      "id": "fd20d6c3",
+      "avatar": "avatars/Avatar_Zhu_Yuan.webp"
+    },
+    {
+      "nick": "YO",
+      "test": "73547",
+      "stamina": "",
+      "id": "347b5412",
+      "avatar": "avatars/Avatar_Burnice_White.webp"
+    },
+    {
+      "nick": "LE",
+      "test": "72908",
+      "stamina": "",
+      "id": "1c9f02e1",
+      "avatar": "avatars/Avatar_Ben_Bigger.webp"
+    },
+    {
+      "nick": "КА",
+      "test": "72809",
+      "stamina": "",
+      "id": "7229df67",
+      "avatar": "avatars/Avatar_Default_Pig.webp"
+    },
+    {
+      "nick": "LT",
+      "test": "68443",
+      "stamina": "",
+      "id": "f816cb47",
+      "avatar": "avatars/Avatar_Anby_Demara.webp"
+    },
+    {
+      "nick": "WE",
+      "test": "68386",
+      "stamina": "",
+      "id": "cca1a928",
+      "avatar": "avatars/Avatar_Default_Anonymous.webp"
+    },
+    {
+      "nick": "KK",
+      "test": "67491",
+      "stamina": "",
+      "id": "e9374be8",
+      "avatar": "avatars/avatar_eldreda_2.png"
+    },
+    {
+      "nick": "TS",
+      "test": "66788",
+      "stamina": "",
+      "id": "b745bc18",
+      "avatar": "avatars/Avatar_Zhao.webp"
+    },
+    {
+      "nick": "LE",
+      "test": "66623",
+      "stamina": "",
+      "id": "1a32ad65",
+      "avatar": "avatars/Avatar_Default_Anonymous.webp"
+    },
+    {
+      "nick": "KA",
+      "test": "64019",
+      "stamina": "",
+      "id": "14a111dd",
+      "avatar": "avatars/Avatar_Deadly_Assault_Line_Breaker.webp"
+    },
+    {
+      "nick": "BN",
+      "test": "62873",
+      "stamina": "",
+      "id": "b82b04d8",
+      "avatar": "avatars/Avatar_Soldier_11.webp"
+    }
+  ],
+  "savedAt": "2026-12-14T17:22:40.389Z",
+  "type": "assault"
+}

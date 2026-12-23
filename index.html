@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Двач /gacha/zzz — Добро пожаловать. Снова.</title>
+        <meta name="description" content="Таблички зюзиков — рейтинги Опасного Штурма и Обороны Шиюй, алтари персонажей, стикеры и полезные ссылки для Zenless Zone Zero.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Двач /gacha/zzz — таблички зюзиков">
+    <meta property="og:description" content="Рейтинги, алтари, стикеры и полезные ссылки по Zenless Zone Zero.">
+    <meta property="og:url" content="https://zenlesszone.ru/">
+    <meta property="og:locale" content="ru_RU">
+    <!-- og:image добавить, когда будет баннер: -->
+    <!-- <meta property="og:image" content="https://zenlesszone.ru/og-banner.png"> -->
+    <!-- <meta property="og:image:width" content="1200"> -->
+    <!-- <meta property="og:image:height" content="630"> -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Двач /gacha/zzz">
+    <meta name="twitter:description" content="Таблички зюзиков — рейтинги, алтари, стикеры">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="viewer.css">
+</head>
+<body class="index-page bases">
+
+    <header class="site-header">
+        <h1 class="page-title">Двач <a class="title-link" id="gachaLink" href="https://2ch.su/gacha/catalog.html?search=zzz" target="_blank" rel="noopener">/gacha/zzz</a></h1>
+        <div class="page-subtitle">Добро пожаловать. Снова.</div>
+        <div class="title-domain-switch">
+            <button type="button" class="domain-btn active" data-domain="su" title="Ссылка /gacha/zzz в заголовке будет вести на 2ch.su">2ch.su</button>
+            <button type="button" class="domain-btn" data-domain="org" title="Ссылка /gacha/zzz в заголовке будет вести на 2ch.org">2ch.org</button>
+        </div>
+    </header>
+
+    <nav class="top-nav">
+        <button class="nav-btn active" data-section="bases">Базы Зюзиков</button>
+        <button class="nav-btn" data-section="assault">Опасный Штурм</button>
+        <button class="nav-btn" data-section="defence">Оборона Шиюй</button>
+        <button class="nav-btn" data-section="stickers">Стикеры</button>
+        <button class="nav-btn" data-section="altars">Алтари</button>
+        <button class="nav-btn" data-section="links">Полезное</button>
+    </nav>
+
+    <section class="view active" id="viewBases">
+        <table class="bases-table">
+            <thead>
+                <tr>
+                    <th>Название базы</th>
+                    <th class="bases-code-col">Код базы</th>
+                </tr>
+            </thead>
+            <tbody id="basesBody"></tbody>
+        </table>
+
+        <div class="bases-help">
+            <div class="bases-help-title">Как присоединиться</div>
+            <ol class="bases-help-steps">
+                <li>Открой меню → раздел <strong>«Сообщество»</strong> (<strong>Community</strong>).</li>
+                <li>Нажми кнопку <strong>«Базы»</strong>.</li>
+                <li>Выбери раздел <strong>«Присоединиться к базе»</strong>.</li>
+                <li>Введи <strong>UID (номер) базы</strong> из таблицы выше и нажми <strong>«Поиск»</strong>.</li>
+                <li>Нажми <strong>«Подать заявку»</strong>.</li>
+                <li>Отпишись в треде, что это ты — <strong>назови последние цифры своего UID</strong>, чтобы тебя опознали.</li>
+            </ol>
+        </div>
+    </section>
+
+    <section class="view" id="viewTables">
+        <div class="tables-control">
+            <div class="table-selector" id="tableSelector"></div>
+
+            <div class="table-selector sub-selector" id="subTypeSelector" style="display:none;">
+                <button class="table-btn" data-subtype="test">Испытание</button>
+                <button class="table-btn" data-subtype="stamina">Стойкость</button>
+            </div>
+
+            <div class="nick-filter-wrap" id="nickFilterWrap">
+                <input type="text" id="nickFilter" class="nick-filter" placeholder="Поиск по нику..." autocomplete="off">
+                <span class="nick-filter-status" id="nickFilterStatus" hidden></span>
+                <button type="button" class="nick-filter-clear" id="nickFilterClear" title="Сбросить фильтр" hidden>×</button>
+            </div>
+
+            <div class="delta-filters" id="deltaFilters">
+                <button type="button" class="delta-btn active" data-delta="">Все</button>
+                <button type="button" class="delta-btn" data-delta="grew">↑ Рост</button>
+                <button type="button" class="delta-btn" data-delta="fell">↓ Падение</button>
+                <button type="button" class="delta-btn" data-delta="new">NEW</button>
+                <button type="button" class="delta-btn" data-delta="back">BACK</button>
+                <span class="delta-status" id="deltaStatus" hidden></span>
+            </div>
+        </div>
+        <div class="table-summary" id="tableSummary" hidden></div>
+        <div id="staminaArea" class="capture-area stamina-area" style="display:none;">
+            <table class="edit-table stamina-table" id="staminaTable">
+                <thead id="staminaHead"></thead>
+                <tbody id="staminaBody"></tbody>
+            </table>
+        </div>
+
+        <div id="captureArea" class="capture-area">
+            <table class="edit-table" id="editTable">
+                <thead id="tableHead"></thead>
+                <tbody id="tableBody"></tbody>
+            </table>
+            <div class="participants-line">Участников: <span id="participantsCount">0</span></div>
+        </div>
+    </section>
+
+    <section class="view" id="viewStickers">
+        <div class="altar-legend">
+            <span class="legend-item"><span class="legend-dot legend-active"></span>Активные</span>
+            <span class="legend-item"><span class="legend-dot legend-deleted"></span>Удалённые</span>
+        </div>
+        <div class="sticker-grid" id="stickerGrid"></div>
+        <div class="altar-note">
+            Стикерпаки размещены на 2ch.org и являются творчеством участников сообщества.
+            Права на персонажей — HoYoverse / miHoYo.
+            <a href="rights.html">Подробнее →</a>
+        </div>
+    </section>
+
+    <section class="view" id="viewAltars">
+        <div class="altar-legend">
+            <span class="legend-item"><span class="legend-dot legend-finalized"></span>Финальные</span>
+            <span class="legend-item"><span class="legend-dot legend-pending"></span>Неизвестные</span>
+            <label class="legend-toggle">
+                <input type="checkbox" id="showMissing">
+                <span>Показать отсутствующие</span>
+            </label>
+        </div>
+        <div class="altar-grid" id="altarGrid"></div>
+
+        <div class="altar-note">
+            Алтари — народное творчество участников. Права на персонажей — HoYoverse / miHoYo.
+            <a href="rights.html">Подробнее →</a>
+        </div>
+    </section>
+
+    <section class="view" id="viewLinks">
+        <div class="links-grid" id="linksGrid"></div>
+
+        <div class="altar-note">
+            Ссылки ведут на внешние ресурсы сообщества. Администрация сайта не несёт ответственности за их содержимое.
+            <a href="rights.html">Подробнее →</a>
+        </div>
+    </section>
+
+    <div class="altar-modal" id="altarModal" hidden>
+        <button class="altar-modal-close" id="altarModalClose" title="Закрыть (Esc)">×</button>
+        <div class="altar-modal-name" id="altarModalName"></div>
+        <div class="altar-modal-tabs" id="altarModalTabs" hidden>
+            <button class="altar-tab-btn active" data-view="image">Картинка</button>
+            <button class="altar-tab-btn" data-view="video">Видео</button>
+        </div>
+        <button class="altar-modal-designation" id="altarModalDesignation" hidden title="Показать обозначения">◎ Обозначения</button>
+        <button class="altar-modal-nav altar-modal-prev" id="altarModalPrev" title="Предыдущий (←)">‹</button>
+        <button class="altar-modal-nav altar-modal-next" id="altarModalNext" title="Следующий (→)">›</button>
+        <div class="altar-modal-body" id="altarModalBody"></div>
+    </div>
+
+    <div class="designation-modal" id="designationModal" hidden>
+        <button class="designation-modal-close" id="designationModalClose" title="Закрыть (Esc)">×</button>
+        <div class="designation-modal-name" id="designationModalName"></div>
+        <div class="designation-modal-body" id="designationModalBody"></div>
+    </div>
+        <!-- ==================== Статистика по нику ==================== -->
+    <div class="nick-modal" id="nickModal" hidden>
+        <div class="nick-modal-inner">
+            <button class="nick-modal-share" id="nickShareBtn" title="Скопировать ссылку на игрока">🔗</button>
+            <button class="nick-modal-close" id="nickModalClose" title="Закрыть (Esc)">×</button>
+            <div class="nick-modal-header">
+                <div class="nick-modal-avatar" id="nickModalAvatar"></div>
+                <div class="nick-modal-info">
+                    <div class="nick-modal-name" id="nickModalName"></div>
+                    <div class="nick-modal-meta" id="nickModalMeta"></div>
+                </div>
+            </div>
+            <div class="nick-modal-summary" id="nickModalSummary"></div>
+            <div class="nick-modal-body" id="nickModalBody"></div>
+        </div>
+    </div>
+    <!-- ==================== Напоминание 19:00 МСК ==================== -->
+    <div class="msk-modal" id="mskModal" hidden>
+        <div class="msk-modal-inner">
+            <button class="msk-modal-close" id="mskModalClose" title="Закрыть (Esc)">×</button>
+            <div class="msk-modal-image">
+                <img data-src="https://storage.yandexcloud.net/2chzzz/mousing_1.webp" alt="" onerror="this.parentElement.style.display='none'">
+            </div>
+            <div class="msk-modal-body">
+                <div class="msk-modal-title">Привет, зюзик</div>
+                <div class="msk-modal-time">19:00 · МСК</div>
+                <div class="msk-modal-divider"></div>
+                <div class="msk-modal-text">
+                    Попробуй
+                    <a class="msk-modal-link" href="https://act.hoyolab.com/bbs/event/signin/zzz/e202406031448091.html?act_id=e202406031448091" target="_blank" rel="noopener">Мышинг</a>
+                    🐭
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="last-update" id="lastUpdate">—</div>
+    <a class="site-footer-link" href="rights.html">© права</a>
+    <button class="refresh-fab" id="refreshBtn" title="Обновить данные (обход кеша)">🔄</button>
+    <button class="share-fab" id="shareBtn" title="Скопировать ссылку">🔗</button>
+    <a class="about-fab" href="about.html" title="О сайте">?</a>
+    <button class="scroll-top" id="scrollTopBtn" title="Наверх">↑</button>
+    <div class="toast" id="toast"></div>
+    <script src="script.js"></script>
+    <script>
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+            navigator.serviceWorker.register('./sw.js');
+        });
+    }
+    </script>
+</body>
+</html>

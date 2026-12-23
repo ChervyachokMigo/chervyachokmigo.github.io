@@ -1,0 +1,2758 @@
+/* ============================================================
+   Переменные акцента — по разделу
+   ============================================================ */
+body.bases    { --accent: #7ec8e3; --accent-dark: #3d8ba8; }  /* голубой */
+body.assault  { --accent: #f5e900; --accent-dark: #8a7e00; }  /* жёлтый */
+body.defence  { --accent: #ff9500; --accent-dark: #b06a00; }  /* оранжевый */
+body.stickers { --accent: #4ade80; --accent-dark: #1f9e58; }  /* зелёный */
+body.altars   { --accent: #f472b6; --accent-dark: #b8387a; }  /* розовый */
+body.links    { --accent: #c084fc; --accent-dark: #9333ea; }  /* фиолетовый */
+/* ============================================================
+   Базовая типографика
+   ============================================================ */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #1e1e1e;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  color: #e1e1e6;
+  min-height: 100vh;
+}
+
+body.index-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 40px 20px 80px !important;
+}
+
+/* ============================================================
+   Заголовок сайта (две строки)
+   ============================================================ */
+.site-header {
+  width: 100%;
+  max-width: 982px;
+  margin: 0 0 40px;
+  padding-bottom: 16px;
+  border-bottom: 4px solid var(--accent);
+  text-align: center;
+}
+
+.page-title {
+  color: var(--accent);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 800;
+  text-transform: none;
+  letter-spacing: 4px;
+  line-height: 1.1;
+  margin: 0;
+  font-family: 'Segoe UI', 'Arial Black', Impact, sans-serif;
+  word-break: break-word;
+}
+
+.page-subtitle {
+  color: var(--accent);
+  font-size: clamp(0.75rem, 1.4vw, 0.95rem);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 6px;
+  margin-top: 12px;
+  opacity: 0.7;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ============================================================
+   Верхнее меню (5 разделов)
+   ============================================================ */
+.top-nav {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  max-width: 982px;
+}
+
+.nav-btn {
+  flex: 1 1 130px;
+  background: color-mix(in srgb, var(--accent) 6%, #1a1a1a);
+  color: var(--accent);
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  padding: 14px 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  font-family: 'Segoe UI', sans-serif;
+  transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+.nav-btn:hover {
+  background: color-mix(in srgb, var(--accent) 14%, #1a1a1a);
+  border-color: var(--accent);
+}
+
+.nav-btn.active {
+  background: var(--accent);
+  color: #0d0d0d;
+  border-color: var(--accent);
+}
+
+.nav-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.nav-btn:hover  { background: #1c1c1c; }
+.nav-btn.active { background: var(--accent); color: #0d0d0d; }
+.nav-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* ============================================================
+   Views — переключение разделов
+   ============================================================ */
+.view { display: none; width: 100%; }
+.view.active {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+/* ============================================================
+   Базы Зюзиков — таблица
+   ============================================================ */
+.bases-table {
+  width: 100%;
+  max-width: 620px;
+  border-collapse: collapse;
+  background: #161616;
+  border: 1px solid #2a2a2a;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.bases-table thead th {
+  background: #101010;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  padding: 14px 22px;
+  text-align: left;
+  border-bottom: 1px dashed #222;
+  white-space: nowrap;
+  opacity: 0.7;
+}
+
+.bases-table thead th.bases-code-col {
+  text-align: right;
+}
+
+.bases-table tbody td {
+  padding: 18px 22px;
+  color: #c4c4c4;
+  font-size: 1.1rem;
+  word-break: break-word;
+}
+
+.bases-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.bases-table tbody tr:nth-child(even) td {
+  background: #121212;
+}
+
+.bases-table td.bases-name-cell {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: var(--accent);
+}
+
+.bases-table td.bases-code-cell {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  font-size: 1.15rem;
+}
+
+.bases-table .empty-cell {
+  text-align: center;
+  color: #666;
+  padding: 40px 20px;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* ============================================================
+   Выбор таблицы (Штурм / Оборона)
+   ============================================================ */
+.tables-control {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 982px;
+  margin-bottom: 24px;
+  padding: 14px;
+  background: rgba(13, 13, 13, 0.92);
+  border: 1px solid #2a2a2a;
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.table-selector {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+}
+
+/* Второй уровень — с разделителем сверху */
+.sub-selector {
+  padding-top: 10px;
+  border-top: 1px dashed #2a2a2a;
+}
+
+.table-btn {
+  background: #0f0f0f;
+  color: var(--accent);
+  opacity: 0.85;
+  border: 1px solid #2a2a2a;
+  border-left: 2px solid color-mix(in srgb, var(--accent) 50%, transparent);
+  padding: 8px 14px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-family: 'Segoe UI', sans-serif;
+  transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease, opacity 0.12s ease;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.table-btn:hover {
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+  border-left-color: var(--accent);
+  opacity: 1;
+}
+
+.table-btn.active {
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  border-color: color-mix(in srgb, var(--accent) 75%, transparent);
+  border-left-color: var(--accent);
+  color: var(--accent);
+  opacity: 1;
+}
+
+.empty-selector {
+  color: #666;
+  font-size: 0.9rem;
+  padding: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ============================================================
+   Контейнер таблицы — без рамки и фона, только таблица
+   ============================================================ */
+.capture-area {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  max-width: 100%;
+}
+
+/* ============================================================
+   Таблица
+   ============================================================ */
+.edit-table {
+  width: 982px; max-width: 100%;
+  margin: 0 auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  user-select: text;
+  border: 1px solid #333;
+}
+
+.edit-table th {
+  background: #0d0d0d;
+  color: #b8a878;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 14px 10px 14px 6px;
+  text-align: center;
+  border-bottom: none;
+  border-right: 1px dashed #2a2a2a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  /* Sticky-заголовок */
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: inset 0 -1px 0 #262626, 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+.edit-table th:last-child { border-right: none; }
+.edit-table th:hover  { background: #1c1c1c; }
+.edit-table th.sorted { background: #1a1a1a; }
+
+.edit-table th.sort-asc::after  { content: ' ▲'; font-size: 0.65em; opacity: 0.6; margin-left: 4px; }
+.edit-table th.sort-desc::after { content: ' ▼'; font-size: 0.65em; opacity: 0.6; margin-left: 4px; }
+.edit-table td {
+  background: #111111; color: var(--accent);
+  padding: 14px 8px 14px 4px;
+  font-size: 1.45rem;
+  font-weight: 700;
+  height: 40px; text-align: center; vertical-align: middle;
+  word-break: break-word; white-space: pre-wrap;
+  border-right: 1px dashed #2a2a2a;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+
+.edit-table tbody tr:nth-child(even) td { background: #181818; }
+
+/* ---------- Числовые колонки ---------- */
+.edit-table th.num-col,
+.edit-table td.num-cell {
+  text-align: center;
+  padding-left: 6px;
+  padding-right: 6px;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+  white-space: nowrap;
+  overflow: hidden;
+}
+/* ТОП */
+.edit-table th.rating-col,
+.edit-table td.rating-cell {
+  width: 180px;
+  text-align: center;
+  padding-left: 6px;
+  padding-right: 6px;
+  white-space: nowrap;
+  
+}
+.edit-table td.rating-cell {
+  font-size: 1.35rem;
+  letter-spacing: 0.3px;
+  color: var(--accent);
+  cursor: help;
+}
+
+/* ОТ СРЕДНЕГО */
+.edit-table th.avg-col,
+.edit-table td.avg-cell {
+  width: 180px;
+  text-align: center;
+  padding-left: 6px;
+  padding-right: 6px;
+  white-space: nowrap;
+
+}
+.edit-table td.avg-cell {
+  font-size: 1.35rem;
+  letter-spacing: 0.3px;
+  color: var(--accent);
+    cursor: help;
+}
+/* Числовые данные — единая колонка для всех таблиц */
+.edit-table th.value-col,
+.edit-table td.value-cell {
+  width: 400px;
+  padding-left: 2px;
+  padding-right: 2px;
+}
+
+.edit-table td.value-cell {
+  color: var(--accent);
+  font-size: 1.4rem;
+  letter-spacing: 0.2px;
+}
+.edit-table td.value-cell.high-score {
+  color: #cfcfcf;
+  text-shadow: 0 0 8px rgba(200, 200, 200, 0.55), 0 0 2px rgba(255, 255, 255, 0.4);
+}
+
+.edit-table th.avatar-col,
+.edit-table td.avatar-cell {
+  width: 92px;
+  padding: 4px;
+}
+.edit-table th.nick-col,
+.edit-table td.nick-cell {
+  width: 128px;
+}
+.avatar-cell img {
+  width: 56px; height: 56px; object-fit: cover;
+  display: block; margin: 0 auto;
+  background: transparent;
+}
+.avatar-cell .no-avatar {
+  color: #444;
+  font-size: 1.4rem;
+  font-weight: 500;
+  display: block;
+  text-align: center;
+}
+
+/* ============================================================
+   Разница с предыдущей таблицей
+   ============================================================ */
+.edit-table td .cell-diff {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  line-height: 1.05;
+  margin-top: 1px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.edit-table td .cell-diff.positive {
+  color: #43d17a;
+  text-shadow: 0 0 6px rgba(67, 209, 122, 0.35);
+}
+.edit-table td .cell-diff.negative {
+  color: #ff4b3e;
+  text-shadow: 0 0 6px rgba(255, 75, 62, 0.35);
+}
+.edit-table td .cell-diff.same {
+    color: #555;
+    text-shadow: none;
+    font-weight: 500;
+}
+/* ============================================================
+   Участники
+   ============================================================ */
+.participants-line {
+  margin-top: 24px; padding-top: 14px;
+  border-top: 2px solid var(--accent);
+  color: var(--accent); font-size: 1.4rem; font-weight: 700;
+  letter-spacing: 3px; text-transform: uppercase; text-align: right;
+  font-family: 'Segoe UI', 'Arial Black', Impact, sans-serif;
+}
+.participants-line span { font-size: 1.6rem; font-weight: 800; }
+.participants-line.is-loading {
+    visibility: hidden;
+}
+/* ============================================================
+   Общая база карточек (стикеры / алтари / ссылки)
+   ============================================================ */
+.sticker-card,
+.altar-card,
+.link-btn {
+    background: #0f0f0f;
+    border: 1px solid #2a2a2a;
+    font-family: 'Segoe UI', sans-serif;
+    transition: background-color 0.12s ease, border-color 0.12s ease;
+}
+/* ============================================================
+   Сетка стикеров
+   ============================================================ */
+.sticker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px;
+  width: 100%;
+  max-width: 982px;
+}
+
+.sticker-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 20px;
+  border-left: 2px solid rgba(74, 222, 128, 0.5);
+  text-decoration: none;
+}
+
+.sticker-card:hover {
+  background: rgba(74, 222, 128, 0.08);
+  border-color: rgba(74, 222, 128, 0.55);
+  border-left-color: var(--accent);
+}
+
+.sticker-card .sticker-name {
+  color: var(--accent);
+  opacity: 0.85;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  transition: opacity 0.15s;
+}
+
+.sticker-card:hover .sticker-name {
+  opacity: 1;
+}
+
+.sticker-card .sticker-url {
+  color: #666;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color 0.15s;
+}
+
+.sticker-card:hover .sticker-url {
+  color: #8a8a8a;
+}
+
+/* ============================================================
+   Сетка алтарей (компактные кнопки)
+   ============================================================ */
+.altar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(480px, 1fr));
+  gap: 12px;
+  width: 100%;
+  max-width: 982px;
+}
+
+.altar-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  border-left: 2px solid rgba(244, 114, 182, 0.5);
+  color: var(--accent);
+  font-weight: 700;
+  cursor: pointer;
+  text-align: left;
+}
+
+.altar-card:hover {
+  background: rgba(244, 114, 182, 0.08);
+  border-color: rgba(244, 114, 182, 0.55);
+  border-left-color: var(--accent);
+}
+
+/* Активная карточка (открыта в модалке) — чуть заметнее */
+.altar-card.active {
+  background: rgba(244, 114, 182, 0.14);
+  border-color: rgba(244, 114, 182, 0.75);
+  border-left-color: var(--accent);
+  box-shadow: 0 0 0 1px rgba(244, 114, 182, 0.35);
+}
+
+/* Неизвестные алтари — оранжевые */
+.altar-card.pending {
+  border-left-color: rgba(255, 149, 0, 0.5);
+}
+
+.altar-card.pending:hover {
+  background: rgba(255, 149, 0, 0.08);
+  border-color: rgba(255, 149, 0, 0.55);
+  border-left-color: #ff9500;
+}
+
+.altar-card.pending.active {
+  background: rgba(255, 149, 0, 0.14);
+  border-color: rgba(255, 149, 0, 0.75);
+  border-left-color: #ff9500;
+  box-shadow: 0 0 0 1px rgba(255, 149, 0, 0.35);
+}
+
+.altar-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.altar-name {
+  color: var(--accent);
+  opacity: 0.85;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  word-break: break-word;
+  transition: opacity 0.15s;
+}
+
+.altar-card:hover .altar-name,
+.altar-card.active .altar-name {
+  opacity: 1;
+}
+
+.altar-version {
+  flex-shrink: 0;
+  color: #6a6a6a;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  padding: 2px 8px;
+  border: 1px solid #2a2a2a;
+  border-radius: 3px;
+  white-space: nowrap;
+  transition: color 0.15s, border-color 0.15s;
+  font-variant-numeric: tabular-nums;
+}
+
+.altar-card:hover .altar-version,
+.altar-card.active .altar-version {
+  color: #8a8a8a;
+  border-color: #3a3a3a;
+}
+
+.altar-tag {
+  flex-shrink: 0;
+  color: #555;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 3px 8px;
+  border: 1px solid #2a2a2a;
+  border-radius: 3px;
+  white-space: nowrap;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.altar-card:hover .altar-tag,
+.altar-card.active .altar-tag {
+  color: #777;
+  border-color: #3a3a3a;
+}
+
+/* ============================================================
+   Полноэкранная модалка алтаря
+   ============================================================ */
+.altar-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(0, 0, 0, 0.95);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px 20px;
+  animation: altarFadeIn 0.15s ease-out;
+}
+
+.altar-modal[hidden] { display: none; }
+
+@keyframes altarFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.altar-modal-close {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  width: 48px;
+  height: 48px;
+  background: transparent;
+  color: var(--accent);
+  border: 2px solid var(--accent);
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  font-family: 'Segoe UI', sans-serif;
+  transition: background-color 0.12s ease, color 0.12s ease;
+  z-index: 2001;
+}
+
+.altar-modal-close:hover {
+  background: var(--accent);
+  color: #0d0d0d;
+}
+
+.altar-modal-name {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  color: var(--accent);
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 10px 16px;
+  border: 2px solid var(--accent);
+  background: rgba(13, 13, 13, 0.9);
+  max-width: calc(100% - 100px);
+  word-break: break-word;
+  z-index: 2001;
+}
+
+.altar-modal-body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.altar-modal-body img,
+.altar-modal-body video {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.9);
+}
+
+/* Мобильная версия — размер модалки */
+@media (max-width: 700px) {
+  .altar-modal { padding: 56px 10px 10px; }
+  .altar-modal-close { width: 40px; height: 40px; font-size: 1.5rem; top: 8px; right: 8px; }
+  .altar-modal-name { font-size: 0.85rem; padding: 8px 12px; top: 8px; left: 8px; }
+}
+
+/* ============================================================
+   Последнее обновление
+   ============================================================ */
+.last-update {
+  position: fixed;
+  left: 12px;
+  bottom: 6px;
+  color: #666;
+  background: rgba(13,13,13,0.75);
+  padding: 4px 10px;
+  border: 1px solid #2a2a2a;
+  font-size: 0.68rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-family: 'Segoe UI', sans-serif;
+  z-index: 90;
+  pointer-events: none;
+}
+
+/* ============================================================
+   Мобильная адаптация
+   ============================================================ */
+@media (max-width: 1050px) {
+ .capture-area {
+    width: 100%;
+    /* overflow-x отключаем здесь — переносим ниже, на 900px */
+  }
+  .page-title { font-size: 1.8rem; letter-spacing: 2px; }
+  .page-subtitle { letter-spacing: 4px; font-size: 0.8rem; }
+.bases-table thead th { padding: 14px 22px; font-size: 0.72rem; letter-spacing: 1px; }
+.bases-table tbody td { padding: 18px 22px; font-size: 1rem; }
+.bases-table td.bases-code-cell { font-size: 1.05rem; }
+  .nav-btn {
+      flex: 1 1 110px;
+      padding: 10px 6px;
+      font-size: 0.7rem;
+      letter-spacing: 0.2px;
+      white-space: normal;
+      overflow: visible;
+      text-overflow: clip;
+      line-height: 1.15;
+      min-height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      word-break: break-word;
+  }
+  .tables-control { padding: 10px; max-height: 320px; }
+.table-btn  { font-size: 0.72rem; padding: 6px 10px; }
+  .sticker-grid { grid-template-columns: 1fr; }
+  .altar-grid   { grid-template-columns: 1fr; }
+  .avatar-cell img { width: 32px; height: 32px; }
+  .edit-table th { padding: 6px 6px 6px 3px; font-size: 0.7rem; }
+  .edit-table th.value-col,
+  .edit-table td.value-cell { width: 140px; }
+  .edit-table td { padding: 3px 6px 3px 3px; font-size: 1.05rem; }
+}
+/* ============================================================
+   Сноска под алтарями
+   ============================================================ */
+.altar-note {
+  margin-top: 24px;
+  width: 100%;
+  max-width: 982px;
+  color: #666;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  text-align: center;
+  letter-spacing: 0.5px;
+  padding: 12px 16px;
+  border-top: 1px dashed #333;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.altar-note a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px dashed var(--accent);
+  margin-left: 6px;
+  white-space: nowrap;
+}
+
+.altar-note a:hover {
+  background: var(--accent);
+  color: #0d0d0d;
+  border-bottom-color: transparent;
+}
+
+
+/* ============================================================
+   Легенда алтарей (финальные / неизвестные)
+   ============================================================ */
+.altar-legend {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 982px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #888;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-family: 'Segoe UI', sans-serif;
+  font-weight: 600;
+}
+
+.legend-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  border: 2px solid;
+  display: inline-block;
+}
+
+.legend-finalized {
+  border-color: #f472b6;
+  background: rgba(244, 114, 182, 0.25);
+}
+
+.legend-pending {
+  border-color: #ff9500;
+  background: rgba(255, 149, 0, 0.25);
+}
+/* Легенда стикеров — активные/удалённые */
+.legend-active {
+  border-color: #4ade80;
+  background: rgba(74, 222, 128, 0.25);
+}
+
+.legend-deleted {
+  border-color: #666;
+  background: rgba(102, 102, 102, 0.25);
+}
+/* ============================================================
+   Неизвестные алтари — оранжевый акцент
+   ============================================================ */
+.altar-card.pending {
+  --accent: #ff9500;
+  --accent-dark: #b06a00;
+}
+
+/* ============================================================
+   Полезные ссылки — плоский грид компактных кнопок
+   ============================================================ */
+.links-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 10px;
+  width: 100%;
+  max-width: 982px;
+}
+
+.link-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+  border-left: 2px solid rgba(192, 132, 252, 0.5);
+  color: var(--accent);
+  text-decoration: none;
+  min-width: 0;
+}
+
+.link-btn:hover {
+  background: rgba(192, 132, 252, 0.08);
+  border-color: rgba(192, 132, 252, 0.55);
+  border-left-color: var(--accent);
+}
+
+/* Категория — крупно, главная строка */
+.link-btn-cat {
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  word-break: break-word;
+  line-height: 1.2;
+  color: var(--accent);
+  opacity: 0.85;
+  transition: opacity 0.15s;
+}
+
+.link-btn:hover .link-btn-cat {
+  opacity: 1;
+}
+
+/* Название сайта — мелко, приглушённо, серое */
+.link-btn-name {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #666;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color 0.15s;
+}
+
+.link-btn:hover .link-btn-name {
+  color: #8a8a8a;
+}
+
+@media (max-width: 1050px) {
+  .links-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* ============================================================
+   Базы Зюзиков — инструкция под таблицей
+   ============================================================ */
+.bases-help {
+  width: 100%;
+  max-width: 620px;
+  margin-top: 24px;
+  padding: 18px 22px;
+  background: #161616;
+  border: 1px solid #2a2a2a;
+  border-left: 3px solid #2a2a2a;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.bases-help-title {
+  color: #a0a0a0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed #2a2a2a;
+}
+
+.bases-help-steps {
+  list-style: none;
+  counter-reset: step;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bases-help-steps li {
+  counter-increment: step;
+  position: relative;
+  padding-left: 32px;
+  color: #b0b0b0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.bases-help-steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #8a8a8a;
+  font-size: 0.72rem;
+  font-weight: 700;
+  border: 1px solid #3a3a3a;
+  border-radius: 3px;
+  font-variant-numeric: tabular-nums;
+}
+
+.bases-help-steps li strong {
+  color: #d4d4d4;
+  font-weight: 700;
+}
+
+/* Мобильная версия */
+@media (max-width: 1050px) {
+  .bases-help {
+    padding: 14px 16px;
+    margin-top: 18px;
+  }
+  .bases-help-steps li {
+    font-size: 0.88rem;
+    padding-left: 28px;
+  }
+  .bases-help-steps li::before {
+    width: 20px;
+    height: 20px;
+    font-size: 0.65rem;
+  }
+}
+/* ============================================================
+   Удалённые стикеры — серые, но кликабельные
+   ============================================================ */
+.sticker-card.deleted {
+  border-left-color: rgba(120, 120, 120, 0.5);
+  background: #0d0d0d;
+}
+
+.sticker-card.deleted .sticker-name {
+  color: #888;
+}
+
+.sticker-card.deleted .sticker-url {
+  color: #555;
+}
+
+.sticker-card.deleted:hover {
+  background: rgba(120, 120, 120, 0.08);
+  border-color: rgba(120, 120, 120, 0.55);
+  border-left-color: #888;
+}
+
+.sticker-card.deleted:hover .sticker-name {
+  color: #aaa;
+}
+
+.sticker-card.deleted:hover .sticker-url {
+  color: #777;
+}
+/* ============================================================
+   Отсутствующие алтари — серые, скрыты по умолчанию
+   ============================================================ */
+.altar-card.missing {
+    display: none;
+    border-left-color: rgba(120, 120, 120, 0.3);
+    background: transparent;
+    opacity: 0.55;
+    cursor: default;
+}
+
+.altar-grid.show-missing .altar-card.missing {
+    display: flex;
+}
+
+.altar-card.missing .altar-name {
+    color: #777;
+    opacity: 1;
+}
+
+.altar-card.missing .altar-version {
+    color: #555;
+    border-color: #222;
+}
+
+.altar-card.missing .altar-tag {
+    color: #444;
+    border-color: #222;
+}
+
+.altar-card.missing:disabled {
+    opacity: 0.7;
+}
+
+/* ============================================================
+   Чекбокс «Показать отсутствующие»
+   ============================================================ */
+.legend-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #888;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 6px 0;
+    transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+    user-select: none;
+}
+
+.legend-toggle:hover {
+    color: #aaa;
+}
+
+.legend-toggle input[type="checkbox"] {
+    cursor: pointer;
+    accent-color: #f472b6;
+    margin: 0;
+}
+/* ============================================================
+   Напоминание 19:00 МСК
+   ============================================================ */
+.msk-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    animation: altarFadeIn 0.2s ease-out;
+}
+
+.msk-modal[hidden] { display: none; }
+
+.msk-modal-inner {
+    position: relative;
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    max-width: 560px;
+    width: 100%;
+    padding: 28px 28px 28px 24px;
+    background: #0f0f0f;
+    border: 2px solid var(--accent);
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.8);
+}
+
+.msk-modal-close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 32px;
+    height: 32px;
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    font-family: 'Segoe UI', sans-serif;
+    transition: background-color 0.12s ease, color 0.12s ease;
+    z-index: 1;
+}
+
+.msk-modal-close:hover {
+    background: var(--accent);
+    color: #0d0d0d;
+}
+
+.msk-modal-image {
+    flex-shrink: 0;
+    width: 174px;
+    max-height: 234px;
+    padding: 6px;
+    border-radius: 12px;
+    background: rgba(13, 13, 13, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+    overflow: hidden;
+}
+
+.msk-modal-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.5));
+}
+
+.msk-modal-body {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+    flex: 1;
+}
+
+.msk-modal-title {
+    color: var(--accent);
+    font-size: 1.25rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.2;
+}
+
+.msk-modal-time {
+    color: #6a6a6a;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-family: 'Segoe UI', sans-serif;
+    font-variant-numeric: tabular-nums;
+}
+
+.msk-modal-divider {
+    height: 1px;
+    background: linear-gradient(
+        to right,
+        var(--accent) 0%,
+        color-mix(in srgb, var(--accent) 40%, transparent) 40%,
+        transparent 100%
+    );
+    margin: 8px 0 10px;
+}
+
+.msk-modal-text {
+    color: #b0b0b0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.msk-modal-link {
+    color: var(--accent);
+    font-size: 1.05rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    border-bottom: 2px dashed var(--accent);
+    padding-bottom: 1px;
+    transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.msk-modal-link:hover {
+    background: var(--accent);
+    color: #0d0d0d;
+    border-bottom-color: transparent;
+}
+
+@media (max-width: 720px) {
+    .msk-modal-inner {
+        flex-direction: column;
+        text-align: center;
+        padding: 24px 20px 20px;
+        gap: 16px;
+    }
+    .msk-modal-image {
+        width: 180px;
+        height: 180px;
+    }
+    .msk-modal-body {
+        align-items: center;
+    }
+    .msk-modal-link {
+        font-size: 1rem;
+    }
+    .msk-modal-divider {
+        width: 100%;
+    }
+}
+/* ============================================================
+   URL hash — share-кнопка + toast
+   ============================================================ */
+
+.toast {
+    position: fixed;
+    bottom: 90px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: #0f0f0f;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 10px 20px;
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-family: 'Segoe UI', sans-serif;
+    z-index: 5000;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s, transform 0.2s;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.7);
+}
+.toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+@keyframes refresh-spin {
+    to { transform: rotate(360deg); }
+}
+/* ============================================================
+   Фильтр по нику
+   ============================================================ */
+.nick-filter-wrap {
+    padding-top: 10px;
+    border-top: 1px dashed #2a2a2a;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nick-filter {
+    flex: 1;
+    min-width: 0;
+    background: #0f0f0f;
+    color: var(--accent);
+    border: 1px solid #2a2a2a;
+    padding: 8px 14px;
+    font-size: 0.85rem;
+    font-family: 'Segoe UI', sans-serif;
+    outline: none;
+    letter-spacing: 1px;
+    transition: border-color 0.15s, background 0.15s;
+}
+
+/* Активный фильтр — рамка и лёгкий тинт */
+.nick-filter-wrap.filter-active .nick-filter {
+    border-color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 6%, #0f0f0f);
+}
+
+.nick-filter:focus {
+    border-color: var(--accent);
+}
+
+.nick-filter::placeholder {
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 0.75rem;
+}
+
+/* Счётчик совпадений */
+.nick-filter-status {
+    flex-shrink: 0;
+    color: var(--accent);
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 5px 10px;
+    border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+    background: color-mix(in srgb, var(--accent) 8%, transparent);
+    font-variant-numeric: tabular-nums;
+    font-family: 'Segoe UI', sans-serif;
+    white-space: nowrap;
+}
+
+/* Кнопка сброса */
+.nick-filter-clear {
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    font-family: 'Segoe UI', sans-serif;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+}
+
+.nick-filter-clear:hover {
+    background: var(--accent);
+    color: #0d0d0d;
+}
+
+.nick-filter-clear[hidden],
+.nick-filter-status[hidden] {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .nick-filter-status {
+        font-size: 0.62rem;
+        padding: 4px 8px;
+        letter-spacing: 0.5px;
+    }
+    .nick-filter-clear {
+        width: 28px;
+        height: 28px;
+        font-size: 1rem;
+    }
+}
+
+/* ============================================================
+   Подсветка строк: значение выше среднего (avg > 100%)
+   ============================================================ */
+.edit-table tbody tr.top-row td {
+    background: color-mix(in srgb, var(--accent) 2%, #111111);
+}
+.edit-table tbody tr.top-row:nth-child(even) td {
+    background: color-mix(in srgb, var(--accent) 2%, #181818);
+}
+/* Матч фильтра — сильнее топ-строки */
+.edit-table tbody tr.nick-match td {
+    background: color-mix(in srgb, var(--accent) 18%, #111111) !important;
+}
+
+/* Разделитель между группами матчей */
+.edit-table tbody tr.gap-row td {
+    text-align: center;
+    color: #444;
+    background: transparent;
+    font-size: 0.85rem;
+    letter-spacing: 6px;
+    padding: 6px 0;
+    border: none;
+}
+
+/* ============================================================
+   Ник — кликабельный
+   ============================================================ */
+.edit-table td.nick-cell {
+    cursor: pointer;
+    transition: color 0.15s;
+}
+.edit-table td.nick-cell:hover {
+    color: #fff;
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-decoration-style: dashed;
+    text-underline-offset: 3px;
+}
+
+/* ============================================================
+   Модалка статистики по нику
+   ============================================================ */
+.nick-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 2500;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    animation: altarFadeIn 0.2s ease-out;
+}
+.nick-modal[hidden] { display: none; }
+
+.nick-modal-inner {
+    position: relative;
+    background: #0f0f0f;
+    border: 2px solid var(--accent);
+    max-width: 560px;
+    width: 100%;
+    max-height: 82vh;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.8);
+}
+
+.nick-modal-close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 32px;
+    height: 32px;
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    font-family: 'Segoe UI', sans-serif;
+    transition: background-color 0.12s ease, color 0.12s ease;
+    z-index: 1;
+}
+.nick-modal-close:hover {
+    background: var(--accent);
+    color: #0d0d0d;
+}
+
+.nick-modal-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 24px 24px 16px;
+    border-bottom: 1px dashed #2a2a2a;
+}
+
+.nick-modal-avatar {
+    width: 64px;
+    height: 64px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.nick-modal-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.nick-modal-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+.nick-modal-name {
+    color: var(--accent);
+    font-size: 1.4rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+.nick-modal-meta {
+    color: #6a6a6a;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.nick-modal-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: #2a2a2a;
+    border-top: 1px solid #2a2a2a;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.nick-summary-block {
+    background: #0f0f0f;
+    padding: 12px 12px 14px;
+    min-width: 0;
+}
+
+.nick-summary-title {
+    color: #6a6a6a;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-align: center;
+    padding-bottom: 6px;
+    border-bottom: 1px dashed #222;
+}
+
+.nick-summary-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 0.78rem;
+    font-family: 'Segoe UI', sans-serif;
+    font-variant-numeric: tabular-nums;
+}
+.nick-summary-stats > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 6px;
+}
+.nick-summary-stats > div span {
+    color: #6a6a6a;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+.nick-summary-stats > div b {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+.nick-summary-empty {
+    color: #444;
+    text-align: center;
+    font-size: 0.85rem;
+    padding: 4px 0;
+}
+.nick-stat {
+    background: #0f0f0f;
+    padding: 14px 10px;
+    text-align: center;
+}
+.nick-stat-wide {
+    grid-column: 1 / -1;
+    color: #666;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding: 20px;
+}
+.nick-stat-label {
+    color: #6a6a6a;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+.nick-stat-value {
+    color: var(--accent);
+    font-size: 1.1rem;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+
+.nick-modal-body {
+    overflow-y: auto;
+    padding: 12px 24px 24px;
+}
+
+@media (max-width: 600px) {
+    .nick-modal-header { padding: 20px 16px 14px; }
+    .nick-modal-body { padding: 12px 16px 20px; }
+    .nick-timeline-row {
+        grid-template-columns: 82px 80px 1fr 70px 44px;
+        gap: 6px;
+        padding: 6px 0;
+    }
+    .nick-timeline-date { font-size: 0.65rem; }
+    .nick-timeline-type { font-size: 0.6rem; letter-spacing: 0.5px; }
+    .nick-timeline-value { font-size: 0.82rem; }
+    .nick-timeline-diff { font-size: 0.7rem; }
+    .nick-timeline-rank { font-size: 0.7rem; }
+    .nick-modal-avatar { width: 52px; height: 52px; }
+    .nick-modal-name { font-size: 1.2rem; letter-spacing: 1px; }
+    .toast { bottom: 80px; font-size: 0.72rem; }
+}
+/* ============================================================
+   Стрелки навигации в модалке алтаря
+   ============================================================ */
+.altar-modal-nav {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 56px;
+    height: 56px;
+    background: rgba(13, 13, 13, 0.45);
+    color: color-mix(in srgb, var(--accent) 75%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    font-family: 'Segoe UI', sans-serif;
+    transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease, opacity 0.12s ease;
+    z-index: 2001;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 4px;
+    user-select: none;
+    opacity: 0.7;
+}
+
+.altar-modal-nav:hover {
+    background: var(--accent);
+    color: #0d0d0d;
+    border-color: var(--accent);
+    opacity: 1;
+}
+
+.altar-modal-nav:active {
+    transform: translateY(-50%) scale(0.96);
+}
+
+.altar-modal-prev {
+    left: 16px;
+}
+
+.altar-modal-next {
+    right: 16px;
+}
+
+/* Мобильная версия */
+@media (max-width: 700px) {
+    .altar-modal-nav {
+        width: 38px;
+        height: 38px;
+        font-size: 1.6rem;
+        padding-bottom: 2px;
+        opacity: 0.55;
+    }
+    .altar-modal-prev { left: 6px; }
+    .altar-modal-next { right: 6px; }
+}
+/* ============================================================
+   Индикатор загрузки таблицы
+   ============================================================ */
+.loading-row td {
+    text-align: center;
+    padding: 60px 20px;
+    color: #666;
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-family: 'Segoe UI', sans-serif;
+    background: #111111;
+    border: none;
+}
+
+.loading-spinner {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.12);
+    border-top-color: var(--accent);
+    border-radius: 50%;
+    animation: loading-spin 0.8s linear infinite;
+    vertical-align: middle;
+    margin-right: 12px;
+    margin-top: -2px;
+}
+
+@keyframes loading-spin {
+    to { transform: rotate(360deg); }
+}
+
+/* ============================================================
+   История игрока — единый timeline
+   ============================================================ */
+.nick-timeline-row {
+    display: grid;
+    grid-template-columns: 92px 92px 1fr 88px 56px;
+    gap: 10px;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px dashed #222;
+    font-family: 'Segoe UI', sans-serif;
+    font-variant-numeric: tabular-nums;
+}
+
+.nick-timeline-row:last-child {
+    border-bottom: none;
+}
+
+.nick-timeline-date {
+    color: #6a6a6a;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.nick-timeline-type {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 3px 0;
+    white-space: nowrap;
+}
+.nick-type-test    { color: #b8a878; }
+.nick-type-stamina { color: #8ab8a8; }
+.nick-type-points  { color: #d09460; }
+
+.nick-timeline-value {
+    color: var(--accent);
+    font-size: 0.92rem;
+    font-weight: 700;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.nick-timeline-diff {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-align: right;
+    white-space: nowrap;
+    letter-spacing: 0.3px;
+}
+.nick-timeline-diff.positive {
+    color: #43d17a;
+}
+.nick-timeline-diff.negative {
+    color: #ff4b3e;
+}
+.nick-timeline-diff.muted {
+    color: #444;
+    font-weight: 500;
+}
+
+.nick-timeline-rank {
+    color: #888;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-align: right;
+    white-space: nowrap;
+}
+
+/* ============================================================
+   Кнопка «Наверх»
+   ============================================================ */
+.scroll-top {
+    position: fixed;
+    right: 12px;
+    bottom: 76px;
+    width: 36px;
+    height: 36px;
+    background: rgba(13, 13, 13, 0.9);
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    z-index: 90;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s, background 0.15s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+.scroll-top.visible {
+    opacity: 1;
+    pointer-events: auto;
+}
+.scroll-top:hover {
+    background: var(--accent);
+    color: #0d0d0d;
+}
+
+/* ============================================================
+   Подсветка строки при наведении
+   ============================================================ */
+.edit-table tbody tr:hover td {
+    box-shadow: inset 0 0 0 1000px color-mix(in srgb, var(--accent) 5%, transparent);
+}
+.edit-table tbody tr.gap-row:hover td,
+.edit-table tbody tr.error-row:hover td {
+    box-shadow: none;
+}
+
+/* ============================================================
+   Ошибка загрузки с кнопкой «Повторить»
+   ============================================================ */
+.error-row td {
+    text-align: center;
+    padding: 40px 20px;
+    background: #111111;
+    border: none;
+}
+.error-cell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+.error-text {
+    color: #ff7a7a;
+    font-size: 0.85rem;
+    font-family: 'Segoe UI', sans-serif;
+    letter-spacing: 0.5px;
+    max-width: 600px;
+    word-break: break-word;
+}
+.error-retry {
+    background: #0f0f0f;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 10px 24px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+    font-family: 'Segoe UI', sans-serif;
+}
+.error-retry:hover {
+    background: var(--accent);
+    color: #0d0d0d;
+}
+
+/* ============================================================
+   Мобильная адаптация для новых элементов
+   ============================================================ */
+@media (max-width: 600px) {
+    .nick-modal-summary { grid-template-columns: 1fr; }
+    .nick-summary-block { padding: 10px 12px; }
+    .scroll-top { bottom: 72px; }
+    .error-row td { padding: 30px 14px; }
+}
+/* ============================================================
+   Быстрая анимация появления таблицы
+   ============================================================ */
+@keyframes tableFadeIn {
+    from { opacity: 0; transform: translateY(-6px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.edit-table tbody.table-anim {
+    animation: tableFadeIn 0.18s ease-out;
+}
+/* ============================================================
+   Скроллбар модалки статистики (нейтральный)
+   ============================================================ */
+.nick-modal-body::-webkit-scrollbar {
+    width: 12px;
+}
+.nick-modal-body::-webkit-scrollbar-track {
+    background: #0a0a0a;
+    border-radius: 4px;
+}
+.nick-modal-body::-webkit-scrollbar-thumb {
+    background: #2a2a2a;
+    border-radius: 4px;
+    border: 1px solid #1a1a1a;
+}
+.nick-modal-body::-webkit-scrollbar-thumb:hover {
+    background: #3a3a3a;
+}
+.nick-modal-body {
+    scrollbar-width: thin;
+    scrollbar-color: #2a2a2a #0a0a0a;
+}
+/* ============================================================
+   Заглушка в модалке алтаря (нет сети / битый файл)
+   ============================================================ */
+.altar-stub {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    min-width: 320px;
+    min-height: 240px;
+    padding: 40px 60px;
+    color: #666;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+}
+
+.altar-stub-icon {
+    font-size: 4rem;
+    font-weight: 300;
+    color: #444;
+    line-height: 1;
+    border: 3px dashed #333;
+    border-radius: 12px;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.altar-stub-text {
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #888;
+}
+/* ============================================================
+   Сводка изменений над таблицей
+   ============================================================ */
+.table-summary {
+    width: 100%;
+    max-width: 982px;
+    margin-bottom: 16px;
+    padding: 10px 14px;
+    background: rgba(13, 13, 13, 0.92);
+    border: 1px solid #2a2a2a;
+    border-left: 3px solid var(--accent);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 14px;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #888;
+}
+
+.table-summary[hidden] { display: none; }
+
+.sum-item {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+    cursor: help;
+}
+
+.sum-prev-date {
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 0.72rem;
+    padding-right: 12px;
+    border-right: 1px dashed #333;
+}
+
+.sum-up { color: #43d17a; }
+.sum-down { color: #ff4b3e; }
+.sum-same { color: #555; }
+.sum-new { color: var(--accent); }
+.sum-back { color: #888; }
+.sum-left { color: #555; }
+
+.sum-avg {
+    margin-left: auto;
+    padding-left: 14px;
+    border-left: 1px dashed #333;
+}
+.sum-avg.positive { color: #43d17a; }
+.sum-avg.negative { color: #ff4b3e; }
+
+@media (max-width: 600px) {
+    .table-summary { font-size: 0.75rem; gap: 8px 10px; }
+    .sum-prev-date { font-size: 0.68rem; padding-right: 8px; }
+    .sum-avg { margin-left: 0; padding-left: 0; border-left: none; }
+}
+
+/* ============================================================
+   Ранговые дельты и NEW/BACK в колонке ТОП
+   ============================================================ */
+.edit-table td.rating-cell .rank-diff {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    line-height: 1.05;
+    margin-top: 2px;
+    white-space: nowrap;
+    cursor: help;
+}
+.edit-table td.rating-cell .rank-diff.positive { color: #43d17a; }
+.edit-table td.rating-cell .rank-diff.negative { color: #ff4b3e; }
+.edit-table td.rating-cell .rank-diff.same {
+    color: #555;
+    font-weight: 500;
+}
+.edit-table td.rating-cell .rank-badge {
+    display: block;
+    width: fit-content;
+    margin: 3px auto 0;
+    font-size: 0.58rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 1px 5px;
+    border-radius: 2px;
+    line-height: 1.1;
+    text-transform: uppercase;
+    cursor: help;
+}
+
+.edit-table td.rating-cell .rank-badge.new {
+    color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+.edit-table td.rating-cell .rank-badge.back {
+    color: #777;
+    background: rgba(255, 255, 255, 0.04);
+}
+/* ============================================================
+   Быстрые фильтры по дельтам
+   ============================================================ */
+.delta-filters {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-top: 10px;
+    border-top: 1px dashed #2a2a2a;
+}
+
+.delta-btn {
+    background: #0f0f0f;
+    color: #888;
+    border: 1px solid #2a2a2a;
+    padding: 6px 12px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    font-family: 'Segoe UI', sans-serif;
+    transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+    white-space: nowrap;
+}
+
+.delta-btn:hover {
+    color: var(--accent);
+    border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+.delta-btn.active {
+    background: color-mix(in srgb, var(--accent) 14%, transparent);
+    color: var(--accent);
+    border-color: color-mix(in srgb, var(--accent) 75%, transparent);
+}
+
+.delta-btn[data-delta="grew"].active {
+    color: #43d17a;
+    border-color: #43d17a;
+    background: rgba(67, 209, 122, 0.10);
+}
+
+.delta-btn[data-delta="fell"].active {
+    color: #ff4b3e;
+    border-color: #ff4b3e;
+    background: rgba(255, 75, 62, 0.10);
+}
+
+.delta-btn[data-delta="back"].active {
+    color: #a0a0a0;
+    border-color: #888;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.delta-status {
+    color: var(--accent);
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 5px 10px;
+    border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+    background: color-mix(in srgb, var(--accent) 8%, transparent);
+    font-variant-numeric: tabular-nums;
+    font-family: 'Segoe UI', sans-serif;
+    white-space: nowrap;
+    margin-left: auto;
+}
+
+.delta-status[hidden] { display: none; }
+
+@media (max-width: 600px) {
+    .delta-btn { padding: 5px 8px; font-size: 0.65rem; letter-spacing: 0.5px; }
+    .delta-status { font-size: 0.62rem; padding: 4px 8px; margin-left: 0; }
+}
+/* ============================================================
+   Кнопка «Поделиться» в модалке игрока (рядом с крестиком)
+   ============================================================ */
+.nick-modal-share {
+    position: absolute;
+    top: 8px;
+    right: 48px;
+    width: 32px;
+    height: 32px;
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid #444;
+    font-size: 0.85rem;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    font-family: 'Segoe UI', sans-serif;
+    transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+    z-index: 1;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.75;
+}
+
+.nick-modal-share:hover {
+    background: var(--accent);
+    color: #0d0d0d;
+    border-color: var(--accent);
+    opacity: 1;
+}
+
+.nick-modal-share.copied {
+    color: #43d17a;
+    border-color: #43d17a;
+}
+
+@media (max-width: 600px) {
+    .nick-modal-share {
+        width: 28px;
+        height: 28px;
+        font-size: 0.75rem;
+        right: 44px;
+    }
+}
+/* ============================================================
+   МОБИЛЬНАЯ АДАПТАЦИЯ v2 — компактный режим
+   ============================================================ */
+@media (max-width: 700px) {
+
+    /* ---------- Верхнее меню: текст в 2 строки, без обрезки ---------- */
+    .top-nav {
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+    .nav-btn {
+        flex: 1 1 95px;
+        padding: 10px 4px;
+        font-size: 0.62rem;
+        letter-spacing: 0;
+        white-space: normal;
+        overflow: visible;
+        text-overflow: clip;
+        line-height: 1.15;
+        min-height: 48px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        word-break: break-word;
+    }
+
+    /* ---------- Таблица — супер-компактная ---------- */
+    .edit-table th {
+        font-size: 0.6rem;
+        padding: 5px 2px;
+        letter-spacing: 0.2px;
+    }
+    .edit-table td {
+        font-size: 0.9rem;
+        padding: 4px 2px;
+        height: 34px;
+    }
+
+    /* ТОП */
+    .edit-table th.rating-col,
+    .edit-table td.rating-cell {
+        width: 55px;
+        padding-left: 2px;
+        padding-right: 2px;
+    }
+    .edit-table td.rating-cell { font-size: 0.85rem; }
+
+    /* Аватар */
+    .edit-table th.avatar-col,
+    .edit-table td.avatar-cell {
+        width: 38px;
+        padding: 2px;
+    }
+    .avatar-cell img {
+        width: 24px;
+        height: 24px;
+    }
+    .avatar-cell .no-avatar { font-size: 0.85rem; }
+
+    /* Ник */
+    .edit-table th.nick-col,
+    .edit-table td.nick-cell {
+        width: 48px;
+    }
+    .edit-table td.nick-cell { font-size: 0.9rem; }
+
+    /* Числовая (Испытание / Стойкость / Очки) */
+    .edit-table th.value-col,
+    .edit-table td.value-cell {
+        width: 115px;
+        padding-left: 2px;
+        padding-right: 2px;
+    }
+    .edit-table td.value-cell { font-size: 0.9rem; }
+    .edit-table td.value-cell.high-score { font-size: 0.9rem; }
+
+    /* От среднего */
+    .edit-table th.avg-col,
+    .edit-table td.avg-cell {
+        width: 55px;
+        padding-left: 2px;
+        padding-right: 2px;
+    }
+    .edit-table td.avg-cell { font-size: 0.85rem; }
+
+    /* Дельты и бейджи — меньше */
+    .edit-table td .cell-diff {
+        font-size: 0.6rem;
+        margin-top: 0;
+        line-height: 1;
+    }
+    .edit-table td.rating-cell .rank-diff {
+        font-size: 0.6rem;
+        margin-top: 1px;
+    }
+    .edit-table td.rating-cell .rank-badge {
+        font-size: 0.5rem;
+        padding: 1px 3px;
+        margin-top: 2px;
+    }
+
+    /* ---------- Сводка и участники ---------- */
+    .table-summary {
+        font-size: 0.72rem;
+        padding: 8px 10px;
+        gap: 6px 10px;
+    }
+    .participants-line {
+        font-size: 1.1rem;
+        letter-spacing: 2px;
+        margin-top: 16px;
+        padding-top: 10px;
+    }
+    .participants-line span { font-size: 1.25rem; }
+
+    /* ---------- Модалка игрока ---------- */
+    .nick-modal {
+        padding: 8px;
+    }
+    .nick-modal-inner {
+        max-height: 94vh;
+    }
+    .nick-modal-header {
+        padding: 14px 14px 12px;
+        gap: 10px;
+    }
+    .nick-modal-avatar { width: 44px; height: 44px; }
+    .nick-modal-name {
+        font-size: 1.05rem;
+        letter-spacing: 0.5px;
+    }
+    .nick-modal-meta {
+        font-size: 0.6rem;
+        letter-spacing: 1px;
+    }
+
+    /* Summary — одна колонка блоков, но статы горизонтально */
+    .nick-modal-summary {
+        grid-template-columns: 1fr;
+    }
+    .nick-summary-block {
+        padding: 8px 12px;
+    }
+    .nick-summary-title {
+        font-size: 0.65rem;
+        margin-bottom: 6px;
+        padding-bottom: 4px;
+        letter-spacing: 1px;
+    }
+    .nick-summary-stats {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 6px;
+    }
+    .nick-summary-stats > div {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 2px;
+        flex: 1;
+        min-width: 0;
+    }
+    .nick-summary-stats > div span {
+        font-size: 0.58rem;
+        letter-spacing: 0;
+    }
+    .nick-summary-stats > div b {
+        font-size: 0.78rem;
+    }
+
+    .nick-modal-body {
+        padding: 10px 12px 14px;
+    }
+
+    /* Timeline — компактнее */
+    .nick-timeline-row {
+        grid-template-columns: 62px 60px 1fr 52px 34px;
+        gap: 4px;
+        padding: 6px 0;
+    }
+    .nick-timeline-date {
+        font-size: 0.6rem;
+        letter-spacing: 0;
+    }
+    .nick-timeline-type {
+        font-size: 0.55rem;
+        letter-spacing: 0;
+    }
+    .nick-timeline-value { font-size: 0.8rem; }
+    .nick-timeline-diff {
+        font-size: 0.68rem;
+        letter-spacing: 0;
+    }
+    .nick-timeline-rank { font-size: 0.68rem; }
+
+    /* Кнопки закрыть/поделиться */
+    .nick-modal-close,
+    .nick-modal-share {
+        width: 28px;
+        height: 28px;
+    }
+    .nick-modal-close { font-size: 1.2rem; }
+    .nick-modal-share {
+        font-size: 0.72rem;
+        right: 42px;
+    }
+}
+/* ============================================================
+   Кнопки в правом нижнем углу (нейтральные)
+   ============================================================ */
+.share-fab,
+.refresh-fab,
+.about-fab {
+    position: fixed;
+    right: 12px;
+    bottom: 36px;
+    background: rgba(13, 13, 13, 0.75);
+    color: #666;
+    border: 1px solid #2a2a2a;
+    width: 32px;
+    height: 32px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+    z-index: 90;
+    transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', sans-serif;
+    padding: 0;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.share-fab:hover,
+.refresh-fab:hover,
+.about-fab:hover {
+    color: #aaa;
+    border-color: #444;
+    background: rgba(13, 13, 13, 0.9);
+}
+
+.refresh-fab.spinning {
+    animation: refresh-spin 0.8s linear infinite;
+}
+
+/* Обновление — крайняя слева, при скрытии не оставляет пустоты */
+.refresh-fab { right: 92px; }
+.share-fab   { right: 52px; }
+.about-fab   { right: 12px; }
+
+/* «© права» — нижняя полоска */
+.site-footer-link {
+    position: fixed;
+    right: 12px;
+    bottom: 6px;
+    color: #666;
+    background: rgba(13, 13, 13, 0.75);
+    padding: 4px 10px;
+    border: 1px solid #2a2a2a;
+    font-size: 0.68rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-family: 'Segoe UI', sans-serif;
+    z-index: 90;
+    transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+}
+
+.site-footer-link:hover {
+    color: #aaa;
+    border-color: #444;
+}
+/* ============================================================
+   Ссылка на каталог /gacha/zzz в заголовке
+   ============================================================ */
+.title-link,
+.title-link:link,
+.title-link:visited,
+.title-link:active {
+    color: var(--accent);
+    text-decoration: none;
+    padding-bottom: 1px;
+    transition: border-color 0.12s ease, background-color 0.12s ease, color 0.12s ease;
+}
+
+.title-link:hover {
+    background: var(--accent);
+    color: #0d0d0d;
+    border-bottom-color: transparent;
+}
+/* ============================================================
+   Переключатель зеркала в заголовке
+   ============================================================ */
+.title-domain-switch {
+    display: inline-flex;
+    gap: 4px;
+    margin-top: 14px;
+    opacity: 0.55;
+    transition: opacity 0.12s ease;
+}
+
+.title-domain-switch:hover {
+    opacity: 1;
+}
+
+.domain-btn {
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+    padding: 3px 10px;
+    font-size: 0.62rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    font-family: 'Segoe UI', sans-serif;
+    transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease, opacity 0.12s ease;
+}
+
+.domain-btn:hover {
+    border-color: var(--accent);
+    opacity: 1;
+}
+
+.domain-btn.active {
+    background: color-mix(in srgb, var(--accent) 22%, transparent);
+    border-color: var(--accent);
+    color: var(--accent);
+    opacity: 1;
+}
+
+@media (max-width: 600px) {
+    .domain-btn {
+        font-size: 0.58rem;
+        padding: 2px 8px;
+    }
+    .title-domain-switch {
+        margin-top: 10px;
+    }
+}
+/* ============================================================
+   Алтари: контейнер тегов на карточке
+   ============================================================ */
+.altar-tags {
+    display: flex;
+    gap: 4px;
+    flex-shrink: 0;
+    align-items: center;
+}
+
+.altar-tag-extra {
+    color: var(--accent) !important;
+    opacity: 0.85 !important;
+    border-color: color-mix(in srgb, var(--accent) 55%, transparent) !important;
+}
+
+.altar-card:hover .altar-tag-extra {
+    opacity: 1 !important;
+}
+
+/* ============================================================
+   Вкладки «Картинка / Видео» в модалке алтаря
+   ============================================================ */
+.altar-modal-tabs {
+    position: fixed;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 0;
+    z-index: 2001;
+    border: 1px solid var(--accent);
+    background: rgba(13, 13, 13, 0.85);
+}
+
+.altar-modal-tabs[hidden] { display: none; }
+
+.altar-tab-btn {
+    background: transparent;
+    color: var(--accent);
+    opacity: 0.6;
+    border: none;
+    padding: 8px 16px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    font-family: 'Segoe UI', sans-serif;
+    transition: background-color 0.12s ease, color 0.12s ease, opacity 0.12s ease;
+}
+
+.altar-tab-btn:hover {
+    opacity: 1;
+    background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+.altar-tab-btn.active {
+    background: var(--accent);
+    color: #0d0d0d;
+    opacity: 1;
+}
+
+/* ============================================================
+   Кнопка «Обозначения» в модалке алтаря
+   ============================================================ */
+.altar-modal-designation {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(13, 13, 13, 0.85);
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 10px 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    cursor: pointer;
+    font-family: 'Segoe UI', sans-serif;
+    transition: background-color 0.12s ease, color 0.12s ease;
+    z-index: 2001;
+}
+
+.altar-modal-designation[hidden] { display: none; }
+
+.altar-modal-designation:hover {
+    background: var(--accent);
+    color: #0d0d0d;
+}
+
+/* ============================================================
+   Модалка «Обозначения» (поверх алтаря)
+   ============================================================ */
+.designation-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    background: rgba(0, 0, 0, 0.95);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px 20px;
+    animation: altarFadeIn 0.15s ease-out;
+}
+
+.designation-modal[hidden] { display: none; }
+
+.designation-modal-close {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    width: 48px;
+    height: 48px;
+    background: transparent;
+    color: var(--accent);
+    border: 2px solid var(--accent);
+    font-size: 1.8rem;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    font-family: 'Segoe UI', sans-serif;
+    transition: background-color 0.12s ease, color 0.12s ease;
+    z-index: 3001;
+}
+
+.designation-modal-close:hover {
+    background: var(--accent);
+    color: #0d0d0d;
+}
+
+.designation-modal-name {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    color: var(--accent);
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 10px 16px;
+    border: 2px solid var(--accent);
+    background: rgba(13, 13, 13, 0.9);
+    max-width: calc(100% - 100px);
+    word-break: break-word;
+    z-index: 3001;
+}
+
+.designation-modal-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    padding: 0;
+}
+
+.designation-modal-body img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.9);
+}
+
+/* Мобильная адаптация */
+@media (max-width: 700px) {
+    .altar-modal-tabs {
+        top: 60px;
+    }
+    .altar-tab-btn {
+        padding: 6px 12px;
+        font-size: 0.65rem;
+    }
+    .altar-modal-designation {
+        bottom: 12px;
+        padding: 8px 14px;
+        font-size: 0.7rem;
+    }
+    .designation-modal {
+        padding: 56px 10px 10px;
+    }
+    .designation-modal-close {
+        width: 40px;
+        height: 40px;
+        font-size: 1.5rem;
+        top: 8px;
+        right: 8px;
+    }
+    .designation-modal-name {
+        font-size: 0.85rem;
+        padding: 8px 12px;
+        top: 8px;
+        left: 8px;
+    }
+}
