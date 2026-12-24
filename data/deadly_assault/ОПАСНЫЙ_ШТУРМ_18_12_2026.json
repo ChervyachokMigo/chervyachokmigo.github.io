@@ -12,7 +12,7 @@
     },
     {
       "nick": "SD",
-      "test": "181689",
+      "test": "185071",
       "stamina": "37832",
       "id": "f300adf2",
       "avatar": "avatars/Avatar_Jane_Doe.webp"
@@ -27,9 +27,9 @@
     {
       "nick": "TX",
       "test": "165220",
-      "stamina": "",
+      "stamina": "30130",
       "id": "1a426c64",
-      "avatar": "avatars/Avatar_All_Magic_Is_a_Miracle.webp"
+      "avatar": "avatars/Avatar_Tempered_Crown.webp"
     },
     {
       "nick": "ED",
@@ -50,7 +50,7 @@
       "test": "155697",
       "stamina": "30065",
       "id": "494f55c7",
-      "avatar": "avatars/Avatar_Tempered_Crown.webp"
+      "avatar": "avatars/Avatar_Jane_Doe.webp"
     },
     {
       "nick": "MK",
@@ -152,10 +152,17 @@
     },
     {
       "nick": "MM",
-      "test": "126875",
+      "test": "127902",
       "stamina": "",
       "id": "e1ef8900",
       "avatar": "avatars/Avatar_Alice_Thymefield.webp"
+    },
+    {
+      "nick": "AM",
+      "test": "127750",
+      "stamina": "",
+      "id": "384f85ed",
+      "avatar": "avatars/Avatar_Velina_Airgid.webp"
     },
     {
       "nick": "ЧЦ",
@@ -177,13 +184,6 @@
       "stamina": "",
       "id": "0d0180eb",
       "avatar": "avatars/Avatar_Remielle_Dan.webp"
-    },
-    {
-      "nick": "AM",
-      "test": "121887",
-      "stamina": "",
-      "id": "384f85ed",
-      "avatar": "avatars/Avatar_Velina_Airgid.webp"
     },
     {
       "nick": "RF",
@@ -347,6 +347,13 @@
       "avatar": "avatars/Avatar_Qingyi.webp"
     },
     {
+      "nick": "BE",
+      "test": "101889",
+      "stamina": "",
+      "id": "0fe7c9ef",
+      "avatar": "avatars/Avatar_Promeia.webp"
+    },
+    {
       "nick": "CL",
       "test": "101612",
       "stamina": "",
@@ -380,13 +387,6 @@
       "stamina": "",
       "id": "a3010121",
       "avatar": "avatars/Avatar_Remielle_Dan.webp"
-    },
-    {
-      "nick": "BE",
-      "test": "97004",
-      "stamina": "",
-      "id": "0fe7c9ef",
-      "avatar": "avatars/Avatar_Promeia.webp"
     },
     {
       "nick": "ИН",
@@ -592,6 +592,6 @@
       "avatar": "avatars/Avatar_Zhao.webp"
     }
   ],
-  "savedAt": "2026-12-23T12:45:28.561Z",
+  "savedAt": "2026-12-24T06:18:00.926Z",
   "type": "assault"
 }

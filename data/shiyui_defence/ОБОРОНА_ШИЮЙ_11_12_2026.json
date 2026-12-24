@@ -10,6 +10,12 @@
       "avatar": "avatars/Avatar_Sunna.webp"
     },
     {
+      "nick": "КА",
+      "points": "144394",
+      "id": "7305b0bf",
+      "avatar": "avatars/Avatar_%2522My_Love_For_You%2522.webp"
+    },
+    {
       "nick": "MW",
       "points": "140879",
       "id": "404cdd7b",
@@ -19,7 +25,7 @@
       "nick": "TX",
       "points": "138219",
       "id": "1a426c64",
-      "avatar": "avatars/Avatar_All_Magic_Is_a_Miracle.webp"
+      "avatar": "avatars/Avatar_Tempered_Crown.webp"
     },
     {
       "nick": "SD",
@@ -55,7 +61,7 @@
       "nick": "WR",
       "points": "130107",
       "id": "494f55c7",
-      "avatar": "avatars/Avatar_Tempered_Crown.webp"
+      "avatar": "avatars/Avatar_Jane_Doe.webp"
     },
     {
       "nick": "ED",
@@ -148,6 +154,12 @@
       "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
     },
     {
+      "nick": "KE",
+      "points": "111808",
+      "id": "6c62e131",
+      "avatar": "avatars/avatar_phoenix.png"
+    },
+    {
       "nick": "RF",
       "points": "110968",
       "id": "4b7676fd",
@@ -170,12 +182,6 @@
       "points": "110139",
       "id": "fde6f094",
       "avatar": "avatars/Avatar_Norma_Hollowell.webp"
-    },
-    {
-      "nick": "KE",
-      "points": "110073",
-      "id": "6c62e131",
-      "avatar": "avatars/avatar_phoenix.png"
     },
     {
       "nick": "BY",
@@ -586,6 +592,6 @@
       "avatar": "avatars/Avatar_robin.png"
     }
   ],
-  "savedAt": "2026-12-23T12:46:11.231Z",
+  "savedAt": "2026-12-24T06:18:05.973Z",
   "type": "defence"
 }
