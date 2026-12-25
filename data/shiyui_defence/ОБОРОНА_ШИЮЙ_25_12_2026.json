@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "title": "ОБОРОНА ШИЮЙ 25 12 2026",
+  "locked": false,
+  "rows": [
+    {
+      "nick": "SD",
+      "points": "138897",
+      "id": "f300adf2",
+      "avatar": "avatars/Avatar_Jane_Doe.webp"
+    },
+    {
+      "nick": "TЙ",
+      "points": "133386",
+      "id": "38b2c900",
+      "avatar": "avatars/avatar_dracena_2.png"
+    },
+    {
+      "nick": "MK",
+      "points": "121389",
+      "id": "ff9e52d3",
+      "avatar": "avatars/Avatar_Burnice_White.webp"
+    },
+    {
+      "nick": "AM",
+      "points": "99886",
+      "id": "384f85ed",
+      "avatar": "avatars/Avatar_Velina_Airgid.webp"
+    },
+    {
+      "nick": "K7",
+      "points": "98265",
+      "id": "3e1323d0",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    }
+  ],
+  "savedAt": "2026-12-25T05:01:15.721Z",
+  "type": "defence"
+}
