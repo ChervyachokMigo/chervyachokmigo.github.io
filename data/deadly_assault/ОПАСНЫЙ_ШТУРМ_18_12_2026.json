@@ -109,6 +109,13 @@
       "avatar": "avatars/Avatar_Starlight_-_Billy_Kid.webp"
     },
     {
+      "nick": "CЫ",
+      "test": "135538",
+      "stamina": "",
+      "id": "838cc2f0",
+      "avatar": "avatars/Avatar_Banyue.webp"
+    },
+    {
       "nick": "ME",
       "test": "134813",
       "stamina": "",
@@ -116,11 +123,11 @@
       "avatar": "avatars/avatar_dracena_2.png"
     },
     {
-      "nick": "CЫ",
-      "test": "133173",
+      "nick": "SD",
+      "test": "132669",
       "stamina": "",
-      "id": "838cc2f0",
-      "avatar": "avatars/Avatar_Banyue.webp"
+      "id": "5d8751bc",
+      "avatar": "avatars/Avatar_Ju_Fufu.webp"
     },
     {
       "nick": "A0",
@@ -135,13 +142,6 @@
       "stamina": "",
       "id": "bc96fd7c",
       "avatar": "avatars/Avatar_Starlight_-_Billy_Kid.webp"
-    },
-    {
-      "nick": "SD",
-      "test": "130837",
-      "stamina": "",
-      "id": "5d8751bc",
-      "avatar": "avatars/Avatar_Ju_Fufu.webp"
     },
     {
       "nick": "KR",
@@ -214,6 +214,13 @@
       "avatar": "avatars/avatar_dracena_2.png"
     },
     {
+      "nick": "LD",
+      "test": "117790",
+      "stamina": "",
+      "id": "7d641735",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
       "nick": "NA",
       "test": "117494",
       "stamina": "",
@@ -277,18 +284,18 @@
       "avatar": "avatars/Avatar_Alice_Thymefield.webp"
     },
     {
+      "nick": "BR",
+      "test": "111310",
+      "stamina": "",
+      "id": "ba938d27",
+      "avatar": "avatars/Avatar_Trigger.webp"
+    },
+    {
       "nick": "AN",
       "test": "110068",
       "stamina": "",
       "id": "2cbf4a94",
       "avatar": "avatars/Avatar_Ellen_Joe.webp"
-    },
-    {
-      "nick": "BR",
-      "test": "109628",
-      "stamina": "",
-      "id": "ba938d27",
-      "avatar": "avatars/Avatar_Trigger.webp"
     },
     {
       "nick": "NE",
@@ -592,6 +599,6 @@
       "avatar": "avatars/Avatar_Zhao.webp"
     }
   ],
-  "savedAt": "2026-12-24T06:18:00.926Z",
+  "savedAt": "2026-12-25T00:33:38.541Z",
   "type": "assault"
 }
