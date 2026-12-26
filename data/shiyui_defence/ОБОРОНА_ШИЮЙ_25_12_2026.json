@@ -11,7 +11,7 @@
     },
     {
       "nick": "SD",
-      "points": "138897",
+      "points": "143854",
       "id": "f300adf2",
       "avatar": "avatars/Avatar_Jane_Doe.webp"
     },
@@ -64,6 +64,12 @@
       "avatar": "avatars/Avatar_Starlight_-_Billy_Kid.webp"
     },
     {
+      "nick": "WR",
+      "points": "129047",
+      "id": "494f55c7",
+      "avatar": "avatars/Avatar_Jane_Doe.webp"
+    },
+    {
       "nick": "PO",
       "points": "127693",
       "id": "29902bb0",
@@ -89,7 +95,7 @@
     },
     {
       "nick": "RN",
-      "points": "116473",
+      "points": "117403",
       "id": "c0efc449",
       "avatar": "avatars/Avatar_Remielle_Dan.webp"
     },
@@ -140,6 +146,12 @@
       "points": "106731",
       "id": "32070fbb",
       "avatar": "avatars/Avatar_Pulchra_Fellini.webp"
+    },
+    {
+      "nick": "DO",
+      "points": "105823",
+      "id": "e4f461c2",
+      "avatar": "avatars/Avatar_%2522My_Love_For_You%2522.webp"
     },
     {
       "nick": "TS",
@@ -230,6 +242,12 @@
       "points": "97665",
       "id": "c7d53ee6",
       "avatar": "avatars/Avatar_Aria.webp"
+    },
+    {
+      "nick": "LY",
+      "points": "97557",
+      "id": "6058d008",
+      "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
     },
     {
       "nick": "VP",
@@ -382,6 +400,6 @@
       "avatar": "avatars/Avatar_Sunna.webp"
     }
   ],
-  "savedAt": "2026-12-26T03:55:42.451Z",
+  "savedAt": "2026-12-26T11:44:45.805Z",
   "type": "defence"
 }
