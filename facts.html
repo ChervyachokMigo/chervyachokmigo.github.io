@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Случайные факты</title>
+    <link rel="stylesheet" href="newyear.css">
+    <style>
+        /* ====== Базовая вёрстка страницы фактов ====== */
+        body.ny-page {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', 'Roboto', system-ui, sans-serif;
+        }
+
+        /* Фолбэк — когда зимняя тема выключена (☀ в переключателе) */
+        html:not(.new-year) body.ny-page {
+            background: linear-gradient(180deg, #1a1a2e 0%, #16213e 100%);
+            color: #e0e0e0;
+        }
+
+        /* ---------- Верхняя панель с кнопкой «Назад» ---------- */
+        .facts-topbar {
+            padding: 20px;
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        .facts-topbar .back {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            border-radius: 4px;
+            border: 1px solid #7ec8e3;
+            color: #7ec8e3;
+            background: rgba(10, 25, 41, 0.60);
+            transition: background-color 0.15s, color 0.15s, box-shadow 0.15s;
+        }
+
+        .facts-topbar .back:hover {
+            background: #7ec8e3;
+            color: #0a1929;
+            box-shadow: 0 0 18px rgba(126, 200, 227, 0.55);
+        }
+
+        /* ---------- Центральная часть ---------- */
+        .facts-main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px 20px 100px; /* нижний отступ — чтобы снеговик не закрывал кнопку */
+            text-align: center;
+            gap: 28px;
+        }
+
+        .fact-category {
+            font-size: 14px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 600;
+            opacity: 0.85;
+            min-height: 1.2em;
+        }
+
+        .fact-text {
+            max-width: 820px;
+            font-size: clamp(20px, 4.2vw, 36px);
+            line-height: 1.45;
+            font-weight: 500;
+            min-height: 2em;
+            animation: factFadeIn 0.5s ease;
+        }
+
+        @keyframes factFadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .fact-next-btn {
+            padding: 16px 42px;
+            font-size: 18px;
+            font-weight: 600;
+            border: none;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            font-family: inherit;
+        }
+
+        .status {
+            opacity: 0.75;
+        }
+        .status.error {
+            color: #ff6b5c;
+        }
+
+        /* ====== Зимняя тема (html.new-year) ====== */
+        html.new-year .fact-category {
+            color: var(--ny-ice);
+        }
+
+        html.new-year .fact-text {
+            color: var(--ny-frost);
+            text-shadow: 0 2px 20px rgba(0, 0, 0, 0.45);
+        }
+
+        html.new-year .fact-next-btn {
+            color: var(--ny-deep);
+            background: linear-gradient(135deg, var(--ny-ice) 0%, #3a9ec0 100%);
+            box-shadow: 0 6px 24px rgba(126, 200, 227, 0.40);
+        }
+        html.new-year .fact-next-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(126, 200, 227, 0.60);
+        }
+        html.new-year .fact-next-btn:active {
+            transform: translateY(0);
+        }
+
+        /* ====== Фолбэк без зимы ====== */
+        html:not(.new-year) .fact-category {
+            color: #ffd700;
+        }
+        html:not(.new-year) .fact-text {
+            color: #f5f5f5;
+            text-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
+        }
+        html:not(.new-year) .fact-next-btn {
+            color: #1a1a2e;
+            background: linear-gradient(135deg, #ffd700 0%, #ffb703 100%);
+            box-shadow: 0 6px 24px rgba(255, 215, 0, 0.35);
+        }
+        html:not(.new-year) .fact-next-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.55);
+        }
+
+        @media (max-width: 700px) {
+            .facts-main { padding: 20px 16px 90px; }
+            .fact-next-btn { padding: 14px 32px; font-size: 16px; }
+            .facts-topbar { padding: 14px; }
+        }
+    </style>
+</head>
+<body class="ny-page">
+    <div class="facts-topbar">
+        <a href="index.html" class="back">← Назад</a>
+    </div>
+
+    <main class="facts-main">
+        <div class="fact-category" id="category"></div>
+        <div class="fact-text" id="fact">
+            <span class="status">Загрузка факта...</span>
+        </div>
+        <button class="fact-next-btn" id="nextBtn" type="button">Ещё факт ✨</button>
+    </main>
+
+    <!-- Сначала зимние эффекты, потом логика фактов -->
+    <script src="newyear.js"></script>
+    <script src="facts.js"></script>
+</body>
+</html>

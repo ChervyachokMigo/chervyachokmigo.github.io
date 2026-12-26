@@ -92,5 +92,10 @@
         "links": [
             { "name": "Phoshco github io", "url": "https://phoshco.github.io/model-viewer/vivian%20banshee"}    
         ]
+    },
+    {   "category": "Фактология",
+        "links": [
+            { "name": "Zenless Zone", "url": "/facts"}    
+        ]
     }
 ]
