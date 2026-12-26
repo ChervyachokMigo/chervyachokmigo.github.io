@@ -52,6 +52,12 @@
       "avatar": "avatars/avatar_dracena_2.png"
     },
     {
+      "nick": "PO",
+      "points": "131718",
+      "id": "29902bb0",
+      "avatar": "avatars/Avatar_Alice_Thymefield.webp"
+    },
+    {
       "nick": "MK",
       "points": "131481",
       "id": "ff9e52d3",
@@ -70,16 +76,22 @@
       "avatar": "avatars/Avatar_Jane_Doe.webp"
     },
     {
-      "nick": "PO",
-      "points": "127693",
-      "id": "29902bb0",
-      "avatar": "avatars/Avatar_Alice_Thymefield.webp"
-    },
-    {
       "nick": "CR",
       "points": "124349",
       "id": "e3c72a1f",
       "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
+      "nick": "SC",
+      "points": "123548",
+      "id": "0fc702d4",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
+      "nick": "SD",
+      "points": "121803",
+      "id": "5d8751bc",
+      "avatar": "avatars/Avatar_Ju_Fufu.webp"
     },
     {
       "nick": "A0",
@@ -154,6 +166,12 @@
       "avatar": "avatars/Avatar_%2522My_Love_For_You%2522.webp"
     },
     {
+      "nick": "KR",
+      "points": "105148",
+      "id": "d668aa19",
+      "avatar": "avatars/belle_wise_bp_3.png"
+    },
+    {
       "nick": "TS",
       "points": "104785",
       "id": "b745bc18",
@@ -202,16 +220,16 @@
       "avatar": "avatars/Avatar_Orphie_Magnusson_%2526_Magus.webp"
     },
     {
+      "nick": "ФА",
+      "points": "100937",
+      "id": "263a36fc",
+      "avatar": "avatars/Avatar_Banyue.webp"
+    },
+    {
       "nick": "HA",
       "points": "100910",
       "id": "ef669066",
       "avatar": "avatars/Avatar_Zhu_Yuan.webp"
-    },
-    {
-      "nick": "ФА",
-      "points": "100653",
-      "id": "263a36fc",
-      "avatar": "avatars/Avatar_Banyue.webp"
     },
     {
       "nick": "NE",
@@ -346,6 +364,12 @@
       "avatar": "avatars/avatar_eldreda_2.png"
     },
     {
+      "nick": "HN",
+      "points": "89333",
+      "id": "69b962c3",
+      "avatar": "avatars/Avatar_Subtle_Wink.webp"
+    },
+    {
       "nick": "FL",
       "points": "88114",
       "id": "a3010121",
@@ -368,6 +392,12 @@
       "points": "86015",
       "id": "6c62e131",
       "avatar": "avatars/avatar_phoenix.png"
+    },
+    {
+      "nick": "WE",
+      "points": "86015",
+      "id": "2297d4f1",
+      "avatar": "avatars/Avatar_robin.png"
     },
     {
       "nick": "NX",
@@ -400,6 +430,6 @@
       "avatar": "avatars/Avatar_Sunna.webp"
     }
   ],
-  "savedAt": "2026-12-26T11:44:45.805Z",
+  "savedAt": "2026-12-26T16:15:33.191Z",
   "type": "defence"
 }
