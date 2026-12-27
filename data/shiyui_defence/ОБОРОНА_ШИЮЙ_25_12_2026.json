@@ -88,6 +88,12 @@
       "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
     },
     {
+      "nick": "MH",
+      "points": "121851",
+      "id": "1b8aa508",
+      "avatar": "avatars/avatar_dracena_2.png"
+    },
+    {
       "nick": "SD",
       "points": "121803",
       "id": "5d8751bc",
@@ -190,10 +196,22 @@
       "avatar": "avatars/Avatar_Norma_Hollowell.webp"
     },
     {
+      "nick": "NA",
+      "points": "103286",
+      "id": "fc255113",
+      "avatar": "avatars/belle_wise_event.png"
+    },
+    {
       "nick": "AM",
       "points": "102286",
       "id": "384f85ed",
       "avatar": "avatars/Avatar_Velina_Airgid.webp"
+    },
+    {
+      "nick": "ИН",
+      "points": "102203",
+      "id": "74f46a58",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
     },
     {
       "nick": "LA",
@@ -250,6 +268,24 @@
       "avatar": "avatars/avatar_dracena_2.png"
     },
     {
+      "nick": "VP",
+      "points": "99601",
+      "id": "17f7166a",
+      "avatar": "avatars/Avatar_Fragrant_Infusion.webp"
+    },
+    {
+      "nick": "D4",
+      "points": "99589",
+      "id": "4b01b43a",
+      "avatar": "avatars/avatar_dracena_3.png"
+    },
+    {
+      "nick": "ТЛ",
+      "points": "98654",
+      "id": "38f0d092",
+      "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
       "nick": "K7",
       "points": "98265",
       "id": "3e1323d0",
@@ -266,12 +302,6 @@
       "points": "97557",
       "id": "6058d008",
       "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
-    },
-    {
-      "nick": "VP",
-      "points": "97555",
-      "id": "17f7166a",
-      "avatar": "avatars/Avatar_Fragrant_Infusion.webp"
     },
     {
       "nick": "ML",
@@ -308,6 +338,12 @@
       "points": "93254",
       "id": "0d0180eb",
       "avatar": "avatars/Avatar_Remielle_Dan.webp"
+    },
+    {
+      "nick": "OA",
+      "points": "92810",
+      "id": "596538e7",
+      "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
     },
     {
       "nick": "БВ",
@@ -430,6 +466,6 @@
       "avatar": "avatars/Avatar_Sunna.webp"
     }
   ],
-  "savedAt": "2026-12-26T16:15:33.191Z",
+  "savedAt": "2026-12-27T02:25:10.925Z",
   "type": "defence"
 }

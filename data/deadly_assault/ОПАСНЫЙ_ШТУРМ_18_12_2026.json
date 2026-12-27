@@ -435,7 +435,7 @@
       "test": "96599",
       "stamina": "",
       "id": "e9374be8",
-      "avatar": "avatars/avatar_eldreda_2.png"
+      "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
     },
     {
       "nick": "LE",
@@ -478,6 +478,13 @@
       "stamina": "",
       "id": "6c62e131",
       "avatar": "avatars/avatar_phoenix.png"
+    },
+    {
+      "nick": "OA",
+      "test": "92192",
+      "stamina": "",
+      "id": "596538e7",
+      "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
     },
     {
       "nick": "MA",
@@ -613,6 +620,6 @@
       "avatar": "avatars/Avatar_Zhao.webp"
     }
   ],
-  "savedAt": "2026-12-26T11:44:10.689Z",
+  "savedAt": "2026-12-27T02:25:00.052Z",
   "type": "assault"
 }
