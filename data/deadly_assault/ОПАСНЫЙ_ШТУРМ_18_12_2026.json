@@ -165,6 +165,13 @@
       "avatar": "avatars/Avatar_Velina_Airgid.webp"
     },
     {
+      "nick": "BR",
+      "test": "126826",
+      "stamina": "",
+      "id": "5d790795",
+      "avatar": "avatars/Avatar_Crowned_by_Waves_Apex.webp"
+    },
+    {
       "nick": "ЧЦ",
       "test": "126185",
       "stamina": "",
@@ -177,6 +184,13 @@
       "stamina": "",
       "id": "1fbb338b",
       "avatar": "avatars/Avatar_Luciana_de_Montefio.webp"
+    },
+    {
+      "nick": "WM",
+      "test": "122590",
+      "stamina": "",
+      "id": "dcf480a3",
+      "avatar": "avatars/Avatar_Evelyn_Chevalier.webp"
     },
     {
       "nick": "AG",
@@ -250,7 +264,7 @@
     },
     {
       "nick": "BR",
-      "test": "115459",
+      "test": "115569",
       "stamina": "",
       "id": "ba938d27",
       "avatar": "avatars/Avatar_Trigger.webp"
@@ -324,13 +338,6 @@
       "stamina": "",
       "id": "c252c99d",
       "avatar": "avatars/Avatar_Camera_Sense.webp"
-    },
-    {
-      "nick": "BR",
-      "test": "108831",
-      "stamina": "",
-      "id": "5d790795",
-      "avatar": "avatars/Avatar_Crowned_by_Waves_Apex.webp"
     },
     {
       "nick": "VP",
@@ -449,7 +456,7 @@
       "test": "96599",
       "stamina": "",
       "id": "e9374be8",
-      "avatar": "avatars/avatar_eldreda_2.png"
+      "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
     },
     {
       "nick": "LE",
@@ -641,6 +648,6 @@
       "avatar": "avatars/Avatar_Zhao.webp"
     }
   ],
-  "savedAt": "2026-12-28T03:07:08.489Z",
+  "savedAt": "2026-12-28T17:28:13.067Z",
   "type": "assault"
 }

@@ -124,6 +124,12 @@
       "avatar": "avatars/Avatar_Jane_Doe.webp"
     },
     {
+      "nick": "WM",
+      "points": "114206",
+      "id": "dcf480a3",
+      "avatar": "avatars/Avatar_Evelyn_Chevalier.webp"
+    },
+    {
       "nick": "MR",
       "points": "113951",
       "id": "6ff7eebc",
@@ -262,6 +268,12 @@
       "avatar": "avatars/Avatar_Zhu_Yuan.webp"
     },
     {
+      "nick": "ZE",
+      "points": "100883",
+      "id": "bc96fd7c",
+      "avatar": "avatars/Avatar_Starlight_-_Billy_Kid.webp"
+    },
+    {
       "nick": "KE",
       "points": "100699",
       "id": "6c62e131",
@@ -290,6 +302,12 @@
       "points": "100012",
       "id": "a5cc7f88",
       "avatar": "avatars/avatar_dracena_2.png"
+    },
+    {
+      "nick": "BR",
+      "points": "99777",
+      "id": "ba938d27",
+      "avatar": "avatars/Avatar_Trigger.webp"
     },
     {
       "nick": "VP",
@@ -332,12 +350,6 @@
       "points": "97287",
       "id": "c939e0b0",
       "avatar": "avatars/Avatar_Claret_Flint.webp"
-    },
-    {
-      "nick": "BR",
-      "points": "97261",
-      "id": "ba938d27",
-      "avatar": "avatars/Avatar_Trigger.webp"
     },
     {
       "nick": "BR",
@@ -484,6 +496,6 @@
       "avatar": "avatars/Avatar_Sunna.webp"
     }
   ],
-  "savedAt": "2026-12-28T03:07:24.169Z",
+  "savedAt": "2026-12-28T17:28:43.584Z",
   "type": "defence"
 }
