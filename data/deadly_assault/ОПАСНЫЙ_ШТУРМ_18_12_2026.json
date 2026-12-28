@@ -67,6 +67,13 @@
       "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
     },
     {
+      "nick": "RN",
+      "test": "152456",
+      "stamina": "",
+      "id": "c0efc449",
+      "avatar": "avatars/Avatar_Remielle_Dan.webp"
+    },
+    {
       "nick": "ЖЯ",
       "test": "151756",
       "stamina": "",
@@ -79,13 +86,6 @@
       "stamina": "30588",
       "id": "38b2c900",
       "avatar": "avatars/avatar_dracena_2.png"
-    },
-    {
-      "nick": "RN",
-      "test": "148259",
-      "stamina": "",
-      "id": "c0efc449",
-      "avatar": "avatars/Avatar_Remielle_Dan.webp"
     },
     {
       "nick": "YY",
@@ -249,6 +249,13 @@
       "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
     },
     {
+      "nick": "BR",
+      "test": "115459",
+      "stamina": "",
+      "id": "ba938d27",
+      "avatar": "avatars/Avatar_Trigger.webp"
+    },
+    {
       "nick": "CR",
       "test": "114761",
       "stamina": "",
@@ -298,11 +305,11 @@
       "avatar": "avatars/Avatar_Alice_Thymefield.webp"
     },
     {
-      "nick": "BR",
-      "test": "111996",
+      "nick": "DO",
+      "test": "111028",
       "stamina": "",
-      "id": "ba938d27",
-      "avatar": "avatars/Avatar_Trigger.webp"
+      "id": "e4f461c2",
+      "avatar": "avatars/Avatar_%2522My_Love_For_You%2522.webp"
     },
     {
       "nick": "AN",
@@ -403,6 +410,13 @@
       "avatar": "avatars/Avatar_Grace_Howard.webp"
     },
     {
+      "nick": "WE",
+      "test": "100315",
+      "stamina": "",
+      "id": "cca1a928",
+      "avatar": "avatars/Avatar_Default_Anonymous.webp"
+    },
+    {
       "nick": "FL",
       "test": "97679",
       "stamina": "",
@@ -435,7 +449,7 @@
       "test": "96599",
       "stamina": "",
       "id": "e9374be8",
-      "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
+      "avatar": "avatars/avatar_eldreda_2.png"
     },
     {
       "nick": "LE",
@@ -485,6 +499,13 @@
       "stamina": "",
       "id": "596538e7",
       "avatar": "avatars/Avatar_Sigrid_de_L%2527Azur.webp"
+    },
+    {
+      "nick": "HO",
+      "test": "89783",
+      "stamina": "",
+      "id": "ae6c79d1",
+      "avatar": "avatars/Avatar_A_Flavorful_Journey_Home.webp"
     },
     {
       "nick": "MA",
@@ -620,6 +641,6 @@
       "avatar": "avatars/Avatar_Zhao.webp"
     }
   ],
-  "savedAt": "2026-12-27T02:25:00.052Z",
+  "savedAt": "2026-12-28T03:07:08.489Z",
   "type": "assault"
 }
