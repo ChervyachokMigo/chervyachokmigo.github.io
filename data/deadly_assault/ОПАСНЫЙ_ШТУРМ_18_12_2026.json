@@ -18,6 +18,13 @@
       "avatar": "avatars/Avatar_Jane_Doe.webp"
     },
     {
+      "nick": "КА",
+      "test": "175982",
+      "stamina": "40060",
+      "id": "7305b0bf",
+      "avatar": "avatars/Avatar_%2522My_Love_For_You%2522.webp"
+    },
+    {
       "nick": "MW",
       "test": "175716",
       "stamina": "34042",
@@ -282,6 +289,13 @@
       "stamina": "",
       "id": "4b01b43a",
       "avatar": "avatars/avatar_dracena_3.png"
+    },
+    {
+      "nick": "KA",
+      "test": "114191",
+      "stamina": "",
+      "id": "f7dbdff4",
+      "avatar": "avatars/Avatar_Ukinami_Yuzuha.webp"
     },
     {
       "nick": "КИ",
@@ -648,6 +662,6 @@
       "avatar": "avatars/Avatar_Zhao.webp"
     }
   ],
-  "savedAt": "2026-12-28T17:28:13.067Z",
+  "savedAt": "2026-12-29T03:24:34.250Z",
   "type": "assault"
 }
