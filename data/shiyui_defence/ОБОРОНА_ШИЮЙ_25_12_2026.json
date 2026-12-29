@@ -490,12 +490,18 @@
       "avatar": "avatars/Avatar_Anby_Demara.webp"
     },
     {
+      "nick": "KA",
+      "points": "81595",
+      "id": "14a111dd",
+      "avatar": "avatars/Avatar_Deadly_Assault_Line_Breaker.webp"
+    },
+    {
       "nick": "PE",
       "points": "78456",
       "id": "716ac6f0",
       "avatar": "avatars/Avatar_Sunna.webp"
     }
   ],
-  "savedAt": "2026-12-29T03:24:48.239Z",
+  "savedAt": "2026-12-29T09:34:47.236Z",
   "type": "defence"
 }
