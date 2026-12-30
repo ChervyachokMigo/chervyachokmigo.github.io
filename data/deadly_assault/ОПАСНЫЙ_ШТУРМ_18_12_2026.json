@@ -75,7 +75,7 @@
     },
     {
       "nick": "RN",
-      "test": "152456",
+      "test": "152487",
       "stamina": "",
       "id": "c0efc449",
       "avatar": "avatars/Avatar_Remielle_Dan.webp"
@@ -109,6 +109,13 @@
       "avatar": "avatars/avatar_dracena_2.png"
     },
     {
+      "nick": "SD",
+      "test": "138267",
+      "stamina": "33711",
+      "id": "5d8751bc",
+      "avatar": "avatars/Avatar_Ju_Fufu.webp"
+    },
+    {
       "nick": "HY",
       "test": "138208",
       "stamina": "",
@@ -128,13 +135,6 @@
       "stamina": "",
       "id": "838cc2f0",
       "avatar": "avatars/Avatar_Banyue.webp"
-    },
-    {
-      "nick": "SD",
-      "test": "132669",
-      "stamina": "",
-      "id": "5d8751bc",
-      "avatar": "avatars/Avatar_Ju_Fufu.webp"
     },
     {
       "nick": "A0",
@@ -158,6 +158,13 @@
       "avatar": "avatars/belle_wise_bp_3.png"
     },
     {
+      "nick": "BR",
+      "test": "127922",
+      "stamina": "",
+      "id": "5d790795",
+      "avatar": "avatars/Avatar_Crowned_by_Waves_Apex.webp"
+    },
+    {
       "nick": "MM",
       "test": "127902",
       "stamina": "",
@@ -172,11 +179,11 @@
       "avatar": "avatars/Avatar_Velina_Airgid.webp"
     },
     {
-      "nick": "BR",
-      "test": "126826",
+      "nick": "LN",
+      "test": "127329",
       "stamina": "",
-      "id": "5d790795",
-      "avatar": "avatars/Avatar_Crowned_by_Waves_Apex.webp"
+      "id": "0951caa8",
+      "avatar": "avatars/Avatar_Ukinami_Yuzuha.webp"
     },
     {
       "nick": "ЧЦ",
@@ -303,13 +310,6 @@
       "stamina": "",
       "id": "fde6f094",
       "avatar": "avatars/Avatar_Norma_Hollowell.webp"
-    },
-    {
-      "nick": "LN",
-      "test": "113901",
-      "stamina": "",
-      "id": "0951caa8",
-      "avatar": "avatars/Avatar_Ukinami_Yuzuha.webp"
     },
     {
       "nick": "LY",
@@ -543,6 +543,13 @@
       "avatar": "avatars/Avatar_Jane_Doe.webp"
     },
     {
+      "nick": "KA",
+      "test": "86793",
+      "stamina": "",
+      "id": "852700f8",
+      "avatar": "avatars/avatar_eldreda_2.png"
+    },
+    {
       "nick": "NI",
       "test": "86554",
       "stamina": "",
@@ -662,6 +669,6 @@
       "avatar": "avatars/Avatar_Zhao.webp"
     }
   ],
-  "savedAt": "2026-12-29T09:34:34.661Z",
+  "savedAt": "2026-12-30T08:39:04.808Z",
   "type": "assault"
 }

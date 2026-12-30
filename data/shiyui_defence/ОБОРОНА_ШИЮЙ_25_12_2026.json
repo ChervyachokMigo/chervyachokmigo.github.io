@@ -16,6 +16,12 @@
       "avatar": "avatars/Avatar_Jane_Doe.webp"
     },
     {
+      "nick": "КА",
+      "points": "137016",
+      "id": "7305b0bf",
+      "avatar": "avatars/Avatar_%2522My_Love_For_You%2522.webp"
+    },
+    {
       "nick": "MW",
       "points": "136869",
       "id": "404cdd7b",
@@ -130,6 +136,12 @@
       "avatar": "avatars/Avatar_Banyue.webp"
     },
     {
+      "nick": "LN",
+      "points": "115680",
+      "id": "0951caa8",
+      "avatar": "avatars/Avatar_Ukinami_Yuzuha.webp"
+    },
+    {
       "nick": "WM",
       "points": "114206",
       "id": "dcf480a3",
@@ -220,6 +232,12 @@
       "avatar": "avatars/belle_wise_event.png"
     },
     {
+      "nick": "KA",
+      "points": "102849",
+      "id": "f7dbdff4",
+      "avatar": "avatars/Avatar_Ukinami_Yuzuha.webp"
+    },
+    {
       "nick": "AM",
       "points": "102286",
       "id": "384f85ed",
@@ -236,12 +254,6 @@
       "points": "101818",
       "id": "5ed45566",
       "avatar": "avatars/Avatar_Nicole_Demara.webp"
-    },
-    {
-      "nick": "LN",
-      "points": "101470",
-      "id": "0951caa8",
-      "avatar": "avatars/Avatar_Ukinami_Yuzuha.webp"
     },
     {
       "nick": "KU",
@@ -278,6 +290,12 @@
       "points": "100699",
       "id": "6c62e131",
       "avatar": "avatars/avatar_phoenix.png"
+    },
+    {
+      "nick": "JN",
+      "points": "100657",
+      "id": "9fd21aa6",
+      "avatar": "avatars/Avatar_Grace_Howard.webp"
     },
     {
       "nick": "NE",
@@ -322,6 +340,12 @@
       "avatar": "avatars/avatar_dracena_3.png"
     },
     {
+      "nick": "BA",
+      "points": "99110",
+      "id": "c7d53ee6",
+      "avatar": "avatars/Avatar_Aria.webp"
+    },
+    {
       "nick": "ТЛ",
       "points": "98654",
       "id": "38f0d092",
@@ -332,12 +356,6 @@
       "points": "98265",
       "id": "3e1323d0",
       "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
-    },
-    {
-      "nick": "BA",
-      "points": "97665",
-      "id": "c7d53ee6",
-      "avatar": "avatars/Avatar_Aria.webp"
     },
     {
       "nick": "LY",
@@ -502,6 +520,6 @@
       "avatar": "avatars/Avatar_Sunna.webp"
     }
   ],
-  "savedAt": "2026-12-29T09:34:47.236Z",
+  "savedAt": "2026-12-30T08:39:20.212Z",
   "type": "defence"
 }
