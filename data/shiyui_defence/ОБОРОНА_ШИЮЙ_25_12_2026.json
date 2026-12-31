@@ -17,7 +17,7 @@
     },
     {
       "nick": "КА",
-      "points": "137016",
+      "points": "143497",
       "id": "7305b0bf",
       "avatar": "avatars/Avatar_%2522My_Love_For_You%2522.webp"
     },
@@ -82,16 +82,16 @@
       "avatar": "avatars/Avatar_Jane_Doe.webp"
     },
     {
+      "nick": "RN",
+      "points": "126109",
+      "id": "c0efc449",
+      "avatar": "avatars/Avatar_Remielle_Dan.webp"
+    },
+    {
       "nick": "CR",
       "points": "124349",
       "id": "e3c72a1f",
       "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
-    },
-    {
-      "nick": "RN",
-      "points": "123676",
-      "id": "c0efc449",
-      "avatar": "avatars/Avatar_Remielle_Dan.webp"
     },
     {
       "nick": "SC",
@@ -152,6 +152,12 @@
       "points": "113951",
       "id": "6ff7eebc",
       "avatar": "avatars/Avatar_Blessed_by_Glory_The_Crown.webp"
+    },
+    {
+      "nick": "MM",
+      "points": "112581",
+      "id": "e1ef8900",
+      "avatar": "avatars/Avatar_Alice_Thymefield.webp"
     },
     {
       "nick": "TN",
@@ -256,10 +262,22 @@
       "avatar": "avatars/Avatar_Nicole_Demara.webp"
     },
     {
+      "nick": "7D",
+      "points": "101133",
+      "id": "67a3b5f9",
+      "avatar": "avatars/Avatar_dracena.png"
+    },
+    {
       "nick": "KU",
       "points": "101081",
       "id": "0a6c230f",
       "avatar": "avatars/Avatar_Hoshimi_Miyabi.webp"
+    },
+    {
+      "nick": "АТ",
+      "points": "101013",
+      "id": "c0b6877f",
+      "avatar": "avatars/Avatar_Cissia.webp"
     },
     {
       "nick": "AS",
@@ -520,6 +538,6 @@
       "avatar": "avatars/Avatar_Sunna.webp"
     }
   ],
-  "savedAt": "2026-12-30T08:39:20.212Z",
+  "savedAt": "2026-12-31T06:54:05.548Z",
   "type": "defence"
 }
