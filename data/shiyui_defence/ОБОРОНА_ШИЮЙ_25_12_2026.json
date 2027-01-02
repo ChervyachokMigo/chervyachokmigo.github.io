@@ -10,6 +10,12 @@
       "avatar": "avatars/Avatar_Sunna.webp"
     },
     {
+      "nick": "SN",
+      "points": "150000",
+      "id": "74abd6c5",
+      "avatar": "avatars/Avatar_Corin_Wickes.webp"
+    },
+    {
       "nick": "SD",
       "points": "144010",
       "id": "f300adf2",
@@ -59,7 +65,7 @@
     },
     {
       "nick": "PO",
-      "points": "131778",
+      "points": "132253",
       "id": "29902bb0",
       "avatar": "avatars/Avatar_Alice_Thymefield.webp"
     },
@@ -77,7 +83,7 @@
     },
     {
       "nick": "BO",
-      "points": "129527",
+      "points": "129980",
       "id": "3286b2f3",
       "avatar": "avatars/Avatar_Starlight_-_Billy_Kid.webp"
     },
@@ -85,7 +91,7 @@
       "nick": "WR",
       "points": "129047",
       "id": "494f55c7",
-      "avatar": "avatars/Avatar_Jane_Doe.webp"
+      "avatar": "avatars/Avatar_Tempered_Crown.webp"
     },
     {
       "nick": "CR",
@@ -104,6 +110,12 @@
       "points": "122570",
       "id": "4857bd72",
       "avatar": "avatars/Avatar_Sunna.webp"
+    },
+    {
+      "nick": "MM",
+      "points": "122365",
+      "id": "e1ef8900",
+      "avatar": "avatars/Avatar_Tempered_Crown.webp"
     },
     {
       "nick": "MH",
@@ -158,12 +170,6 @@
       "points": "113951",
       "id": "6ff7eebc",
       "avatar": "avatars/Avatar_Blessed_by_Glory_The_Crown.webp"
-    },
-    {
-      "nick": "MM",
-      "points": "112581",
-      "id": "e1ef8900",
-      "avatar": "avatars/Avatar_Alice_Thymefield.webp"
     },
     {
       "nick": "TN",
@@ -253,7 +259,7 @@
       "nick": "AM",
       "points": "102286",
       "id": "384f85ed",
-      "avatar": "avatars/Avatar_Velina_Airgid.webp"
+      "avatar": "avatars/Avatar_Kafka.png"
     },
     {
       "nick": "ИН",
@@ -499,7 +505,7 @@
       "nick": "BE",
       "points": "87947",
       "id": "0fe7c9ef",
-      "avatar": "avatars/Avatar_Promeia.webp"
+      "avatar": "avatars/Avatar_Kafka.png"
     },
     {
       "nick": "FK",
@@ -544,6 +550,6 @@
       "avatar": "avatars/Avatar_Sunna.webp"
     }
   ],
-  "savedAt": "2027-01-01T02:13:49.010Z",
+  "savedAt": "2027-01-02T06:32:12.517Z",
   "type": "defence"
 }

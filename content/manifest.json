@@ -1,12 +1,18 @@
 {
-  "generatedAt": "2027-01-01T03:19:39.957Z",
+  "generatedAt": "2027-01-02T06:33:06.851Z",
   "assault": {
     "folder": "data/deadly_assault",
     "files": [
       {
+        "file": "ОПАСНЫЙ_ШТУРМ_01_01_2027.json",
+        "title": "ОПАСНЫЙ ШТУРМ 01 01 2027",
+        "savedAt": "2027-01-02T06:31:47.043Z",
+        "rows": 45
+      },
+      {
         "file": "ОПАСНЫЙ_ШТУРМ_18_12_2026.json",
         "title": "ОПАСНЫЙ ШТУРМ 18 12 2026",
-        "savedAt": "2027-01-01T02:12:38.639Z",
+        "savedAt": "2027-01-01T05:29:19.171Z",
         "rows": 105
       },
       {
@@ -53,8 +59,8 @@
       {
         "file": "ОБОРОНА_ШИЮЙ_25_12_2026.json",
         "title": "ОБОРОНА ШИЮЙ 25 12 2026",
-        "savedAt": "2027-01-01T02:13:49.010Z",
-        "rows": 90
+        "savedAt": "2027-01-02T06:32:12.517Z",
+        "rows": 91
       },
       {
         "file": "ОБОРОНА_ШИЮЙ_11_12_2026.json",
@@ -166,6 +172,7 @@
     "Avatar_Hugo_Vlad": "avatars/Avatar_Hugo_Vlad.webp",
     "Avatar_Jane_Doe": "avatars/Avatar_Jane_Doe.webp",
     "Avatar_Ju_Fufu": "avatars/Avatar_Ju_Fufu.webp",
+    "Avatar_Kafka": "avatars/Avatar_Kafka.png",
     "Avatar_Koleda_Belobog": "avatars/Avatar_Koleda_Belobog.webp",
     "Avatar_Komano_Manato": "avatars/Avatar_Komano_Manato.webp",
     "Avatar_Lighter": "avatars/Avatar_Lighter.webp",
